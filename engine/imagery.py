@@ -8,10 +8,13 @@ B04/B03/B02 and apply one fixed reflectance stretch so years compare. Output, un
     imagery/<campus-slug>/<year>.webp
     imagery/<campus-slug>/index.json      scene ids, dates, cloud cover and clear fraction per year
 
+ATLAS_IMAGERY_DIR moves the output (the imagery workflow writes straight to the data branch's imagery/).
+
 Credit: "Contains modified Copernicus Sentinel data <year>". STAC responses are untrusted data:
 only ids, dates, numbers and the asset hrefs (checked to be on Planetary Computer's blob host) are used.
 
     python -m engine.imagery --campus epoch:colossus-2 --years 2019-2026
+    python -m engine.imagery --workers 4          # every Epoch campus, skipping chips already made
 """
 from __future__ import annotations
 
@@ -20,6 +23,7 @@ import json
 import logging
 import os
 import re
+import threading
 import time
 import warnings
 from concurrent.futures import ThreadPoolExecutor
@@ -37,7 +41,7 @@ log = logging.getLogger("atlas.imagery")
 STAC = "https://planetarycomputer.microsoft.com/api/stac/v1/search"
 SAS = "https://planetarycomputer.microsoft.com/api/sas/v1/token/sentinel-2-l2a"
 BLOB_HOST = "sentinel2l2a01.blob.core.windows.net"
-OUT = ATLAS_DIR / "imagery"
+OUT = Path(os.environ["ATLAS_IMAGERY_DIR"]) if os.environ.get("ATLAS_IMAGERY_DIR") else ATLAS_DIR / "imagery"
 
 SIZE_PX = 256            # 256 px x 10 m = 2.56 km on a side
 RES_M = 10
@@ -49,6 +53,8 @@ CLEAR_SCL = (4, 5, 6, 7, 11)   # vegetation, bare soil, water, unclassified, sno
 STRETCH = (0.0, 0.30)    # surface reflectance mapped to 0..255, the same for every year
 GAMMA = 1 / 1.6
 FIRST_YEAR = 2017
+PRECISE = ("epoch", "exact")   # geocode qualities precise enough for a 2.5 km chip
+MOVED_DEG = 0.002              # ~200 m: a campus moved further than this gets its chips redone
 
 os.environ.setdefault("GDAL_DISABLE_READDIR_ON_OPEN", "EMPTY_DIR")
 os.environ.setdefault("CPL_VSIL_CURL_ALLOWED_EXTENSIONS", ".tif")
@@ -57,6 +63,7 @@ os.environ.setdefault("GDAL_HTTP_RETRY_DELAY", "2")
 os.environ.setdefault("VSI_CACHE", "TRUE")
 
 _token: dict = {}
+_token_lock = threading.Lock()
 
 
 def slug(campus_id: str) -> str:
@@ -64,14 +71,17 @@ def slug(campus_id: str) -> str:
 
 
 def _client() -> httpx.Client:
-    return httpx.Client(timeout=60, verify=HTTPX_VERIFY, headers={"User-Agent": UA})
+    # retries: connection failures only (Planetary Computer drops the odd TLS handshake)
+    return httpx.Client(timeout=60, verify=HTTPX_VERIFY, headers={"User-Agent": UA},
+                        transport=httpx.HTTPTransport(retries=3, verify=HTTPX_VERIFY))
 
 
 def _sas(c: httpx.Client) -> str:
-    if not _token or _token["exp"] - time.time() < 300:
-        r = c.get(SAS).raise_for_status().json()
-        _token.update(token=r["token"], exp=time.time() + 45 * 60)   # tokens last ~1 h; renew early
-    return _token["token"]
+    with _token_lock:   # campuses run in threads (--workers)
+        if not _token or _token["exp"] - time.time() < 300:
+            r = c.get(SAS).raise_for_status().json()
+            _token.update(token=r["token"], exp=time.time() + 45 * 60)   # tokens last ~1 h; renew early
+        return _token["token"]
 
 
 def _signed(c: httpx.Client, href: str) -> str:
@@ -230,25 +240,45 @@ def _done(campus_id: str, year: int, idx: dict) -> bool:
     return e.get("generated_at", "") >= f"{year}-{SEASON[1]}"
 
 
-def refresh(campus_ids: list[str] | None = None, years: list[int] | None = None, force: bool = False) -> None:
+def _campus(c: httpx.Client, cid: str, years: list[int], this_year: int, force: bool) -> int:
+    """Make the missing chips of one campus; returns how many were made."""
+    site = get_site(cid)
+    if not site or site.get("lat") is None or site.get("geocode_quality") not in PRECISE:
+        log.info("imagery %s: skipped, location %s", cid, (site or {}).get("geocode_quality", "unknown"))
+        return 0
+    idx = _index(cid)
+    if idx.get("lat") is not None and (abs(idx["lat"] - site["lat"]) > MOVED_DEG or abs(idx["lon"] - site["lon"]) > MOVED_DEG):
+        log.info("imagery %s: location moved, redoing every year", cid)
+        force = True
+    idx.update(campus=cid, lat=site["lat"], lon=site["lon"])
+    made = 0
+    for y in years:
+        if y > this_year or (not force and _done(cid, y, idx)):
+            continue
+        try:
+            e = chip(cid, y, c)
+        except Exception as ex:   # noqa: BLE001: one bad year mustn't stop the rest
+            log.warning("imagery %s %s failed: %s", cid, y, ex)
+            continue
+        log.info("imagery %s %s: %d/%d clear scenes, %.1fs", cid, y, e["clear_scenes"], e["searched"], e["seconds"])
+        idx["years"][str(y)] = e
+        _save_index(cid, idx)
+        made += e.get("bytes", 0) > 0
+    _save_index(cid, idx)
+    return made
+
+
+def refresh(campus_ids: list[str] | None = None, years: list[int] | None = None, force: bool = False,
+            workers: int = 1) -> int:
     campus_ids = campus_ids or site_ids("epoch")
     this_year = time.gmtime().tm_year
     years = years or list(range(FIRST_YEAR, this_year + 1))
     with _client() as c:
-        for cid in campus_ids:
-            idx = _index(cid)
-            for y in years:
-                if y > this_year or (not force and _done(cid, y, idx)):
-                    continue
-                try:
-                    e = chip(cid, y, c)
-                except Exception as ex:   # noqa: BLE001: one bad year mustn't stop the rest
-                    log.warning("imagery %s %s failed: %s", cid, y, ex)
-                    continue
-                log.info("imagery %s %s: %d/%d clear scenes, %.1fs", cid, y, e["clear_scenes"], e["searched"],
-                         e["seconds"])
-                idx["years"][str(y)] = e
-                _save_index(cid, idx)
+        _sas(c)   # once, before the threads share it
+        with ThreadPoolExecutor(max(1, workers)) as pool:
+            made = sum(pool.map(lambda cid: _campus(c, cid, years, this_year, force), campus_ids))
+    log.info("imagery: %d chips made for %d campuses", made, len(campus_ids))
+    return made
 
 
 def _years(s: str) -> list[int]:
@@ -264,10 +294,11 @@ def main() -> None:
     ap.add_argument("--campus", action="append", help="campus id, e.g. epoch:colossus-2 (repeatable; default all Epoch)")
     ap.add_argument("--years", type=_years, help="e.g. 2019-2026 or 2019,2023")
     ap.add_argument("--force", action="store_true", help="redo chips that already exist")
+    ap.add_argument("--workers", type=int, default=1, help="campuses to work on at once")
     a = ap.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(asctime)s %(message)s")
     logging.getLogger("httpx").setLevel(logging.WARNING)
-    refresh(a.campus, a.years, a.force)
+    refresh(a.campus, a.years, a.force, a.workers)
 
 
 if __name__ == "__main__":
