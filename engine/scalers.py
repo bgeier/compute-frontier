@@ -383,16 +383,17 @@ async def refresh() -> None:
 # Deliberately not scored (shown as context): debt / market cap (moves with sentiment, so debt
 # looks smallest when risk is building), MW per $10B capex (Epoch tracks ~100 frontier campuses,
 # not whole fleets, so it penalises whoever builds most outside them), and NO2 (at ~1 km it mixes
-# in roads and industry; it can't show a campus caused anything).
+# in roads and industry; it can't show a campus caused anything). Water stress measures basin exposure,
+# not actual freshwater consumption, cooling design or financial strain.
 FAMILIES = [
     ("Build", [("mw_added_ttm", "MW added, last 4 quarters", "high"),
                ("mw_next_4q", "MW due in the next 4 quarters (Epoch)", "high")]),
     ("Funding strain", [("debt_funded_capex_pct", "New debt + leases as % of capex", "low"),
                         ("debt_to_ocf", "Debt + leases ÷ operating cash flow (years)", "low"),
                         ("interest_to_ocf_pct", "Interest as % of operating cash flow", "low")]),
-    ("Siting risk", [("gw_high_stress_share_pct", "% of MW in high water-stress basins", "low")]),
 ]
-CONTEXT = [("debt_to_mcap_pct", "Debt + leases as % of market cap"),
+CONTEXT = [("gw_high_stress_share_pct", "% of MW in high water-stress basins"),
+           ("debt_to_mcap_pct", "Debt + leases as % of market cap"),
            ("mw_per_10bn_capex", "Epoch-tracked MW per $10B capex"),
            ("no2_change_pts", "NO₂ excess change after construction (pts)")]
 
