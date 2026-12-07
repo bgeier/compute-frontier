@@ -772,7 +772,26 @@ function ChangeLine({ it, open }: { it: any; open: (id: string) => void }) {
   }
 }
 
-function ChangesPanel({ changes, open, onClose }: { changes: any; open: (id: string) => void; onClose: () => void }) {
+
+// Weekly refresh is scheduled Monday 06:00 UTC (refresh.yml). Allow two hours
+// for refresh and deployment. This notice is derived from published history,
+// never written into the change log or RSS.
+function overdueRefresh(changes: any, now: number): string | null {
+  if (!Array.isArray(changes?.runs)) return null;
+  const monday = new Date(now);
+  monday.setUTCHours(0, 0, 0, 0);
+  monday.setUTCDate(monday.getUTCDate() - (monday.getUTCDay() + 6) % 7);
+  const date = monday.toISOString().slice(0, 10);
+  if (now < monday.getTime() + 8 * 3600_000) return null;
+  return changes.runs.some((run: any) => typeof run.date === 'string' && run.date >= date) ? null : date;
+}
+function RefreshDelay({ date }: { date: string }) {
+  return <span style={{ display: 'block', color: '#f5b83d', fontSize: 12, margin: '4px 0' }}>
+    GitHub refresh/deployment delayed — awaiting the {date} update.
+  </span>;
+}
+
+function ChangesPanel({ changes, delayed, open, onClose }: { changes: any; delayed: string | null; open: (id: string) => void; onClose: () => void }) {
   const [all, setAll] = useState(false);
   const runs = [...(changes?.runs || [])].reverse();   // the file keeps them oldest first
   const shown = all ? runs : runs.slice(0, 6);
@@ -782,7 +801,8 @@ function ChangesPanel({ changes, open, onClose }: { changes: any; open: (id: str
                     background: 'rgba(12,14,20,0.98)', borderRight: `1px solid ${GRID}`, color: INK, padding: 16 }}>
       <button onClick={onClose} style={{ float: 'right', color: INK2 }} aria-label="Close">✕</button>
       <h2 style={{ fontSize: 18, fontWeight: 700 }}>What moved</h2>
-      {runs[0] && <p style={{ fontSize: 13, margin: '4px 0 2px' }}><b>{runWhen(runs[0])}:</b> {runSummary(runs[0])}.</p>}
+      {delayed && <RefreshDelay date={delayed} />}
+      {runs[0] && <p style={{ fontSize: 13, margin: '4px 0 2px' }}><b>{delayed ? runs[0].date : runWhen(runs[0])}:</b> {runSummary(runs[0])}.</p>}
       <p style={{ fontSize: 12, color: INK2, margin: '2px 0 10px' }}>
         What changed in the data at each weekly refresh: campuses, status, timeline entries, owners and users, filings. Follow it by {rss}.
       </p>
@@ -940,6 +960,7 @@ export default function Atlas() {
   const [folded, setFolded] = useState(() => typeof window !== 'undefined' && window.innerWidth < 640);
   const [growth, setGrowth] = useState(false);
   const [changes, setChanges] = useState<any>(null);
+  const [clock, setClock] = useState(Date.now);
   const [moved, setMoved] = useState(false);   // the "What moved" panel
   // Water filter: off, or only sites whose basin is high/extremely high (cat >= 3) on Aqueduct's
   // baseline water stress ('ws') or overall water risk ('wr').
@@ -1165,6 +1186,11 @@ export default function Atlas() {
     if (window.innerWidth < 900) setMoved(false);   // the panel and the dossier don't both fit
   };
   const latestRun = changes?.runs?.length ? changes.runs[changes.runs.length - 1] : null;
+  const delayed = overdueRefresh(changes, clock);
+  useEffect(() => {
+    const timer = window.setInterval(() => setClock(Date.now()), 60_000);
+    return () => window.clearInterval(timer);
+  }, []);
   useEffect(() => {
     if (features.length) document.title = selFeature ? pageTitle(selFeature.properties) : 'Compute Frontier';
   }, [selFeature, features.length]);
@@ -1182,11 +1208,12 @@ export default function Atlas() {
             style={{ marginLeft: 'auto', fontSize: 12, color: '#9aa4b2', padding: '0 2px' }}>{folded ? 'Filters ▾' : 'Hide ▴'}</button>
         </div>
         <div style={{ fontSize: 11, color: '#9aa4b2', marginBottom: 8 }}>Known data centers, and how they grow</div>
-        {latestRun && (
+        {(latestRun || delayed) && (
           <button onClick={() => { setMoved(true); setGrowth(false); }} style={{ display: 'block', width: '100%', textAlign: 'left', fontSize: 12,
                     marginBottom: 8, padding: '5px 8px', borderRadius: 6, background: '#151924', border: '1px solid #262b36' }}>
             <span style={{ color: '#f5b83d', fontWeight: 600 }}>What moved</span>{' '}
-            <span style={{ color: '#c3c9d4' }}>{runWhen(latestRun)}: {runSummary(latestRun)} →</span>
+            {delayed && <RefreshDelay date={delayed} />}
+            {latestRun && <span style={{ color: '#c3c9d4' }}>{delayed ? latestRun.date : runWhen(latestRun)}: {runSummary(latestRun)} →</span>}
           </button>)}
         <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search name, operator, country" aria-label="Search sites"
           style={{ width: '100%', padding: '6px 8px', borderRadius: 6, background: '#151924', border: '1px solid #262b36', fontSize: 13 }} />
@@ -1290,7 +1317,7 @@ export default function Atlas() {
       </div>
       {sel && <Dossier id={sel} feature={selFeature} onClose={() => setSel(null)} />}
       {growth && <GrowthPanel onClose={() => setGrowth(false)} />}
-      {moved && <ChangesPanel changes={changes} open={openSite} onClose={() => setMoved(false)} />}
+      {moved && <ChangesPanel changes={changes} delayed={delayed} open={openSite} onClose={() => setMoved(false)} />}
     </main>
   );
 }
