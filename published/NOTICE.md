@@ -14,7 +14,7 @@ that makes them is MIT-licensed; the data stays under each source's own terms:
 - Wikidata: CC0
 - US Energy Information Administration (EIA-860M, EIA-861), SEC EDGAR, EPA ECHO and the FCC
   Census Block API: US government works, public domain
-- `engine/data/planned.json` and `engine/data/reported_users.json` in the repository: our own
+- `engine/data/planned.json`, `engine/data/underwater.json` and `engine/data/reported_users.json` in the repository: our own
   research, each entry citing the pages it comes from
 
 Claims about companies cite their sources, and unconfirmed ones say "reported". Corrections:

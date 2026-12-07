@@ -1,17 +1,104 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0">
   <channel>
-    <title>Compute atlas: what changed</title>
-    <link>https://github.com/bgeier/compute-atlas</link>
+    <title>Compute Frontier: what changed</title>
+    <link>https://bgeier.github.io/compute-frontier/</link>
     <description>Weekly change log of the AI compute build-out: campuses, status, owners, scalers.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Changes 2026-12-07: 60 changes</title>
+      <link>https://bgeier.github.io/compute-frontier/</link>
+      <guid isPermaLink="false">compute-atlas-changes-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description>## Compute Frontier changes, 2026-12-07
+
+### Campuses
+
+- New campus: **China Mobile Horinger** (China Mobile, China, operational, 72 MW)
+- New campus: **China Unicom Hohhot** (China Unicom, China, under construction, 105 MW)
+
+### Status
+
+- **Google Red Oak**: under construction → **operational**: 2026-12-01 “Building 2 is estimated to be operational.” (inferred `**`)
+- **OpenAI Stargate UAE**: under construction → **operational**: 2026-12-01 “Building 1 and 2 are operational. The similar data center in Ajman, UAE was delayed by over a year, now due in December 2026 (compare [1](https://khaznadatacenters.com/press-release/khazna-expands-infrastructure-to-accelerate-uaes-leadersh…” (inferred `**`) ([source](https://khaznadatacenters.com/press-release/khazna-expands-infrastructure-to-accelerate-uaes-leadership-in-artificial-intelligence/))
+
+### Timeline
+
+- **Google Cedar Rapids**, new entry 2026-08-31: “Building 1 is nearing completion with seemingly all cooling installed. Building 2 has begun to install cooling and back up power equipment. Structures can be seen for 6 cooling towers which occupy half the space of a concrete foundation si…” (inferred `**`)
+- **Google Cedar Rapids**, new entry 2026-10-23: “Building 1 looks almost externally complete, with cooling towers and water tanks installed, and a finished substation. However, only about half of its backup generators are installed. This is unchanged since December 2025, which suggests G…” (inferred `**`)
+- **Google Cedar Rapids**, new entry 2027-08-28 (projected): “Building 2 is operational. Based on construction being about 8 months behind Building 1.” (inferred `**`); 349 MW, 811k H100e
+- **Google Cedar Rapids**, new entry 2027-12-26 (projected): “Building 3 is operational. Earlier satellite images suggest it was about 4 months behind Building 2.” (inferred `**`); 524 MW, 1.37M H100e
+- **Google Cedar Rapids**, new entry 2029-03-23 (projected): “Building 4 is operational. As of October 2026 its lot was still only cleared and in use as a laydown yard, about where Building 1 was in August 2024. We apply Building 1's time from that stage to operation (about 29 months), starting from…” (observed `†`); 698 MW, 2.48M H100e
+- **Google Cedar Rapids** MW (entry 2026-12-31): 105 → 175 (+70)
+- **Google Cedar Rapids** H100e (entry 2026-12-31): 193k → 323k (+130k)
+- **Google Cedar Rapids** capex (entry 2026-12-31): $3.30B → $5.49B (+$2.20B)
+- **Google Fort Wayne**, projected entry now past 2026-12-01: “Estimated operational date of Building 2.” (inferred `**`); 207 MW, 383k H100e
+- **Google Fort Wayne** MW: 0 → 173 (+173)
+- **Google Fort Wayne** H100e: 0 → 383k (+383k)
+- **Google Fort Wayne** capex: $0.00B → $6.55B (+$6.55B)
+- **Google Red Oak**, projected entry now past 2026-12-01: “Building 2 is estimated to be operational.” (inferred `**`); 185 MW, 279k H100e
+- **Google Red Oak** MW: 77 → 154 (+77)
+- **Google Red Oak** H100e: 108k → 279k (+171k)
+- **Google Red Oak** capex: $2.92B → $5.83B (+$2.92B)
+- **Meta Prometheus** MW: 471 → 676 (+205)
+- **Meta Prometheus** H100e: 536k → 770k (+234k)
+- **Meta Prometheus** capex: $17.84B → $25.61B (+$7.77B)
+- **OpenAI Stargate UAE**, projected entry now past 2026-12-01: “Building 1 and 2 are operational. The similar data center in Ajman, UAE was delayed by over a year, now due in December 2026 (compare [1](https://khaznadatacenters.com/press-release/khazna-expands-infrastructure-to-accelerate-uaes-leadersh…” (inferred `**`); 280 MW, 253k H100e ([source](https://khaznadatacenters.com/press-release/khazna-expands-infrastructure-to-accelerate-uaes-leadership-in-artificial-intelligence/))
+- **OpenAI Stargate UAE** MW: 0 → 200 (+200)
+- **OpenAI Stargate UAE** H100e: 0 → 253k (+253k)
+- **OpenAI Stargate UAE** capex: $0.00B → $7.58B (+$7.58B)
+- **VNET Bayin Ulanqab** H100e (entry 2025-07-01): 21k → 18k (−3k)
+- **VNET Bayin Ulanqab** H100e (entry 2025-08-01): 21k → 18k (−3k)
+- **VNET Bayin Ulanqab** H100e (entry 2025-11-01): 94k → 83k (−12k)
+- **VNET Bayin Ulanqab** H100e (entry 2025-12-01): 123k → 108k (−15k)
+- **VNET Bayin Ulanqab** H100e (entry 2026-03-05): 123k → 108k (−15k)
+- **VNET Bayin Ulanqab** H100e (entry 2026-05-06): 123k → 108k (−15k)
+- **VNET Bayin Ulanqab** H100e (entry 2027-09-01): 388k → 341k (−47k)
+- **VNET Bayin Ulanqab** H100e: 123k → 108k (−15k)
+
+### Surroundings
+
+- **Google Cedar Rapids**: new air permit nearby, HEAVISIDE LLC (2.9 km, data center)
+- **QTS Cedar Rapids**: new air permit nearby, HEAVISIDE LLC (4.7 km, data center)
+
+### Scalers
+
+- **Alphabet** 2022Q1 leases is now available at $2.12B
+- **Alphabet** 2022Q2 leases is now available at $1.97B
+- **Alphabet** 2022Q3 leases is now available at $2.21B
+- **Amazon** 2022Q1 debt is now available at $50.55B
+- **Amazon** 2022Q1 leases is now available at $20.93B
+- **Amazon** 2022Q2 debt is now available at $63.44B
+- **Amazon** 2022Q2 leases is now available at $18.42B
+- **Amazon** 2022Q3 debt is now available at $63.54B
+- **Amazon** 2022Q3 leases is now available at $16.63B
+- **Meta** 2022Q1 leases is now available at $0.60B
+- **Meta** 2022Q2 leases is now available at $0.61B
+- **Meta** 2022Q3 debt is now available at $9.92B
+- **Meta** 2022Q3 leases is now available at $0.58B
+- **Microsoft** 2022Q1 debt is now available at $49.93B
+- **Microsoft** 2022Q1 leases is now available at $14.54B
+- **Microsoft** 2022Q2 debt is now available at $49.78B
+- **Microsoft** 2022Q2 leases is now available at $14.90B
+- **Microsoft** 2022Q3 debt is now available at $48.62B
+- **Microsoft** 2022Q3 leases is now available at $14.63B
+- **Oracle** 2022Q1 debt is now available at $78.41B
+- **Oracle** 2022Q2 debt is now available at $75.86B
+- **Oracle** 2022Q3 debt is now available at $91.58B
+- **Oracle** 2022Q4 debt is now available at $90.92B
+
+**Totals:** 111 campuses (+2), 12.61 GW operational (+0.81), 17.30M H100e (+1.13M)
+
+Basis marks: cited (no mark), `**` inferred by Epoch, `†` observed (usually imagery).
+</description>
+    </item>
     <item>
       <title>Changes 2026-11-30: 2 changes</title>
-      <link>https://github.com/bgeier/compute-atlas</link>
+      <link>https://bgeier.github.io/compute-frontier/</link>
       <guid isPermaLink="false">compute-atlas-changes-2026-11-30</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <description>## Compute atlas changes, 2026-11-30
+      <description>## Compute Frontier changes, 2026-11-30
 
 ### Timeline
 
@@ -19,7 +106,7 @@
 
 ### Scalers
 
-- **Oracle** 2022Q4 debt: $90.92B → none
+- **Oracle** 2022Q4 debt is unavailable in this export (previously $90.92B)
 
 **Totals:** 109 campuses (+0), 11.80 GW operational (+0.00), 16.17M H100e (+0.00M)
 
@@ -28,10 +115,10 @@ Basis marks: cited (no mark), `**` inferred by Epoch, `†` observed (usually im
     </item>
     <item>
       <title>Changes 2026-11-29: no changes</title>
-      <link>https://github.com/bgeier/compute-atlas</link>
+      <link>https://bgeier.github.io/compute-frontier/</link>
       <guid isPermaLink="false">compute-atlas-changes-2026-11-29</guid>
       <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-      <description>## Compute atlas changes, 2026-11-29
+      <description>## Compute Frontier changes, 2026-11-29
 
 No changes since 2026-11-29.
 
