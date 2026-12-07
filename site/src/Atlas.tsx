@@ -636,7 +636,9 @@ function Scorecard({ card }: { card: any }) {
       </div>
       <p style={{ fontSize: 10, color: '#6b7280', marginTop: 4 }}>
         Families: Build (MW added in the last 4 quarters, MW due in the next 4), Funding strain (new debt + leases as a share of capex,
-        debt ÷ operating cash flow, interest ÷ operating cash flow) and Siting risk (share of MW in high water-stress basins). Rank product:
+        debt ÷ operating cash flow, interest ÷ operating cash flow). {fams.some((f) => f.name === 'Siting risk')
+          ? 'This older export also scores Siting risk; the next refresh moves water stress to context only.'
+          : 'Water stress is contextual only: basin exposure is not actual water consumption.'} Rank product:
         each metric ranks the scalers that report it (1 = best), stretched to 1–{n} when fewer report it; a family’s score is the geometric
         mean of its ranks and the score is the geometric mean of the families scored, so each counts equally. Green: top third, red: bottom
         third. Range: the position when any one family is left out. Trailing four quarters to the last completed quarter.
