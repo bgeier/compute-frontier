@@ -6,7 +6,7 @@
  *
  * Site names, tags and links come from public sources: render them as text, never as HTML.
  */
-import { Fragment, useEffect, useMemo, useRef, useState } from 'react';
+import { Fragment, useEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
 import 'maplibre-gl/dist/maplibre-gl.css';
 
 // Data files sit next to the page, under the base path (ATLAS_BASE, default /compute-atlas/).
@@ -57,8 +57,69 @@ const STATUS_COLOR: Record<string, string> = {
 
 type Feature = { type?: 'Feature'; geometry: { type?: 'Point'; coordinates: [number, number] }; properties: any };
 
-// The "From orbit" imagery section waits for our own Sentinel-2 chips (#11); third-party
-// imagery tiles (EOX, Esri) are out (#12).
+// ── From orbit: our own yearly Sentinel-2 chips (#11), made by engine/imagery.py ───────────────
+// Third-party imagery tiles (EOX, Esri) are out (#12). Chips sit at data/imagery/<slug>/.
+const CHIP_KM = 2.56;   // 256 px x 10 m
+const chipSlug = (id: string) => id.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+
+function FromOrbit({ id, name }: { id: string; name: string }) {
+  const [idx, setIdx] = useState<{ years: Record<string, any>; ys: string[] } | null>(null);
+  const [i, setI] = useState(0);
+  const [playing, setPlaying] = useState(false);
+  const dir = `${DATA}imagery/${chipSlug(id)}/`;
+  useEffect(() => {
+    setIdx(null); setPlaying(false);
+    let dead = false;
+    getJSON(`imagery/${chipSlug(id)}/index.json`).then((d) => {
+      if (dead || !d || typeof d.years !== 'object') return;
+      const ys = Object.keys(d.years).filter((y) => /^\d{4}$/.test(y) && d.years[y]?.bytes > 0).sort();
+      if (!ys.length) return;
+      ys.forEach((y) => { new Image().src = `${dir}${y}.webp`; });   // preload, so the slider and play are smooth
+      setIdx({ years: d.years, ys }); setI(ys.length - 1);
+    }).catch(() => {});
+    return () => { dead = true; };
+  }, [id]);
+  useEffect(() => {
+    if (!playing || !idx) return;
+    const t = setInterval(() => setI((k) => (k + 1) % idx.ys.length), 800);
+    return () => clearInterval(t);
+  }, [playing, idx]);
+  if (!idx) return null;
+  const y = idx.ys[Math.min(i, idx.ys.length - 1)];
+  const e = idx.years[y] || {};
+  const dates = (e.scenes || []).map((x: any) => String(x.date || '')).filter((x: string) => /^\d{4}-\d{2}-\d{2}$/.test(x)).sort();
+  const partial = String(e.generated_at || '') < `${y}-09-30`;
+  const btn: CSSProperties = { color: '#e6e9ef', border: '1px solid #262b36', borderRadius: 4, padding: '1px 8px', fontSize: 12, lineHeight: '20px' };
+  const pill: CSSProperties = { position: 'absolute', background: 'rgba(12,14,20,0.8)', color: '#e6e9ef', borderRadius: 3, padding: '1px 6px', fontSize: 12 };
+  return (<>
+    <h3 style={{ fontSize: 13, fontWeight: 600, margin: '14px 0 6px' }}>Each summer from orbit</h3>
+    <div style={{ position: 'relative', width: '100%', aspectRatio: '1 / 1', background: '#0b0d12', borderRadius: 4, overflow: 'hidden' }}>
+      <img src={`${dir}${y}.webp`} alt={`Sentinel-2 image of ${name}, summer ${y}`} width={256} height={256}
+        style={{ width: '100%', height: '100%', display: 'block' }} />
+      <span style={{ ...pill, top: 6, left: 6, fontWeight: 700 }}>{y}{partial ? ' (season so far)' : ''}</span>
+      <div style={{ ...pill, bottom: 6, left: 6, width: `${100 / CHIP_KM}%`, padding: '2px 0 1px', textAlign: 'center' }}>
+        <div style={{ borderBottom: '2px solid #e6e9ef', borderLeft: '2px solid #e6e9ef', borderRight: '2px solid #e6e9ef', height: 4 }} />
+        <span style={{ fontSize: 10 }}>1 km</span>
+      </div>
+    </div>
+    {idx.ys.length > 1 && (
+      <div style={{ display: 'flex', gap: 6, alignItems: 'center', marginTop: 6 }}>
+        <button style={btn} onClick={() => setPlaying((p) => !p)} aria-label={playing ? 'Pause' : 'Play the years'}>{playing ? '❚❚' : '▶'}</button>
+        <span style={{ fontSize: 11, color: '#9aa4b2' }}>{idx.ys[0]}</span>
+        <input type="range" min={0} max={idx.ys.length - 1} step={1} value={i} aria-label="Year"
+          onChange={(ev) => { setPlaying(false); setI(+ev.target.value); }} style={{ flex: 1, accentColor: '#4fb3ff' }} />
+        <span style={{ fontSize: 11, color: '#9aa4b2' }}>{idx.ys[idx.ys.length - 1]}</span>
+      </div>)}
+    <div style={{ fontSize: 10, color: '#6b7280', marginTop: 6, lineHeight: 1.5 }}>
+      Median of {e.clear_scenes} cloud-free Sentinel-2 scene{e.clear_scenes === 1 ? '' : 's'}
+      {dates.length ? ` from ${dates[0]} to ${dates[dates.length - 1]}` : ''}, June to September; {CHIP_KM} km across, 10 m pixels,
+      centred on Epoch's map point, one colour stretch for every year so they compare.
+      {e.filled != null && e.filled < 0.9 ? ' Some bright roofs read as cloud in every scene; those pixels come from all scenes.' : ''}
+      {' '}Contains modified Copernicus Sentinel data {y}, from{' '}
+      <a href="https://planetarycomputer.microsoft.com/dataset/sentinel-2-l2a" target="_blank" rel="noopener noreferrer" style={{ color: '#4fb3ff' }}>Microsoft Planetary Computer</a>.
+    </div>
+  </>);
+}
 
 function PowerChart({ timeline }: { timeline: any[] }) {
   const pts = timeline.filter((t) => t.date && t.power_mw != null);
@@ -366,6 +427,7 @@ function Dossier({ id, feature, onClose }: { id: string; feature?: Feature; onCl
             No dossier for {s.source === 'osm' ? 'OpenStreetMap' : 'PeeringDB'} sites yet: this is what the map knows.
           </p>
         </>)}
+        {s.source === 'epoch' && <FromOrbit id={id} name={s.name} />}
         {s.timeline?.length > 0 && (<>
           <h3 style={{ fontSize: 13, fontWeight: 600, margin: '14px 0 6px' }}>Timeline (Epoch AI)</h3>
           <div style={{ fontSize: 11, color: '#9aa4b2', marginBottom: 6 }}>
@@ -1252,7 +1314,7 @@ export default function Atlas() {
           </div>)}
         <div style={{ fontSize: 10, color: '#6b7280', marginTop: 8 }}>
           Data: Epoch AI “AI data centers” (CC-BY 4.0) · © OpenStreetMap contributors (ODbL){sources.some((x) => x.key === 'peeringdb') ? ' · PeeringDB' : ''} · WRI
-          Aqueduct 4.0 (CC-BY 4.0) · EPA ECHO · EIA-860M, EIA-861 · SEC EDGAR · Wikidata (CC0) · FCC · NASA HAQAST / Copernicus Sentinel-5P NO₂: Goldberg (GWU), 2024, NASA
+          Aqueduct 4.0 (CC-BY 4.0) · EPA ECHO · EIA-860M, EIA-861 · SEC EDGAR · Wikidata (CC0) · FCC · Copernicus Sentinel-2 (modified), via Microsoft Planetary Computer · NASA HAQAST / Copernicus Sentinel-5P NO₂: Goldberg (GWU), 2024, NASA
           GES DISC, doi:<a href="https://doi.org/10.5067/ACADNS5UBWPQ" target="_blank" rel="noopener noreferrer" style={{ color: '#6b7280' }}>10.5067/ACADNS5UBWPQ</a> ·
           Basemap: <a href="https://openfreemap.org" target="_blank" rel="noopener noreferrer" style={{ color: '#6b7280' }}>OpenFreeMap</a>, OpenMapTiles.
           {exported && !isNaN(+exported) && <> Data exported {exported.toISOString().slice(0, 10)}.</>}

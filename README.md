@@ -96,6 +96,7 @@ and settings are in [.devcontainer/README.md](.devcontainer/README.md).
 | `engine/checks.py`, `engine/changes.py` | Pre-publish checks and the weekly change log |
 | `engine/power.py`, `engine/utility.py`, `engine/surroundings.py`, `engine/scalers.py` | Power, utility, surroundings and company scorecard |
 | `engine/connections.py`, `engine/companies.py`, `engine/dedup.py` | Owner and user links, company headquarters, and OSM-to-Epoch dedup |
+| `engine/imagery.py` | Yearly Sentinel-2 chips per campus, made monthly by `.github/workflows/imagery.yml` |
 | `engine/data/` | Hand-kept data: planned projects, reported users, company headquarters |
 | `site/` | The static site (Vite, React, MapLibre) |
 | `integrations/osiris/` | The atlas page for the local globe app |
@@ -105,7 +106,8 @@ and settings are in [.devcontainer/README.md](.devcontainer/README.md).
 
 Epoch AI, "AI data centers" (CC BY 4.0) · © OpenStreetMap contributors (ODbL) · US Energy
 Information Administration, EIA-860M and EIA-861 · SEC EDGAR · WRI Aqueduct 4.0 (CC BY 4.0) ·
-EPA ECHO · NASA and Copernicus Sentinel-5P · Wikidata (CC0) · FCC Census Block API · basemap by
+EPA ECHO · NASA and Copernicus Sentinel-5P · yearly campus images made from Copernicus Sentinel-2
+(contains modified Copernicus Sentinel data), via Microsoft Planetary Computer · Wikidata (CC0) · FCC Census Block API · basemap by
 OpenFreeMap and OpenMapTiles.
 
 The local app also uses PeeringDB, Sentinel-2 cloudless by EOX IT Services GmbH (contains modified
