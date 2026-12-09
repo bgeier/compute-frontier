@@ -1,0 +1,1184 @@
+{
+ "campus": "epoch:meta-bowling-green",
+ "lat": 41.467318,
+ "lon": -83.63612900000001,
+ "years": {
+  "2017": {
+   "bounds": [
+    278580.0,
+    4595270.0,
+    281140.0,
+    4592710.0
+   ],
+   "bytes": 8268,
+   "clear_scenes": 10,
+   "credit": "Contains modified Copernicus Sentinel data 2017",
+   "crs": "EPSG:32617",
+   "filled": 1.0,
+   "generated_at": "2026-12-09T03:13:27Z",
+   "scenes": [
+    {
+     "baseline": "02.12",
+     "clear": 0.776,
+     "cloud_cover": 7.3,
+     "date": "2017-06-24",
+     "id": "S2A_MSIL2A_20170624T162331_R040_T17TKF_20210210T012548"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.852,
+     "cloud_cover": 0.9,
+     "date": "2017-07-02",
+     "id": "S2B_MSIL2A_20170702T163319_R083_T17TKG_20210210T035801"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.984,
+     "cloud_cover": 0.2,
+     "date": "2017-07-09",
+     "id": "S2B_MSIL2A_20170709T162339_R040_T16TGL_20210210T064929"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.989,
+     "cloud_cover": 6.2,
+     "date": "2017-07-29",
+     "id": "S2B_MSIL2A_20170729T161859_R040_T17TKF_20210210T163036"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.986,
+     "cloud_cover": 7.7,
+     "date": "2017-08-16",
+     "id": "S2A_MSIL2A_20170816T162901_R083_T16TGM_20210201T012310"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.849,
+     "cloud_cover": 15.8,
+     "date": "2017-08-23",
+     "id": "S2A_MSIL2A_20170823T161901_R040_T17TKF_20210201T074135"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.727,
+     "cloud_cover": 22.5,
+     "date": "2017-09-05",
+     "id": "S2A_MSIL2A_20170905T162901_R083_T17TKF_20201015T050744"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.556,
+     "cloud_cover": 45.9,
+     "date": "2017-09-07",
+     "id": "S2B_MSIL2A_20170907T161859_R040_T16TGL_20210201T211226"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.856,
+     "cloud_cover": 35.3,
+     "date": "2017-09-12",
+     "id": "S2A_MSIL2A_20170912T161901_R040_T16TGL_20210202T010244"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.984,
+     "cloud_cover": 3.9,
+     "date": "2017-09-25",
+     "id": "S2A_MSIL2A_20170925T163021_R083_T17TKF_20201015T055827"
+    }
+   ],
+   "searched": 16,
+   "seconds": 7.3,
+   "year": 2017
+  },
+  "2018": {
+   "bounds": [
+    278580.0,
+    4595270.0,
+    281140.0,
+    4592710.0
+   ],
+   "bytes": 8350,
+   "clear_scenes": 16,
+   "credit": "Contains modified Copernicus Sentinel data 2018",
+   "crs": "EPSG:32617",
+   "filled": 1.0,
+   "generated_at": "2026-12-09T03:13:36Z",
+   "scenes": [
+    {
+     "baseline": "02.12",
+     "clear": 0.99,
+     "cloud_cover": 0.5,
+     "date": "2018-06-04",
+     "id": "S2B_MSIL2A_20180604T161859_R040_T16TGL_20201026T154504"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.891,
+     "cloud_cover": 16.8,
+     "date": "2018-06-17",
+     "id": "S2B_MSIL2A_20180617T162829_R083_T17TKF_20201011T232136"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.983,
+     "cloud_cover": 2.1,
+     "date": "2018-06-29",
+     "id": "S2A_MSIL2A_20180629T161901_R040_T17TKG_20201012T034648"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.899,
+     "cloud_cover": 10.0,
+     "date": "2018-07-04",
+     "id": "S2B_MSIL2A_20180704T162029_R040_T17TKG_20201011T120126"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.988,
+     "cloud_cover": 0.7,
+     "date": "2018-07-07",
+     "id": "S2B_MSIL2A_20180707T163209_R083_T17TKF_20201011T131026"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.991,
+     "cloud_cover": 0.6,
+     "date": "2018-07-09",
+     "id": "S2A_MSIL2A_20180709T161901_R040_T16TGM_20201011T134451"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.992,
+     "cloud_cover": 9.7,
+     "date": "2018-07-12",
+     "id": "S2A_MSIL2A_20180712T162901_R083_T17TKF_20201011T145512"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.537,
+     "cloud_cover": 16.4,
+     "date": "2018-07-17",
+     "id": "S2B_MSIL2A_20180717T162829_R083_T17TKG_20201011T170012"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.993,
+     "cloud_cover": 2.7,
+     "date": "2018-08-11",
+     "id": "S2A_MSIL2A_20180811T162901_R083_T16TGL_20201011T001541"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.971,
+     "cloud_cover": 9.0,
+     "date": "2018-08-13",
+     "id": "S2B_MSIL2A_20180813T161859_R040_T16TGM_20201011T012300"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.99,
+     "cloud_cover": 9.9,
+     "date": "2018-08-18",
+     "id": "S2A_MSIL2A_20180818T161901_R040_T17TKG_20201011T032947"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.987,
+     "cloud_cover": 0.3,
+     "date": "2018-08-23",
+     "id": "S2B_MSIL2A_20180823T161819_R040_T16TGL_20201011T060512"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.812,
+     "cloud_cover": 8.9,
+     "date": "2018-08-28",
+     "id": "S2A_MSIL2A_20180828T161901_R040_T16TGL_20201027T054633"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.985,
+     "cloud_cover": 7.3,
+     "date": "2018-08-31",
+     "id": "S2A_MSIL2A_20180831T162901_R083_T17TKG_20201103T182935"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.985,
+     "cloud_cover": 1.4,
+     "date": "2018-09-05",
+     "id": "S2B_MSIL2A_20180905T163009_R083_T16TGM_20201103T211141"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.953,
+     "cloud_cover": 3.9,
+     "date": "2018-09-30",
+     "id": "S2A_MSIL2A_20180930T163101_R083_T16TGL_20201009T063309"
+    }
+   ],
+   "searched": 16,
+   "seconds": 9.4,
+   "year": 2018
+  },
+  "2019": {
+   "bounds": [
+    278580.0,
+    4595270.0,
+    281140.0,
+    4592710.0
+   ],
+   "bytes": 7164,
+   "clear_scenes": 15,
+   "credit": "Contains modified Copernicus Sentinel data 2019",
+   "crs": "EPSG:32617",
+   "filled": 1.0,
+   "generated_at": "2026-12-09T03:13:44Z",
+   "scenes": [
+    {
+     "baseline": "02.12",
+     "clear": 0.7,
+     "cloud_cover": 3.4,
+     "date": "2019-06-02",
+     "id": "S2B_MSIL2A_20190602T162839_R083_T17TKG_20201005T212029"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.989,
+     "cloud_cover": 1.4,
+     "date": "2019-06-14",
+     "id": "S2A_MSIL2A_20190614T161901_R040_T16TGL_20201006T020417"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.991,
+     "cloud_cover": 0.7,
+     "date": "2019-07-09",
+     "id": "S2B_MSIL2A_20190709T161839_R040_T17TKF_20201005T114507"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.97,
+     "cloud_cover": 4.3,
+     "date": "2019-07-12",
+     "id": "S2B_MSIL2A_20190712T162839_R083_T16TGL_20201005T131014"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.986,
+     "cloud_cover": 2.2,
+     "date": "2019-07-14",
+     "id": "S2A_MSIL2A_20190714T161911_R040_T16TGM_20201005T135412"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.745,
+     "cloud_cover": 3.9,
+     "date": "2019-07-24",
+     "id": "S2A_MSIL2A_20190724T161911_R040_T17TKG_20201005T185849"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.994,
+     "cloud_cover": 0.2,
+     "date": "2019-08-01",
+     "id": "S2B_MSIL2A_20190801T162839_R083_T16TGM_20201004T191953"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.986,
+     "cloud_cover": 1.4,
+     "date": "2019-08-03",
+     "id": "S2A_MSIL2A_20190803T161911_R040_T16TGL_20201004T195459"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.959,
+     "cloud_cover": 1.4,
+     "date": "2019-08-28",
+     "id": "S2B_MSIL2A_20190828T161839_R040_T16TGL_20201005T060926"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.963,
+     "cloud_cover": 7.9,
+     "date": "2019-09-02",
+     "id": "S2A_MSIL2A_20190902T161901_R040_T16TGM_20201004T082302"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.99,
+     "cloud_cover": 5.5,
+     "date": "2019-09-10",
+     "id": "S2B_MSIL2A_20190910T162839_R083_T16TGL_20201004T114016"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.806,
+     "cloud_cover": 13.7,
+     "date": "2019-09-12",
+     "id": "S2A_MSIL2A_20190912T161901_R040_T17TKF_20201004T121524"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.991,
+     "cloud_cover": 1.4,
+     "date": "2019-09-20",
+     "id": "S2B_MSIL2A_20190920T162949_R083_T17TKF_20201004T152923"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.972,
+     "cloud_cover": 1.3,
+     "date": "2019-09-22",
+     "id": "S2A_MSIL2A_20190922T162001_R040_T16TGL_20201004T160315"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.718,
+     "cloud_cover": 3.8,
+     "date": "2019-09-30",
+     "id": "S2B_MSIL2A_20190930T163049_R083_T17TKF_20201004T185733"
+    }
+   ],
+   "searched": 16,
+   "seconds": 8.4,
+   "year": 2019
+  },
+  "2020": {
+   "bounds": [
+    278580.0,
+    4595270.0,
+    281140.0,
+    4592710.0
+   ],
+   "bytes": 5742,
+   "clear_scenes": 16,
+   "credit": "Contains modified Copernicus Sentinel data 2020",
+   "crs": "EPSG:32617",
+   "filled": 1.0,
+   "generated_at": "2026-12-09T03:13:54Z",
+   "scenes": [
+    {
+     "baseline": "02.12",
+     "clear": 0.992,
+     "cloud_cover": 1.0,
+     "date": "2020-06-06",
+     "id": "S2B_MSIL2A_20200606T162839_R083_T16TGL_20200826T102725"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.992,
+     "cloud_cover": 0.1,
+     "date": "2020-06-08",
+     "id": "S2A_MSIL2A_20200608T161911_R040_T17TKF_20200826T143922"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.914,
+     "cloud_cover": 3.5,
+     "date": "2020-06-11",
+     "id": "S2A_MSIL2A_20200611T162901_R083_T16TGM_20200826T234139"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.994,
+     "cloud_cover": 3.5,
+     "date": "2020-06-13",
+     "id": "S2B_MSIL2A_20200613T161829_R040_T17TKG_20200827T070624"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.992,
+     "cloud_cover": 0.2,
+     "date": "2020-07-01",
+     "id": "S2A_MSIL2A_20200701T162901_R083_T16TGL_20200824T194544"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.988,
+     "cloud_cover": 3.6,
+     "date": "2020-07-03",
+     "id": "S2B_MSIL2A_20200703T161829_R040_T17TKG_20200825T025810"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.983,
+     "cloud_cover": 4.6,
+     "date": "2020-07-18",
+     "id": "S2A_MSIL2A_20200718T161911_R040_T17TKF_20201027T082740"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.99,
+     "cloud_cover": 0.4,
+     "date": "2020-08-15",
+     "id": "S2B_MSIL2A_20200815T162839_R083_T17TKG_20200818T095529"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.991,
+     "cloud_cover": 0.2,
+     "date": "2020-08-20",
+     "id": "S2A_MSIL2A_20200820T162901_R083_T17TKF_20200908T101830"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.988,
+     "cloud_cover": 0.6,
+     "date": "2020-08-22",
+     "id": "S2B_MSIL2A_20200822T161829_R040_T17TKF_20201027T090729"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.989,
+     "cloud_cover": 1.3,
+     "date": "2020-08-27",
+     "id": "S2A_MSIL2A_20200827T161911_R040_T16TGM_20200907T083423"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.991,
+     "cloud_cover": 0.4,
+     "date": "2020-09-04",
+     "id": "S2B_MSIL2A_20200904T162839_R083_T16TGM_20201027T145614"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.975,
+     "cloud_cover": 1.7,
+     "date": "2020-09-16",
+     "id": "S2A_MSIL2A_20200916T161921_R040_T17TKG_20200918T123503"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.991,
+     "cloud_cover": 0.2,
+     "date": "2020-09-19",
+     "id": "S2A_MSIL2A_20200919T162951_R083_T16TGL_20200922T200856"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.993,
+     "cloud_cover": 0.2,
+     "date": "2020-09-21",
+     "id": "S2B_MSIL2A_20200921T161859_R040_T16TGL_20200924T101535"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.993,
+     "cloud_cover": 4.3,
+     "date": "2020-09-24",
+     "id": "S2B_MSIL2A_20200924T162929_R083_T16TGL_20200926T123549"
+    }
+   ],
+   "searched": 16,
+   "seconds": 9.3,
+   "year": 2020
+  },
+  "2021": {
+   "bounds": [
+    278580.0,
+    4595270.0,
+    281140.0,
+    4592710.0
+   ],
+   "bytes": 5912,
+   "clear_scenes": 16,
+   "credit": "Contains modified Copernicus Sentinel data 2021",
+   "crs": "EPSG:32617",
+   "filled": 1.0,
+   "generated_at": "2026-12-09T03:14:03Z",
+   "scenes": [
+    {
+     "baseline": "02.12",
+     "clear": 0.974,
+     "cloud_cover": 4.8,
+     "date": "2021-06-06",
+     "id": "S2A_MSIL2A_20210606T162901_R083_T16TGM_20210609T205044"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.871,
+     "cloud_cover": 3.6,
+     "date": "2021-06-13",
+     "id": "S2A_MSIL2A_20210613T161901_R040_T17TKG_20210615T030339"
+    },
+    {
+     "baseline": "02.12",
+     "clear": 0.993,
+     "cloud_cover": 2.4,
+     "date": "2021-06-16",
+     "id": "S2A_MSIL2A_20210616T162901_R083_T16TGL_20210617T054418"
+    },
+    {
+     "baseline": "03.00",
+     "clear": 0.842,
+     "cloud_cover": 2.0,
+     "date": "2021-07-06",
+     "id": "S2A_MSIL2A_20210706T162901_R083_T16TGL_20210713T053249"
+    },
+    {
+     "baseline": "03.00",
+     "clear": 0.993,
+     "cloud_cover": 0.6,
+     "date": "2021-07-18",
+     "id": "S2B_MSIL2A_20210718T161829_R040_T17TKG_20210719T030224"
+    },
+    {
+     "baseline": "03.00",
+     "clear": 0.992,
+     "cloud_cover": 0.1,
+     "date": "2021-07-26",
+     "id": "S2A_MSIL2A_20210726T162901_R083_T17TKF_20210727T031433"
+    },
+    {
+     "baseline": "03.00",
+     "clear": 0.992,
+     "cloud_cover": 0.6,
+     "date": "2021-07-28",
+     "id": "S2B_MSIL2A_20210728T161829_R040_T16TGM_20210729T031659"
+    },
+    {
+     "baseline": "03.00",
+     "clear": 0.991,
+     "cloud_cover": 1.2,
+     "date": "2021-08-05",
+     "id": "S2A_MSIL2A_20210805T162901_R083_T16TGL_20210806T035250"
+    },
+    {
+     "baseline": "03.00",
+     "clear": 0.889,
+     "cloud_cover": 5.0,
+     "date": "2021-08-15",
+     "id": "S2A_MSIL2A_20210815T162901_R083_T16TGM_20210816T054948"
+    },
+    {
+     "baseline": "03.00",
+     "clear": 0.991,
+     "cloud_cover": 7.1,
+     "date": "2021-09-01",
+     "id": "S2A_MSIL2A_20210901T161901_R040_T16TGM_20210902T032646"
+    },
+    {
+     "baseline": "03.00",
+     "clear": 0.966,
+     "cloud_cover": 2.3,
+     "date": "2021-09-06",
+     "id": "S2B_MSIL2A_20210906T161829_R040_T16TGM_20210907T055854"
+    },
+    {
+     "baseline": "03.00",
+     "clear": 0.989,
+     "cloud_cover": 1.0,
+     "date": "2021-09-16",
+     "id": "S2B_MSIL2A_20210916T161829_R040_T17TKF_20210917T060741"
+    },
+    {
+     "baseline": "03.00",
+     "clear": 0.992,
+     "cloud_cover": 0.1,
+     "date": "2021-09-19",
+     "id": "S2B_MSIL2A_20210919T162849_R083_T16TGL_20210920T033020"
+    },
+    {
+     "baseline": "03.00",
+     "clear": 0.988,
+     "cloud_cover": 0.2,
+     "date": "2021-09-24",
+     "id": "S2A_MSIL2A_20210924T163021_R083_T16TGL_20210925T174253"
+    },
+    {
+     "baseline": "03.00",
+     "clear": 0.989,
+     "cloud_cover": 0.2,
+     "date": "2021-09-26",
+     "id": "S2B_MSIL2A_20210926T161929_R040_T16TGL_20210927T055756"
+    },
+    {
+     "baseline": "03.00",
+     "clear": 0.938,
+     "cloud_cover": 0.1,
+     "date": "2021-09-29",
+     "id": "S2B_MSIL2A_20210929T162949_R083_T17TKF_20210930T062138"
+    }
+   ],
+   "searched": 16,
+   "seconds": 9.2,
+   "year": 2021
+  },
+  "2022": {
+   "bounds": [
+    278580.0,
+    4595270.0,
+    281140.0,
+    4592710.0
+   ],
+   "bytes": 9256,
+   "clear_scenes": 13,
+   "credit": "Contains modified Copernicus Sentinel data 2022",
+   "crs": "EPSG:32617",
+   "filled": 1.0,
+   "generated_at": "2026-12-09T03:14:12Z",
+   "scenes": [
+    {
+     "baseline": "04.00",
+     "clear": 1.0,
+     "cloud_cover": 0.8,
+     "date": "2022-06-03",
+     "id": "S2B_MSIL2A_20220603T161829_R040_T16TGL_20220604T080015"
+    },
+    {
+     "baseline": "05.10",
+     "clear": 1.0,
+     "cloud_cover": 0.0,
+     "date": "2022-06-18",
+     "id": "S2A_MSIL2A_20220618T161841_R040_T17TKG_20240628T022543"
+    },
+    {
+     "baseline": "04.00",
+     "clear": 1.0,
+     "cloud_cover": 0.0,
+     "date": "2022-06-21",
+     "id": "S2A_MSIL2A_20220621T162911_R083_T17TKG_20220622T103842"
+    },
+    {
+     "baseline": "04.00",
+     "clear": 1.0,
+     "cloud_cover": 0.1,
+     "date": "2022-06-23",
+     "id": "S2B_MSIL2A_20220623T161839_R040_T16TGM_20220624T045702"
+    },
+    {
+     "baseline": "05.10",
+     "clear": 1.0,
+     "cloud_cover": 0.0,
+     "date": "2022-06-28",
+     "id": "S2A_MSIL2A_20220628T161841_R040_T17TKG_20240630T085903"
+    },
+    {
+     "baseline": "04.00",
+     "clear": 1.0,
+     "cloud_cover": 0.1,
+     "date": "2022-07-03",
+     "id": "S2B_MSIL2A_20220703T161839_R040_T16TGL_20220704T023927"
+    },
+    {
+     "baseline": "04.00",
+     "clear": 0.999,
+     "cloud_cover": 1.7,
+     "date": "2022-07-21",
+     "id": "S2A_MSIL2A_20220721T162851_R083_T17TKG_20220724T001915"
+    },
+    {
+     "baseline": "05.10",
+     "clear": 0.986,
+     "cloud_cover": 21.4,
+     "date": "2022-07-28",
+     "id": "S2A_MSIL2A_20220728T161841_R040_T17TKF_20240715T213358"
+    },
+    {
+     "baseline": "04.00",
+     "clear": 1.0,
+     "cloud_cover": 9.9,
+     "date": "2022-08-12",
+     "id": "S2B_MSIL2A_20220812T161829_R040_T16TGM_20220813T030842"
+    },
+    {
+     "baseline": "04.00",
+     "clear": 0.57,
+     "cloud_cover": 7.3,
+     "date": "2022-08-17",
+     "id": "S2A_MSIL2A_20220817T161841_R040_T17TKG_20220818T064208"
+    },
+    {
+     "baseline": "04.00",
+     "clear": 1.0,
+     "cloud_cover": 8.5,
+     "date": "2022-08-27",
+     "id": "S2A_MSIL2A_20220827T161841_R040_T16TGM_20220829T084346"
+    },
+    {
+     "baseline": "04.00",
+     "clear": 1.0,
+     "cloud_cover": 0.0,
+     "date": "2022-09-01",
+     "id": "S2B_MSIL2A_20220901T161829_R040_T17TKG_20220902T074726"
+    },
+    {
+     "baseline": "04.00",
+     "clear": 0.957,
+     "cloud_cover": 0.2,
+     "date": "2022-09-14",
+     "id": "S2B_MSIL2A_20220914T162839_R083_T16TGM_20220915T051909"
+    }
+   ],
+   "searched": 16,
+   "seconds": 8.9,
+   "year": 2022
+  },
+  "2023": {
+   "bounds": [
+    278580.0,
+    4595270.0,
+    281140.0,
+    4592710.0
+   ],
+   "bytes": 6952,
+   "clear_scenes": 14,
+   "credit": "Contains modified Copernicus Sentinel data 2023",
+   "crs": "EPSG:32617",
+   "filled": 1.0,
+   "generated_at": "2026-12-09T03:14:20Z",
+   "scenes": [
+    {
+     "baseline": "05.09",
+     "clear": 1.0,
+     "cloud_cover": 1.1,
+     "date": "2023-06-01",
+     "id": "S2B_MSIL2A_20230601T162839_R083_T16TGM_20230602T004330"
+    },
+    {
+     "baseline": "05.09",
+     "clear": 1.0,
+     "cloud_cover": 0.6,
+     "date": "2023-06-08",
+     "id": "S2B_MSIL2A_20230608T161829_R040_T16TGL_20230608T212650"
+    },
+    {
+     "baseline": "05.09",
+     "clear": 1.0,
+     "cloud_cover": 20.9,
+     "date": "2023-06-18",
+     "id": "S2B_MSIL2A_20230618T161829_R040_T16TGM_20230618T215544"
+    },
+    {
+     "baseline": "05.10",
+     "clear": 1.0,
+     "cloud_cover": 17.0,
+     "date": "2023-06-21",
+     "id": "S2B_MSIL2A_20230621T162839_R083_T16TGM_20240925T130436"
+    },
+    {
+     "baseline": "05.09",
+     "clear": 0.744,
+     "cloud_cover": 14.9,
+     "date": "2023-07-11",
+     "id": "S2B_MSIL2A_20230711T162839_R083_T16TGL_20230712T001458"
+    },
+    {
+     "baseline": "05.09",
+     "clear": 1.0,
+     "cloud_cover": 9.8,
+     "date": "2023-07-18",
+     "id": "S2B_MSIL2A_20230718T161839_R040_T16TGM_20230718T213729"
+    },
+    {
+     "baseline": "05.10",
+     "clear": 0.632,
+     "cloud_cover": 5.9,
+     "date": "2023-07-31",
+     "id": "S2B_MSIL2A_20230731T162839_R083_T17TKG_20241007T211130"
+    },
+    {
+     "baseline": "05.09",
+     "clear": 0.978,
+     "cloud_cover": 23.9,
+     "date": "2023-08-10",
+     "id": "S2B_MSIL2A_20230810T162839_R083_T17TKF_20230811T134237"
+    },
+    {
+     "baseline": "05.10",
+     "clear": 1.0,
+     "cloud_cover": 23.7,
+     "date": "2023-08-20",
+     "id": "S2B_MSIL2A_20230820T162839_R083_T16TGM_20241023T044333"
+    },
+    {
+     "baseline": "05.10",
+     "clear": 0.972,
+     "cloud_cover": 3.8,
+     "date": "2023-08-22",
+     "id": "S2A_MSIL2A_20230822T161831_R040_T16TGL_20240912T042938"
+    },
+    {
+     "baseline": "05.10",
+     "clear": 0.834,
+     "cloud_cover": 23.8,
+     "date": "2023-08-30",
+     "id": "S2B_MSIL2A_20230830T162839_R083_T17TKG_20241022T214015"
+    },
+    {
+     "baseline": "05.09",
+     "clear": 1.0,
+     "cloud_cover": 0.0,
+     "date": "2023-09-01",
+     "id": "S2A_MSIL2A_20230901T161831_R040_T17TKF_20230902T022307"
+    },
+    {
+     "baseline": "05.09",
+     "clear": 0.907,
+     "cloud_cover": 21.4,
+     "date": "2023-09-04",
+     "id": "S2A_MSIL2A_20230904T162841_R083_T16TGM_20230905T021802"
+    },
+    {
+     "baseline": "05.09",
+     "clear": 1.0,
+     "cloud_cover": 0.0,
+     "date": "2023-09-24",
+     "id": "S2A_MSIL2A_20230924T163021_R083_T17TKG_20230924T231702"
+    }
+   ],
+   "searched": 16,
+   "seconds": 8.1,
+   "year": 2023
+  },
+  "2024": {
+   "bounds": [
+    278580.0,
+    4595270.0,
+    281140.0,
+    4592710.0
+   ],
+   "bytes": 6912,
+   "clear_scenes": 15,
+   "credit": "Contains modified Copernicus Sentinel data 2024",
+   "crs": "EPSG:32617",
+   "filled": 1.0,
+   "generated_at": "2026-12-09T03:14:29Z",
+   "scenes": [
+    {
+     "baseline": "05.10",
+     "clear": 0.933,
+     "cloud_cover": 12.8,
+     "date": "2024-06-15",
+     "id": "S2B_MSIL2A_20240615T162839_R083_T16TGL_20240615T205643"
+    },
+    {
+     "baseline": "05.10",
+     "clear": 0.555,
+     "cloud_cover": 10.7,
+     "date": "2024-06-17",
+     "id": "S2A_MSIL2A_20240617T161911_R040_T16TGM_20240618T014902"
+    },
+    {
+     "baseline": "05.10",
+     "clear": 0.657,
+     "cloud_cover": 3.5,
+     "date": "2024-06-30",
+     "id": "S2A_MSIL2A_20240630T162901_R083_T16TGL_20240701T212834"
+    },
+    {
+     "baseline": "05.10",
+     "clear": 0.691,
+     "cloud_cover": 10.1,
+     "date": "2024-07-07",
+     "id": "S2A_MSIL2A_20240707T161901_R040_T16TGM_20240708T000645"
+    },
+    {
+     "baseline": "05.11",
+     "clear": 1.0,
+     "cloud_cover": 0.0,
+     "date": "2024-07-27",
+     "id": "S2A_MSIL2A_20240727T161831_R040_T16TGL_20240727T233652"
+    },
+    {
+     "baseline": "05.11",
+     "clear": 0.865,
+     "cloud_cover": 16.7,
+     "date": "2024-08-04",
+     "id": "S2B_MSIL2A_20240804T162839_R083_T17TKG_20240804T204801"
+    },
+    {
+     "baseline": "05.11",
+     "clear": 0.841,
+     "cloud_cover": 4.6,
+     "date": "2024-08-09",
+     "id": "S2A_MSIL2A_20240809T162901_R083_T16TGM_20240809T235751"
+    },
+    {
+     "baseline": "05.11",
+     "clear": 1.0,
+     "cloud_cover": 6.2,
+     "date": "2024-08-14",
+     "id": "S2B_MSIL2A_20240814T162839_R083_T17TKF_20240814T203353"
+    },
+    {
+     "baseline": "05.11",
+     "clear": 0.904,
+     "cloud_cover": 4.6,
+     "date": "2024-08-21",
+     "id": "S2B_MSIL2A_20240821T161829_R040_T16TGL_20240821T201851"
+    },
+    {
+     "baseline": "05.11",
+     "clear": 1.0,
+     "cloud_cover": 0.4,
+     "date": "2024-08-24",
+     "id": "S2B_MSIL2A_20240824T162829_R083_T16TGM_20240824T204911"
+    },
+    {
+     "baseline": "05.11",
+     "clear": 1.0,
+     "cloud_cover": 13.8,
+     "date": "2024-09-03",
+     "id": "S2B_MSIL2A_20240903T162839_R083_T17TKG_20240903T204831"
+    },
+    {
+     "baseline": "05.11",
+     "clear": 1.0,
+     "cloud_cover": 6.0,
+     "date": "2024-09-05",
+     "id": "S2A_MSIL2A_20240905T161831_R040_T17TKF_20240905T234351"
+    },
+    {
+     "baseline": "05.11",
+     "clear": 0.999,
+     "cloud_cover": 11.2,
+     "date": "2024-09-08",
+     "id": "S2A_MSIL2A_20240908T162901_R083_T16TGM_20240909T000546"
+    },
+    {
+     "baseline": "05.11",
+     "clear": 0.619,
+     "cloud_cover": 13.4,
+     "date": "2024-09-10",
+     "id": "S2B_MSIL2A_20240910T161829_R040_T17TKG_20240910T204424"
+    },
+    {
+     "baseline": "05.11",
+     "clear": 1.0,
+     "cloud_cover": 2.9,
+     "date": "2024-09-20",
+     "id": "S2B_MSIL2A_20240920T161849_R040_T16TGL_20240920T204040"
+    }
+   ],
+   "searched": 16,
+   "seconds": 9.0,
+   "year": 2024
+  },
+  "2025": {
+   "bounds": [
+    278580.0,
+    4595270.0,
+    281140.0,
+    4592710.0
+   ],
+   "bytes": 8424,
+   "clear_scenes": 13,
+   "credit": "Contains modified Copernicus Sentinel data 2025",
+   "crs": "EPSG:32617",
+   "filled": 1.0,
+   "generated_at": "2026-12-09T03:14:38Z",
+   "scenes": [
+    {
+     "baseline": "05.11",
+     "clear": 1.0,
+     "cloud_cover": 0.0,
+     "date": "2025-06-02",
+     "id": "S2C_MSIL2A_20250602T161921_R040_T17TKG_20250602T215512"
+    },
+    {
+     "baseline": "05.11",
+     "clear": 0.924,
+     "cloud_cover": 2.1,
+     "date": "2025-06-22",
+     "id": "S2C_MSIL2A_20250622T161851_R040_T17TKG_20250622T215416"
+    },
+    {
+     "baseline": "05.11",
+     "clear": 1.0,
+     "cloud_cover": 7.5,
+     "date": "2025-07-04",
+     "id": "S2A_MSIL2A_20250704T162711_R040_T17TKF_20250705T010417"
+    },
+    {
+     "baseline": "05.11",
+     "clear": 0.898,
+     "cloud_cover": 2.8,
+     "date": "2025-07-10",
+     "id": "S2B_MSIL2A_20250710T162839_R083_T17TKG_20250710T203346"
+    },
+    {
+     "baseline": "05.11",
+     "clear": 1.0,
+     "cloud_cover": 0.0,
+     "date": "2025-07-15",
+     "id": "S2C_MSIL2A_20250715T162921_R083_T17TKG_20250715T220516"
+    },
+    {
+     "baseline": "05.11",
+     "clear": 1.0,
+     "cloud_cover": 10.2,
+     "date": "2025-07-24",
+     "id": "S2A_MSIL2A_20250724T162711_R040_T16TGM_20250725T005716"
+    },
+    {
+     "baseline": "05.11",
+     "clear": 1.0,
+     "cloud_cover": 5.8,
+     "date": "2025-09-02",
+     "id": "S2A_MSIL2A_20250902T162701_R040_T16TGL_20250903T010314"
+    },
+    {
+     "baseline": "05.11",
+     "clear": 1.0,
+     "cloud_cover": 11.6,
+     "date": "2025-09-03",
+     "id": "S2C_MSIL2A_20250903T162921_R083_T17TKF_20250903T215614"
+    },
+    {
+     "baseline": "05.11",
+     "clear": 0.904,
+     "cloud_cover": 3.3,
+     "date": "2025-09-08",
+     "id": "S2B_MSIL2A_20250908T162829_R083_T17TKG_20250908T202738"
+    },
+    {
+     "baseline": "05.11",
+     "clear": 1.0,
+     "cloud_cover": 11.3,
+     "date": "2025-09-15",
+     "id": "S2B_MSIL2A_20250915T161829_R040_T17TKG_20250915T212655"
+    },
+    {
+     "baseline": "05.11",
+     "clear": 1.0,
+     "cloud_cover": 1.6,
+     "date": "2025-09-18",
+     "id": "S2B_MSIL2A_20250918T162839_R083_T16TGM_20250918T214953"
+    },
+    {
+     "baseline": "05.11",
+     "clear": 1.0,
+     "cloud_cover": 0.0,
+     "date": "2025-09-28",
+     "id": "S2B_MSIL2A_20250928T162949_R083_T17TKG_20250928T203058"
+    },
+    {
+     "baseline": "05.11",
+     "clear": 1.0,
+     "cloud_cover": 0.0,
+     "date": "2025-09-30",
+     "id": "S2C_MSIL2A_20250930T162111_R040_T17TKG_20250930T195014"
+    }
+   ],
+   "searched": 16,
+   "seconds": 8.7,
+   "year": 2025
+  },
+  "2026": {
+   "bounds": [
+    278580.0,
+    4595270.0,
+    281140.0,
+    4592710.0
+   ],
+   "bytes": 10046,
+   "clear_scenes": 13,
+   "credit": "Contains modified Copernicus Sentinel data 2026",
+   "crs": "EPSG:32617",
+   "filled": 1.0,
+   "generated_at": "2026-12-09T03:14:46Z",
+   "scenes": [
+    {
+     "baseline": "05.12",
+     "clear": 1.0,
+     "cloud_cover": 0.8,
+     "date": "2026-06-02",
+     "id": "S2B_MSIL2A_20260602T161829_R040_T16TGL_20260602T200345"
+    },
+    {
+     "baseline": "05.12",
+     "clear": 1.0,
+     "cloud_cover": 0.0,
+     "date": "2026-06-07",
+     "id": "S2C_MSIL2A_20260607T161831_R040_T17TKG_20260607T213006"
+    },
+    {
+     "baseline": "05.12",
+     "clear": 1.0,
+     "cloud_cover": 1.4,
+     "date": "2026-06-12",
+     "id": "S2B_MSIL2A_20260612T161829_R040_T17TKF_20260612T201155"
+    },
+    {
+     "baseline": "05.12",
+     "clear": 1.0,
+     "cloud_cover": 4.7,
+     "date": "2026-07-07",
+     "id": "S2C_MSIL2A_20260707T161831_R040_T17TKG_20260707T212609"
+    },
+    {
+     "baseline": "05.12",
+     "clear": 1.0,
+     "cloud_cover": 1.8,
+     "date": "2026-07-12",
+     "id": "S2B_MSIL2A_20260712T161829_R040_T17TKF_20260712T201241"
+    },
+    {
+     "baseline": "05.12",
+     "clear": 0.755,
+     "cloud_cover": 14.6,
+     "date": "2026-07-22",
+     "id": "S2B_MSIL2A_20260722T161829_R040_T17TKG_20260722T201316"
+    },
+    {
+     "baseline": "05.12",
+     "clear": 1.0,
+     "cloud_cover": 0.6,
+     "date": "2026-07-30",
+     "id": "S2C_MSIL2A_20260730T162841_R083_T16TGL_20260730T214313"
+    },
+    {
+     "baseline": "05.12",
+     "clear": 1.0,
+     "cloud_cover": 0.9,
+     "date": "2026-08-04",
+     "id": "S2B_MSIL2A_20260804T162829_R083_T17TKF_20260804T202233"
+    },
+    {
+     "baseline": "05.12",
+     "clear": 0.908,
+     "cloud_cover": 3.2,
+     "date": "2026-08-09",
+     "id": "S2C_MSIL2A_20260809T162831_R083_T16TGL_20260809T214104"
+    },
+    {
+     "baseline": "05.12",
+     "clear": 1.0,
+     "cloud_cover": 1.3,
+     "date": "2026-08-21",
+     "id": "S2B_MSIL2A_20260821T161829_R040_T16TGM_20260821T200909"
+    },
+    {
+     "baseline": "05.12",
+     "clear": 0.967,
+     "cloud_cover": 1.5,
+     "date": "2026-08-24",
+     "id": "S2B_MSIL2A_20260824T162829_R083_T17TKG_20260824T202206"
+    },
+    {
+     "baseline": "05.12",
+     "clear": 1.0,
+     "cloud_cover": 0.0,
+     "date": "2026-08-28",
+     "id": "S2A_MSIL2A_20260828T162701_R040_T17TKG_20260829T041415"
+    },
+    {
+     "baseline": "05.13",
+     "clear": 1.0,
+     "cloud_cover": 0.0,
+     "date": "2026-09-28",
+     "id": "S2C_MSIL2A_20260928T163051_R083_T17TKF_20260928T200725"
+    }
+   ],
+   "searched": 16,
+   "seconds": 8.5,
+   "year": 2026
+  }
+ }
+}
