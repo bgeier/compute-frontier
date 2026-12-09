@@ -1,0 +1,87 @@
+# Yearly Sentinel-2 chips per Epoch campus (#11), kept on the `data` branch under imagery/ and
+# copied into the site by deploy.yml. engine/imagery.py skips chips already made after their
+# season closed, so a run makes only what's missing: new campuses, campuses that moved, and the
+# current year once its June-September season is over.
+#
+# The data branch holds imagery/<campus-slug>/<year>.webp and index.json (scenes, dates, cloud cover).
+name: imagery
+
+on:
+  schedule:
+    - cron: "0 12 10 * *"   # monthly, the 10th at 12:00 UTC: new campuses, and the new year from October
+  workflow_dispatch:
+    inputs:
+      campus:
+        description: "One campus id, e.g. epoch:colossus-2 (default: every Epoch campus)"
+        type: string
+        default: ""
+      force:
+        description: "Redo chips that already exist"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+# Same group as refresh: both commit to the data branch, so they never push at the same time.
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash   # bash -eo pipefail
+
+jobs:
+  imagery:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      ATLAS_CACHE_DIR: ${{ github.workspace }}/data/cache
+      ATLAS_IMAGERY_DIR: ${{ github.workspace }}/data/imagery
+      PUBLIC: "1"
+    steps:
+      - name: Check out main
+        uses: actions/checkout@v4
+
+      - name: Check out the data branch into data/
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          if ! git ls-remote --exit-code --heads origin data >/dev/null; then
+            echo "::error::No 'data' branch yet. Run the 'refresh' workflow first: chips are made for the campuses it caches."
+            exit 1
+          fi
+          git fetch --depth 1 origin data
+          git worktree add -B data data FETCH_HEAD
+          mkdir -p data/imagery
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v6
+
+      - name: Install dependencies
+        run: uv sync
+
+      - name: Make chips
+        env:
+          CAMPUS: ${{ inputs.campus }}
+          FORCE: ${{ inputs.force }}
+        run: |
+          args=(--workers 4)
+          [ -n "$CAMPUS" ] && args+=(--campus "$CAMPUS")
+          [ "$FORCE" = true ] && args+=(--force)
+          uv run python -m engine.imagery "${args[@]}"
+          echo "Chips: $(find data/imagery -name '*.webp' | wc -l), $(du -sh data/imagery | cut -f1)" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit to the data branch
+        run: |
+          cd data
+          git add imagery
+          if git diff --cached --quiet; then
+            echo "No new chips."
+            exit 0
+          fi
+          n=$(git diff --cached --name-only -- '*.webp' | wc -l)
+          git commit -q -m "Imagery $(date -u +%Y-%m-%d): $n chips" \
+            -m "Contains modified Copernicus Sentinel data. Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          git push -q origin HEAD:data

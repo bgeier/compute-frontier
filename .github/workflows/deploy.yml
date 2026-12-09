@@ -7,7 +7,7 @@ on:
     branches: [main]
     paths: ["site/**", ".github/workflows/deploy.yml"]
   workflow_run:
-    workflows: [refresh]
+    workflows: [refresh, imagery]
     types: [completed]
     branches: [main]
   workflow_dispatch:
@@ -23,7 +23,7 @@ concurrency:
 
 jobs:
   build:
-    # After a refresh, deploy only if it succeeded.
+    # After a refresh or an imagery run, deploy only if it succeeded.
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     steps:

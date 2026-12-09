@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
-<meta name="description" content="How the Compute Atlas is built: where each layer comes from, how often it refreshes, how claims are marked, and what the map misses.">
-<title>Compute Atlas methodology</title>
+<meta name="description" content="How the Compute Frontier is built: where each layer comes from, how often it refreshes, how claims are marked, and what the map misses.">
+<title>Compute Frontier methodology</title>
 <style>
   :root { --bg: #0b0d12; --panel: #151924; --line: #262b36; --ink: #e5e7eb; --muted: #9aa4b2; --link: #4fb3ff; --mark: #f5b83d; }
   * { box-sizing: border-box; }
@@ -34,7 +34,7 @@
 <main>
 <nav><a href="../">&larr; Back to the map</a> &middot; <a href="../data/NOTICE.md">Data licenses</a></nav>
 
-<h1>How the Compute Atlas is built</h1>
+<h1>How the Compute Frontier is built</h1>
 <p class="lede">Where each layer comes from, how often it refreshes, how claims are marked, and what the map
 leaves out.</p>
 
@@ -53,11 +53,12 @@ leaves out.</p>
 <tr><td>Air permits</td><td>EPA ECHO (US).</td><td>Weekly</td></tr>
 <tr><td>NO&#8322;</td><td>NASA HAQAST TROPOMI annual NO&#8322; (continental US).</td><td>Yearly product, picked up when it lands</td></tr>
 <tr><td>Company money</td><td>SEC EDGAR company facts.</td><td>Weekly; daily in the filing seasons</td></tr>
+<tr><td>Satellite images</td><td>Our own yearly chips from Copernicus Sentinel-2 L2A, via Microsoft Planetary Computer.</td><td>Monthly: new campuses, and the current year until its season closes</td></tr>
 </tbody></table></div>
 <p>A scheduled job refreshes everything on Mondays at 06:00 UTC, and SEC data daily in the four filing seasons.
 If a source fails, its last good copy is kept, so a flaky source never empties the map. The public build leaves
 out PeeringDB (its terms forbid passing its data on in bulk), share prices, and third-party satellite imagery
-(EOX and Esri); the basemap is OpenFreeMap. Yearly imagery from our own Sentinel-2 chips is planned.</p>
+(EOX and Esri); the basemap is OpenFreeMap, and the satellite images are our own Sentinel-2 chips.</p>
 
 <h2>How timeline entries are marked</h2>
 <p>Each campus timeline comes from Epoch. We mark each entry by how it is supported, from its own text:</p>
@@ -157,6 +158,18 @@ new timeline entries and estimates, link and evidence changes, new air permits, 
 ranks and method. It is published as
 <a href="../data/changes.json">changes.json</a> and an <a href="../data/changes.xml">RSS feed</a>.</p>
 
+<h2>From orbit</h2>
+<p>Each Epoch campus has one image per summer since 2017, made by us from Copernicus Sentinel-2 Level-2A data
+(read from Microsoft Planetary Computer). For each year we take the June&ndash;September scenes over the campus,
+drop pixels the scene classification marks as cloud or shadow, and keep the per-pixel median: one cloud-free
+summer view. Every year uses the same 2.56 km square, centred on Epoch's map point, the same 10 m grid and the
+same colour stretch, so a change between years is a change on the ground, not in the processing. Bright roofs are
+sometimes classed as cloud in every scene; those pixels come from the median of all scenes. The current year's
+image is redone each month until its season closes, and a new campus gets its images within a month.</p>
+<p>At 10 m a pixel is about the width of a road, so the images show cleared land, new halls, substations and
+ponds, not equipment. They sit beside Epoch's own dated observations (the &dagger; entries) rather than replace
+them. Contains modified Copernicus Sentinel data.</p>
+
 <h2>What the map misses</h2>
 <ul>
 <li><b>Outside the US:</b> most Epoch campuses are in the US; India, Japan, Korea, Saudi Arabia, Brazil and most
@@ -181,12 +194,12 @@ ranks and method. It is published as
 <p>If analytics are on, they are cookieless page counts (GoatCounter); no cookies, no personal data.</p>
 
 <h2>Corrections</h2>
-<p>Something wrong or out of date? <a href="https://github.com/bgeier/compute-atlas/issues/new">Open an issue</a>
+<p>Something wrong or out of date? <a href="https://github.com/bgeier/compute-frontier/issues/new">Open an issue</a>
 with a better source. Hand-researched entries change only through a reviewed pull request.</p>
 <p><b>Not investment advice.</b> Nothing here is a recommendation to buy or sell anything.</p>
 
 <footer><a href="../">&larr; Back to the map</a> &middot; <a href="../data/NOTICE.md">Data licenses</a> &middot;
-<a href="https://github.com/bgeier/compute-atlas">Source code</a></footer>
+<a href="https://github.com/bgeier/compute-frontier">Source code</a></footer>
 </main>
 </body>
 </html>

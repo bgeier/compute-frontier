@@ -97,9 +97,9 @@ def export(out: Path) -> dict:
 
 # Shipped with every export, so the data branch and the site carry each source's terms. OSM's ODbL
 # requires that a database derived from OSM and passed on stays under the ODbL.
-NOTICE = """# Compute Atlas data
+NOTICE = """# Compute Frontier data
 
-These files are an export of the Compute Atlas (https://github.com/bgeier/compute-atlas). The code
+These files are an export of Compute Frontier (https://github.com/bgeier/compute-frontier). The code
 that makes them is MIT-licensed; the data stays under each source's own terms:
 
 - `osm.json`, and the OpenStreetMap parts of `campuses.json` and `sites/`: © OpenStreetMap
@@ -110,6 +110,9 @@ that makes them is MIT-licensed; the data stays under each source's own terms:
 - WRI Aqueduct 4.0: CC BY 4.0
 - NASA HAQAST / Copernicus Sentinel-5P NO2: Goldberg (GWU), 2024, NASA GES DISC,
   doi:10.5067/ACADNS5UBWPQ (contains modified Copernicus Sentinel data)
+- `imagery/` (on the data branch and the site): our yearly chips of each campus, made from
+  Copernicus Sentinel-2 Level-2A data; contains modified Copernicus Sentinel data (year as in each
+  image), free to use with this attribution
 - Wikidata: CC0
 - US Energy Information Administration (EIA-860M, EIA-861), SEC EDGAR, EPA ECHO and the FCC
   Census Block API: US government works, public domain
@@ -117,7 +120,7 @@ that makes them is MIT-licensed; the data stays under each source's own terms:
   research, each entry citing the pages it comes from
 
 Claims about companies cite their sources, and unconfirmed ones say "reported". Corrections:
-https://github.com/bgeier/compute-atlas/issues. Not investment advice.
+https://github.com/bgeier/compute-frontier/issues. Not investment advice.
 """
 
 
