@@ -1,0 +1,70 @@
+name: frontier news
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - ".agents/skills/frontier-research/**"
+      - "engine/data/news_review.json"
+      - "engine/data/planned.json"
+      - "engine/data/reported_users.json"
+      - ".github/workflows/news.yml"
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Offline checks
+        run: |
+          python3 -m unittest discover -s .agents/skills/frontier-research/scripts -p 'test_*.py'
+          python3 .agents/skills/frontier-research/scripts/validate_updates.py
+  collect:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    concurrency:
+      group: frontier-news
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare news-only worktree
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898283+github-actions[bot]@users.noreply.github.com'
+          store="$RUNNER_TEMP/frontier-news"
+          if git ls-remote --exit-code --heads origin news; then
+            git fetch --depth=1 origin news
+            git worktree add --detach "$store" FETCH_HEAD
+          else
+            rc=$?
+            if [ "$rc" != 2 ]; then exit "$rc"; fi
+            git worktree add --detach "$store" HEAD
+            git -C "$store" switch --orphan news
+          fi
+          echo "NEWS_STORE=$store" >> "$GITHUB_ENV"
+      - name: Collect feeds
+        id: collect
+        continue-on-error: true
+        run: |
+          python3 .agents/skills/frontier-research/scripts/collect_news.py --store "$NEWS_STORE" | tee "$RUNNER_TEMP/news-status.json"
+      - name: Archive metadata and source health
+        if: always() && steps.collect.outcome != 'skipped'
+        run: |
+          if [ -f "$RUNNER_TEMP/news-status.json" ]; then
+            { echo '## News source health'; echo '~~~json'; cat "$RUNNER_TEMP/news-status.json"; echo '~~~'; } >> "$GITHUB_STEP_SUMMARY"
+          fi
+          cd "$NEWS_STORE"
+          git add -A
+          if ! git diff --cached --quiet; then
+            git commit -m "Collect news $(date -u +%FT%TZ)"
+            git push origin HEAD:news
+          fi
+      - name: Signal total feed failure
+        if: steps.collect.outcome != 'success'
+        run: exit 1
