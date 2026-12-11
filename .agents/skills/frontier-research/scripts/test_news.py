@@ -24,8 +24,11 @@ class NewsTests(unittest.TestCase):
         self.assertEqual(canonical("https://EXAMPLE.org/a?b=1&utm_medium=rss#x"),"https://example.org/a?b=1")
         self.assertIsNone(canonical("javascript:alert(1)"))
         self.assertEqual(len(list(parse(ATOM,FEED,"2026-12-07"))),1)
-        with self.assertRaises(ValueError):
-            list(parse(b'<!DOCTYPE rss><rss/>',FEED,"2026-12-07"))
+        for encoding in ("utf-8", "utf-16"):
+            with self.subTest(encoding=encoding), self.assertRaisesRegex(ValueError, "DTD"):
+                list(parse('<!DOCTYPE rss><rss/>'.encode(encoding), FEED, "2026-12-07"))
+        self.assertEqual(canonical("https://example.org/story?oc=1&a=one&a=two"),
+                         "https://example.org/story?oc=1&a=one&a=two")
 
     def test_archive_and_pending(self):
         with tempfile.TemporaryDirectory() as tmp:

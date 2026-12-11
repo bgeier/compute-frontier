@@ -6,12 +6,20 @@ on:
   pull_request:
     paths:
       - ".agents/skills/frontier-research/**"
+      - "engine/campus_research.py"
+      - "engine/data/epoch_research.json"
       - "engine/data/news_review.json"
+      - "engine/datacenters.py"
+      - "engine/changes.py"
+      - "engine/post_draft.py"
       - "engine/data/planned.json"
       - "engine/data/reported_users.json"
       - ".github/workflows/news.yml"
 permissions:
   contents: read
+defaults:
+  run:
+    shell: bash
 jobs:
   validate:
     runs-on: ubuntu-latest
@@ -56,11 +64,13 @@ jobs:
       - name: Archive metadata and source health
         if: always() && steps.collect.outcome != 'skipped'
         run: |
-          if [ -f "$RUNNER_TEMP/news-status.json" ]; then
+          test -n "$NEWS_STORE"
+          if [ -s "$RUNNER_TEMP/news-status.json" ]; then
             { echo '## News source health'; echo '~~~json'; cat "$RUNNER_TEMP/news-status.json"; echo '~~~'; } >> "$GITHUB_STEP_SUMMARY"
           fi
           cd "$NEWS_STORE"
-          git add -A
+          git add -- index.json runs/
+          if [ -d days ]; then git add -- days/; fi
           if ! git diff --cached --quiet; then
             git commit -m "Collect news $(date -u +%FT%TZ)"
             git push origin HEAD:news

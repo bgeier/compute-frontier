@@ -79,6 +79,8 @@ function factsHtml(s, desc) {
        row('Chips', (s.chips || []).join(', ')), row('Project', (s.project || '').replace(/\s*#\w+/g, '')), row('Investors', names(s.investors)),
        row('Builders', names(s.builders)), row('Energy', names(s.energy))];
   const tl = (s.timeline || []).filter((t) => t.date && t.date <= today).slice(-6).reverse();
+  const researchLinks = (entry) => (entry.links || []).filter((link) => /^https?:\/\//.test(link.url))
+    .map((link) => ` <a href="${esc(link.url)}">${esc(link.title)}</a>`).join('');
   const sources = (s.sources || []).filter((x) => isUrl(x.url));
   return `<article class="prerendered" style="max-width:720px;margin:0 auto;padding:24px 16px;color:#e6e9ef">
 <p><a href="${esc(BASE)}">Compute Frontier</a>: every known AI data center on one map</p>
@@ -86,7 +88,8 @@ function factsHtml(s, desc) {
 <p>${esc(desc)}</p>
 <dl>${rows.join('')}</dl>
 ${s.note && s.source !== 'epoch' ? `<p>${esc(plain(s.note))}</p>` : ''}
-${tl.length ? `<h2>Latest timeline entries (Epoch AI)</h2><ul>${tl.map((t) => `<li>${esc(t.date)}: ${esc(clip(plain(t.status || t.notes || ''), 240))}${t.power_mw ? ` (${num(t.power_mw)} MW)` : ''}</li>`).join('')}</ul>` : ''}
+${s.status_override ? `<p>Compute Frontier research (${esc(s.status_override.date)}): ${esc(s.status_override.status)}. Epoch status: ${esc(s.upstream_status)}.${researchLinks(s.status_override)}</p>` : ''}
+${tl.length ? `<h2>Latest timeline entries</h2><ul>${tl.map((t) => `<li>${esc(t.date)}: ${esc(clip(plain(t.status || t.notes || ''), 240))}${t.power_mw ? ` (${num(t.power_mw)} MW)` : ''}${t.origin === 'compute-frontier' ? ` (Compute Frontier research)${researchLinks(t)}` : ' (Epoch AI)'}</li>`).join('')}</ul>` : ''}
 ${sources.length ? `<h2>Sources</h2><ul>${sources.map((x) => `<li><a href="${esc(x.url)}" rel="nofollow noopener noreferrer">${esc(x.title || x.url)}</a></li>`).join('')}</ul>` : ''}
 <p>${s.source !== 'epoch' ? 'Researched by Compute Frontier from the sources linked.' : 'Data: <a href="https://epoch.ai/data/ai-data-centers" rel="noopener">Epoch AI, AI data centers</a> (CC BY 4.0).'}
 <a href="${esc(BASE + pagePath(s.id))}">Open it on the map</a>.</p>

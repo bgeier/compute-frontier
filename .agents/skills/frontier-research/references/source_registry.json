@@ -1,4 +1,46 @@
 {
+  "gdelt_queries": [
+    {
+      "id": "gdelt-nscale",
+      "query": "Nscale (Monarch OR construction OR financing OR campus)"
+    },
+    {
+      "id": "gdelt-new-campus",
+      "query": "(\"data center\" OR \"data centre\" OR \"AI campus\") (campus OR site OR expansion) (announced OR proposed OR unveils)"
+    },
+    {
+      "id": "gdelt-construction",
+      "query": "(\"data center\" OR \"data centre\" OR \"AI campus\") (construction OR groundbreaking) (begins OR started OR broke)"
+    },
+    {
+      "id": "gdelt-setbacks",
+      "query": "(\"data center\" OR \"data centre\" OR \"AI campus\") (paused OR halted OR cancelled OR canceled OR delayed OR postponed)"
+    },
+    {
+      "id": "gdelt-financing",
+      "query": "(\"data center\" OR \"data centre\" OR \"AI campus\") (financing OR refinancing OR funding) (secured OR raised OR delays OR debt)"
+    },
+    {
+      "id": "gdelt-permits",
+      "query": "(\"data center\" OR \"data centre\" OR \"AI campus\") (permit OR permits OR planning OR rezoning) (approved OR denied OR hearing)"
+    },
+    {
+      "id": "gdelt-power",
+      "query": "(\"data center\" OR \"data centre\" OR \"AI campus\") (interconnection OR grid OR energization OR energisation OR substation)"
+    },
+    {
+      "id": "gdelt-tenants",
+      "query": "(\"data center\" OR \"data centre\" OR \"AI campus\") (tenant OR lease OR contract OR hosting) (signed OR awarded OR terminated OR renegotiated)"
+    },
+    {
+      "id": "gdelt-international",
+      "query": "(\"data centre\" OR \"AI datacentre\" OR \"computing campus\" OR \"hyperscale campus\") (planning OR construction OR power OR delays)"
+    },
+    {
+      "id": "gdelt-operators",
+      "query": "(CoreWeave OR Nebius OR Stargate OR Crusoe OR xAI OR hyperscaler) (\"data center\" OR \"data centre\" OR \"AI campus\") (construction OR pause OR delivery OR financing)"
+    }
+  ],
   "feeds": [
     {
       "id": "dcd",
@@ -9,16 +51,29 @@
       "url": "https://www.datacenterknowledge.com/rss.xml"
     },
     {
+      "id": "utility-dive",
+      "url": "https://www.utilitydive.com/feeds/news/",
+      "title_pattern": "data.cent(?:er|re)|hyperscal|interconnect|large.load|AI campus"
+    },
+    {
+      "id": "canary-media",
+      "url": "https://www.canarymedia.com/rss.rss",
+      "title_pattern": "data.cent(?:er|re)|hyperscal|interconnect|large.load|AI campus"
+    },
+    {
       "id": "google-campus",
-      "url": "https://news.google.com/rss/search?q=%22data+center%22+%28campus+OR+construction+OR+groundbreaking+OR+cancelled+OR+paused%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
+      "url": "https://news.google.com/rss/search?q=%22data+center%22+%28campus+OR+construction+OR+groundbreaking+OR+cancelled+OR+paused%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "fallback": true
     },
     {
       "id": "google-financing",
-      "url": "https://news.google.com/rss/search?q=%28%22data+center%22+OR+%22AI+infrastructure%22%29+%28financing+OR+funding+OR+permit+OR+interconnection+OR+delay%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
+      "url": "https://news.google.com/rss/search?q=%28%22data+center%22+OR+%22AI+infrastructure%22%29+%28financing+OR+funding+OR+permit+OR+interconnection+OR+delay%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "fallback": true
     },
     {
       "id": "google-global",
-      "url": "https://news.google.com/rss/search?q=%28%22data+centre%22+OR+%22AI+campus%22%29+%28construction+OR+power+OR+investment+OR+delay%29+when%3A7d&hl=en-GB&gl=GB&ceid=GB%3Aen"
+      "url": "https://news.google.com/rss/search?q=%28%22data+centre%22+OR+%22AI+campus%22%29+%28construction+OR+power+OR+investment+OR+delay%29+when%3A7d&hl=en-GB&gl=GB&ceid=GB%3Aen",
+      "fallback": true
     }
   ]
 }
