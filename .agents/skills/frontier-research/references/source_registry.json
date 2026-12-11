@@ -1,0 +1,24 @@
+{
+  "feeds": [
+    {
+      "id": "dcd",
+      "url": "https://www.datacenterdynamics.com/en/rss/"
+    },
+    {
+      "id": "dck",
+      "url": "https://www.datacenterknowledge.com/rss.xml"
+    },
+    {
+      "id": "google-campus",
+      "url": "https://news.google.com/rss/search?q=%22data+center%22+%28campus+OR+construction+OR+groundbreaking+OR+cancelled+OR+paused%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "id": "google-financing",
+      "url": "https://news.google.com/rss/search?q=%28%22data+center%22+OR+%22AI+infrastructure%22%29+%28financing+OR+funding+OR+permit+OR+interconnection+OR+delay%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen"
+    },
+    {
+      "id": "google-global",
+      "url": "https://news.google.com/rss/search?q=%28%22data+centre%22+OR+%22AI+campus%22%29+%28construction+OR+power+OR+investment+OR+delay%29+when%3A7d&hl=en-GB&gl=GB&ceid=GB%3Aen"
+    }
+  ]
+}
