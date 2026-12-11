@@ -1,4 +1,8 @@
 {
+  "gdelt_headlines": {
+    "id": "gdelt-headlines",
+    "title_pattern": "\\b(?:data[ -]?cent(?:er|re)s?|nscale|monarch compute|ai (?:campus|factor(?:y|ies))|hyperscale (?:campus|construction|development)|centros? de datos|centros? de processamento de dados|rechenzentru(?:m|en)|centres? de données)\\b"
+  },
   "gdelt_queries": [
     {
       "id": "gdelt-nscale",
