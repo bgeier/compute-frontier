@@ -181,7 +181,7 @@ async def _fetch_epoch(c: httpx.AsyncClient) -> None:
         if not name:
             continue
         tline = sorted(timelines.get(name, []), key=lambda x: x["date"])
-        today = time.strftime("%Y-%m-%d")
+        today = time.strftime("%Y-%m-%d", time.gmtime())
         past = [t for t in tline if t["date"] and t["date"] <= today]
         out.append({
             "id": f"epoch:{_slug(name)}",
@@ -388,16 +388,19 @@ def _planned() -> list[dict]:
         if p.get("id") and p.get("lat") is not None and p.get("lon") is not None:
             stage = p.get("stage")
             out.append({**p, "source": "pipeline", "operator": p.get("developer"),
-                        "status": stage if stage in ("under construction", "cancelled") else "planned"})
+                        "status": stage if stage in ("under construction", "stalled", "cancelled") else "planned"})
     return out
 
 
 def _load() -> None:
+    from . import campus_research
+
+    research = campus_research.load()
     sites: dict[str, dict] = {}
     geo = _read("geocode.json", {})
     pts = _read("epoch_map.json", {}).get("sites", {})
     epoch = _read("epoch.json", {})
-    today = time.strftime("%Y-%m-%d")
+    today = time.strftime("%Y-%m-%d", time.gmtime())
     retrieved = time.strftime("%Y-%m-%d", time.gmtime(epoch["fetched_at"])) if epoch.get("fetched_at") else None
     for s in epoch.get("sites", []):
         p = pts.get(s["name"])
@@ -411,11 +414,15 @@ def _load() -> None:
              "geocode_quality": g.get("quality", "pending" if s.get("address") else "failed")}
         if s.get("timeline"):
             s = {**s, "timeline": [{**t, **_basis(t, today)} for t in s["timeline"]], "retrieved": retrieved}
-        sites[s["id"]] = s
+        sites[s["id"]] = campus_research.apply(s, research[s["id"]], today, _status) if s["id"] in research else s
+    if epoch.get("sites"):
+        for site_id in sorted(research.keys() - sites.keys()):
+            log.warning("Epoch research references missing campus %s", site_id)
     for s in ([] if PUBLIC else _read("peeringdb.json", {}).get("sites", [])):   # AUP: no bulk redistribution
         sites[s["id"]] = s
     for s in _planned():
-        sites[s["id"]] = s
+        if s.get("epoch_id") not in sites:
+            sites[s["id"]] = s
     for s in json.loads((Path(__file__).parent / "data" / "underwater.json").read_text()):
         sites[s["id"]] = {**s, "source": "underwater"}
     for f in sorted((DIR / "osm").glob("*.json")) if (DIR / "osm").exists() else []:

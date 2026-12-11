@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "sites": {
+    "epoch:anthropic-barber-lake": [
+      {
+        "id": "amended-hall-delivery",
+        "date": "2026-11-02",
+        "as_of": "2026-12-11",
+        "summary": "Cipher targets first capacity in Q4 2026. It projects rent commencement in Q4 2026 for halls 1–2, Q4 2026 to Q1 2027 for halls 3–4, and Q1 2027 for hall 5. These are lease delivery targets, with no confirmed operational date.",
+        "supersedes": [
+          {"date": "2026-12-30", "status_prefix": "Building 1 Phase I is operational: 168 MW"},
+          {"date": "2027-04-30", "status_prefix": "Building 1 Phase II is operational: 207 MW"}
+        ],
+        "sources": [
+          {"title": "Cipher Digital Q3 2026 earnings deck, Barber Lake construction update (Nov. 2)", "url": "https://investors.cipherdigital.com/static-files/2fbbb1c7-59b4-4f0c-8a01-1868499d05cd#page=22"},
+          {"title": "Cipher Digital Form 8-K, Barber Lake lease amendment (Sept. 25)", "url": "https://www.sec.gov/Archives/edgar/data/1819989/000181998926000043/cifr-20260924.htm"}
+        ]
+      }
+    ],
+    "epoch:coreweave-marble-nc": [
+      {
+        "id": "full-coreweave-handover",
+        "date": "2026-05-06",
+        "as_of": "2026-12-11",
+        "status": "operational",
+        "upstream_status": "unknown",
+        "summary": "Core Scientific reported full handover of Marble to CoreWeave by May 6, with about 65 MW of customer power billing.",
+        "sources": [
+          {"title": "Core Scientific Q1 2026 earnings deck, CoreWeave relationship overview (May 6)", "url": "https://investors.corescientific.com/sec-filings/all-sec-filings/content/0001628280-26-031246/q1fy26earningsdeck.htm"},
+          {"title": "Core Scientific Q1 2026 earnings call transcript (May 6)", "url": "https://www.fool.com/earnings/call-transcripts/2026/05/06/core-scientific-corz-q1-2026-earnings-transcript/"}
+        ]
+      }
+    ]
+  }
+}

@@ -118,6 +118,7 @@ def _entry(t: dict) -> dict:
     basis = t.get("basis") or "observed"
     return {"date": t.get("date"), "text": _clip(t.get("status") or t.get("notes") or ""),
             "basis": basis, "mark": MARK.get(basis, ""), "projected": bool(t.get("projected")),
+            **({"origin": t["origin"]} if t.get("origin") else {}),
             **{k: t.get(k) for k, _ in ESTIMATES}}
 
 
@@ -147,6 +148,9 @@ def _timeline(d: dict) -> dict[str, dict]:
     """Timeline entries keyed by date (a second entry on the same date gets '#2')."""
     out: dict[str, dict] = {}
     for t in d.get("timeline") or []:
+        if t.get("research_id"):
+            out[f"research:{t['research_id']}"] = t
+            continue
         key = t.get("date") or ""
         n = 2
         while key in out:
@@ -159,8 +163,12 @@ def _cause(d: dict, new_dates: set[str]) -> dict | None:
     """The timeline entry behind a site's current status: a new or newly past entry if there is
     one, else the latest past entry. Pipeline projects have no timeline: their stage, note and
     sources stand in for it."""
+    override = d.get("status_override")
+    if override:
+        return _entry(override) | {"source": _first_link(override)}
     tl = _timeline(d)
-    past = [(k, t) for k, t in sorted(tl.items()) if not t.get("projected")]
+    past = [(k, t) for k, t in sorted(tl.items())
+            if not (t.get("projected") or t.get("origin") == "compute-frontier" or t.get("superseded_by"))]
     fresh = [kt for kt in past if kt[0] in new_dates]
     pick = (fresh or past or [None])[-1]
     if pick:
@@ -218,11 +226,13 @@ def diff_campus(sid: str, old: Export, new: Export) -> list[dict]:
     to, tn = _timeline(do), _timeline(dn)
     new_dates, became_past = set(), set()
     for k in sorted(tn.keys() - to.keys()):
+        if tn[k].get("superseded_by"):
+            continue
         new_dates.add(k)
         items.append(_item("timeline_new", sid, name, None, _entry(tn[k]), _first_link(tn[k]), date=tn[k].get("date")))
     for k in sorted(tn.keys() & to.keys()):
         a, b = to[k], tn[k]
-        if a.get("projected") and not b.get("projected"):
+        if a.get("projected") and not b.get("projected") and not b.get("superseded_by"):
             became_past.add(k)
             items.append(_item("timeline_past", sid, name, "projected", _entry(b), _first_link(b), date=b.get("date")))
         for field, _ in ESTIMATES:
@@ -451,7 +461,16 @@ def _as_baseline(r: dict) -> dict:
 
 
 def history(old: Export, run: dict) -> dict:
-    runs = [_as_baseline(r) for r in (old.history.get("runs") or []) if r.get("date") != run["date"]]
+    runs = [_as_baseline(r) for r in old.history.get("runs") or []]
+    if runs and runs[-1]["date"] == run["date"]:
+        prior = runs.pop()
+        items = prior["items"] + [item for item in run["items"] if item not in prior["items"]]
+        change = {k: round(v + prior["totals"].get("change", {}).get(k, 0), 2)
+                  for k, v in run["totals"]["change"].items()}
+        run = {**run, "since": prior["since"], "items": items,
+               "totals": {**run["totals"], "change": change}}
+        if prior.get("baseline"):
+            run["baseline"] = True
     runs.append(run)
     return {"updated": run["date"], "runs": runs[-KEEP_RUNS:]}
 
@@ -488,6 +507,8 @@ def _signed(field: str, d) -> str:
 
 
 def _mark(e: dict) -> str:
+    if e.get("origin") == "compute-frontier":
+        return "Compute Frontier research"
     return f"{e.get('basis')}" + (f" `{e['mark']}`" if e.get("mark") else "")
 
 
@@ -632,7 +653,7 @@ def main(argv: list[str] | None = None) -> None:
     hist = history(old, run)
     (args.new / "changes.json").write_text(json.dumps(hist, ensure_ascii=False, separators=(",", ":"), default=str))
     (args.new / "changes.xml").write_bytes(rss(hist, args.site_url))
-    sys.stdout.write(markdown(run))
+    sys.stdout.write(markdown(hist["runs"][-1]))
 
 
 if __name__ == "__main__":

@@ -45,6 +45,8 @@ def _mw(v) -> str:
 def _basis(e: dict | None) -> str:
     if not e:
         return ""
+    if e.get("origin") == "compute-frontier":
+        return " (Compute Frontier research)"
     b = e.get("basis") or "observed"
     mark = {"inferred": " `**`", "observed": " `†`"}.get(b, "")
     return f" ({b}{mark})"
@@ -58,7 +60,8 @@ def notable(it: dict) -> tuple[float, str] | None:
         e = it.get("entry") or {}
         mw = _f(e.get("power_mw"))
         s = 100 + (50 if b == "operational" else 0) + min(mw, 2000) / 20
-        return s, f"{name}: {a} → {b}" + (f", {_mw(mw)}" if mw else "") + _basis(e)
+        detail = f" — {e['text']}" if e.get("origin") == "compute-frontier" and e.get("text") else ""
+        return s, f"{name}: {a} → {b}" + (f", {_mw(mw)}" if mw else "") + detail + _basis(e)
     if k == "campus_new":
         b = b or {}
         mw = _f(b.get("power_mw"))
@@ -150,7 +153,10 @@ def draft(changes: dict, site_url: str = SITE_URL) -> str:
     for _, _, text, it in picks[:MAX_ITEMS]:
         sid = it.get("id")
         link = f" {campus_url(site_url, sid)}" if sid and ":" in sid else ""
-        out.append(f"- {text}{link}")
+        source = it.get("source")
+        entry = it.get("entry") or (it.get("after") if isinstance(it.get("after"), dict) else {})
+        evidence = f" ([source]({source}))" if source and entry.get("origin") == "compute-frontier" else ""
+        out.append(f"- {text}{link}{evidence}")
     if len(picks) > MAX_ITEMS:
         out.append(f"- …and {len(picks) - MAX_ITEMS} more in the change log")
     out += ["", f"Map: {site_url.rstrip('/')}/",

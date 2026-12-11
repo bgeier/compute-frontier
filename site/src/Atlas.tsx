@@ -53,7 +53,7 @@ const SOURCES = [
   { key: 'underwater', label: 'Underwater data centers', color: '#5eead4' },
 ] as const;
 const STATUS_COLOR: Record<string, string> = {
-  operational: '#3ddc84', 'under construction': '#f5b83d', planned: '#ff7a59', retrieved: '#9aa4b2', unknown: '#9aa4b2',
+  operational: '#3ddc84', 'under construction': '#f5b83d', planned: '#ff7a59', stalled: '#f87171', cancelled: '#9aa4b2', retrieved: '#9aa4b2', unknown: '#9aa4b2',
 };
 
 type Feature = { type?: 'Feature'; geometry: { type?: 'Point'; coordinates: [number, number] }; properties: any };
@@ -435,8 +435,14 @@ function Dossier({ id, feature, onClose }: { id: string; feature?: Feature; onCl
           </p>
         </>)}
         {s.source === 'epoch' && <FromOrbit id={id} name={s.name} />}
+        {s.status_override && <p style={{ fontSize: 11, color: '#9aa4b2' }}>
+          Compute Frontier research, {s.status_override.date}: {s.status_override.status}{' '}
+          {s.status_override.links.map((link: any, i: number) => /^https?:\/\//.test(link.url) &&
+            <a key={i} href={link.url} target="_blank" rel="noopener noreferrer nofollow" style={{ color: '#4fb3ff' }}> [{i + 1}]</a>)}
+          {' '}Epoch status: {s.upstream_status}.
+        </p>}
         {s.timeline?.length > 0 && (<>
-          <h3 style={{ fontSize: 13, fontWeight: 600, margin: '14px 0 6px' }}>Timeline (Epoch AI)</h3>
+          <h3 style={{ fontSize: 13, fontWeight: 600, margin: '14px 0 6px' }}>Timeline{s.timeline.some((t: any) => t.origin === 'compute-frontier') ? ' (Epoch AI and Compute Frontier)' : ' (Epoch AI)'}</h3>
           <div style={{ fontSize: 11, color: '#9aa4b2', marginBottom: 6 }}>
             {s.timeline.length} entries: {['cited', 'inferred', 'observed'].map((b) => `${s.timeline.filter((t: any) => t.basis === b).length} ${b}`).join(', ')}
             {s.timeline.some((t: any) => t.projected) ? `; ${s.timeline.filter((t: any) => t.projected).length} projected` : ''}.
@@ -455,6 +461,14 @@ function Dossier({ id, feature, onClose }: { id: string; feature?: Feature; onCl
                     {t.date}{mark && <span style={{ color: '#f5b83d' }} title={t.basis === 'inferred' ? "Inferred: Epoch's judgment" : 'No source linked for this entry'}> {mark}</span>}
                   </td>
                   <td>{long ? '—' : <Linked text={t.status || ''} />}</td><td>{fmt(t.power_mw)}</td><td>{fmt(t.h100e)}</td><td>{fmt(t.capex_usd_bn, 1)}</td><td>{fmt(t.water_mgd, 2)}</td></tr>
+                {t.superseded_by && <tr><td colSpan={6} style={{ color: '#9aa4b2' }}>
+                  Epoch estimate retained for reference. See the revised schedule in Compute Frontier research.
+                </td></tr>}
+                {t.origin === 'compute-frontier' && <tr><td colSpan={6} style={{ color: '#9aa4b2' }}>
+                  Compute Frontier research{' '}
+                  {t.links.map((link: any, k: number) => /^https?:\/\//.test(link.url) &&
+                    <a key={k} href={link.url} target="_blank" rel="noopener noreferrer nofollow" style={{ color: '#4fb3ff' }}> [{k + 1}]</a>)}
+                </td></tr>}
                 {extra.map((x, k) => <tr key={k}><td colSpan={6} style={{ color: '#9aa4b2', paddingBottom: 4 }}><Linked text={x} /></td></tr>)}
               </Fragment>); })}
             </tbody>
@@ -804,7 +818,7 @@ function ChangeLine({ it, open }: { it: any; open: (id: string) => void }) {
   const src = it.source && /^https?:\/\//.test(it.source)
     ? <> (<a href={it.source} target="_blank" rel="noopener noreferrer nofollow" style={{ color: '#9aa4b2' }}>source</a>)</> : null;
   const clipped = (t: any) => (String(t).length > 220 ? String(t).slice(0, 219) + '…' : String(t));
-  const quote = (e: any) => (e?.text ? <>: {e.date} “<Linked text={clipped(e.text)} />”{MARK[e.basis] ? ` ${MARK[e.basis]}` : ''}</> : null);
+  const quote = (e: any) => (e?.text ? <>: {e.date} “<Linked text={clipped(e.text)} />”{MARK[e.basis] ? ` ${MARK[e.basis]}` : ''}{e.origin === 'compute-frontier' ? ' (Compute Frontier research)' : ''}</> : null);
   switch (it.kind) {
     case 'campus_new': return <>New: {name} ({[b?.operator, b?.country, b?.status].filter(Boolean).join(', ')}{b?.power_mw ? `, ${changeNum('power_mw', b.power_mw)} MW` : ''}){src}</>;
     case 'campus_removed': return <>Removed: {name} (was {a?.status})</>;
@@ -1101,7 +1115,7 @@ export default function Atlas() {
         m.addLayer({ id: 'epoch', type: 'circle', source: 'dc', filter: ['==', ['get', 'source'], 'epoch'],
           paint: {
             'circle-radius': ['interpolate', ['linear'], ['sqrt', ['coalesce', ['get', 'power_mw'], 20]], 0, 4, 45, 18],
-            'circle-color': ['match', ['get', 'status'], 'operational', '#3ddc84', 'under construction', '#f5b83d', 'planned', '#ff7a59', '#9aa4b2'],
+            'circle-color': ['match', ['get', 'status'], 'operational', '#3ddc84', 'under construction', '#f5b83d', 'planned', '#ff7a59', 'stalled', '#f87171', '#9aa4b2'],
             'circle-opacity': 0.85, 'circle-stroke-color': '#000', 'circle-stroke-width': 1,
           } });
         m.addLayer({ id: 'underwater', type: 'circle', source: 'dc', filter: ['==', ['get', 'source'], 'underwater'],
@@ -1350,7 +1364,8 @@ export default function Atlas() {
         <div style={{ fontSize: 11, color: '#9aa4b2', marginTop: 8 }}>
           AI campus color: <span style={{ color: STATUS_COLOR.operational }}>operational</span> ·{' '}
           <span style={{ color: STATUS_COLOR['under construction'] }}>building</span> ·{' '}
-          <span style={{ color: STATUS_COLOR.planned }}>planned</span>; size = power
+          <span style={{ color: STATUS_COLOR.planned }}>planned</span> ·{' '}
+          <span style={{ color: STATUS_COLOR.stalled }}>stalled</span>; size = power
         </div>
         {status?.osm_regions_missing?.length > 0 && (
           <div style={{ fontSize: 11, color: '#9aa4b2', marginTop: 6 }}>
