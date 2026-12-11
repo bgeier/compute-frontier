@@ -8,26 +8,22 @@ creates an orphan `news` branch. Its only outputs are metadata and source health
 requires no API key or LLM and never updates main, the data branch, or Pages.
 
 - The [source registry](../.agents/skills/frontier-research/references/source_registry.json)
-  configures GDELT DOC 2.0 ArticleList queries for new sites, starts, setbacks, financing,
-  permits, power, contracts, international terminology and named operators including Nscale.
-  DOC searches GDELT's monitored multilingual coverage using machine translation. Its
-  documentation describes double-quoted phrases and parenthesized OR groups, the rolling
-  search window, RSS and JSON formats, and the 250-article maximum. The collector uses JSON
-  for direct publisher URLs and for language, source country and the GDELT indexing timestamp
-  where available. It does not put indexing time in the publication field.
-- Each query starts with a twelve-hour lookback. Later runs also retry unresolved windows,
-  with a one-hour overlap when recovering and at most 48 hours of backfill. A capped window
-  is split up to two levels in time. Capped or failed windows stay visible in run health with
-  the affected UTC times. A gap older than the recovery window is flagged explicitly. A
-  decoded, uncapped response describes the query's returned results, with no guarantee that
-  GDELT indexed every story. Requests are spaced six seconds or more apart, with a bounded
-  budget and one retry for rate limits and transient failures. A long Retry-After or repeated
-  429 stops GDELT for that run and lets RSS proceed. Plain text or HTML error bodies, even
-  with HTTP 200, fail JSON validation.
-- DCD, Data Center Knowledge, Utility Dive and Canary Media run alongside GDELT. The latter
-  two filter titles for data centers and related power coverage. Google News RSS is a
-  fallback for incomplete GDELT coverage. Its redirect URLs need publisher verification
-  during review. SEC and regulator-specific feeds are complementary follow-up work.
+  configures GDELT's compressed Web NGrams article indexes (`.toc.json.gz`). The job
+  filters headlines for data centers, related terms in several languages, and named
+  operators. It keeps publisher URLs, titles, language and GDELT's indexing timestamp
+  where available. Indexing time is stored as provenance and the publication field stays
+  reserved for publisher dates. The collector downloads only the headline indexes.
+- The first run looks back six hours. The newest eligible file is at least 15 minutes old
+  so GDELT has time to publish a burst. Empty minutes normally return HTTP 404. Run
+  health reports published files, unpublished minutes, total bytes, HTTP errors and the
+  retry backlog. A 429 stops further requests to the bulk source for that run. Failed
+  or deferred minutes are retried across runs for at most 48 hours. A run attempts up
+  to 420 minutes with a bounded time budget and prioritizes recent minutes.
+- DCD, Data Center Knowledge, Utility Dive, Canary Media and Google News RSS continue
+  alongside GDELT. Utility Dive and Canary Media filter headlines for data centers and
+  related power coverage. Verify the publisher behind Google News redirect URLs during
+  review. Search independently for coverage gaps and stories whose headline omits the
+  relevant topic.
 - `news:index.json` lists dates, counts, and recent source health. `days/YYYY-MM-DD.json`
   holds titles, URLs, first-seen times and any RSS publication date, with source/query
   provenance. The ID is the SHA-256 of the normalized URL. Matching URLs share a row across
@@ -40,15 +36,12 @@ requires no API key or LLM and never updates main, the data branch, or Pages.
   a non-forced push protect the remote archive from overlapping writes.
 
 GDELT discovery data is attributed to [The GDELT Project](https://www.gdeltproject.org/).
-See its [DOC 2.0 documentation](https://blog.gdeltproject.org/gdelt-doc-2-0-api-debuts/)
+See its [Web NGrams documentation](https://blog.gdeltproject.org/using-the-new-web-ngrams-dataset-to-find-relevant-coverage/)
 and [terms of use](https://www.gdeltproject.org/about.html). Source articles remain subject
-to their publishers' terms. A December 11, 2026 live probe from the development environment
-returned HTTP 503 with an upstream connection timeout for both JSON and RSS. In the full
-collector smoke test, seven GDELT queries failed with HTTP 503 and three reached the run
-budget. All four publisher RSS feeds parsed (180 raw entries, 77 topic matches). One
-Google fallback parsed 100 entries and two returned HTTP 429. The archive retained 177
-unique URLs and the review command emitted all 177. Verify the actual GitHub Actions runner
-after merge and check its query/window report before relying on GDELT coverage.
+to their publishers' terms. The optional `--gdelt-doc` switch selects the legacy DOC 2.0
+query adapter for diagnostics. The main-branch December 11, 2026 run of that adapter was
+rate-limited. In a separate one-hour live test, the bulk source supplied eight headline
+indexes and 14 keyword matches in 3.1 MB, including leads absent from the RSS archive.
 
 ## Sunday review setup
 

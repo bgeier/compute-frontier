@@ -9,6 +9,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import unquote_plus, urlsplit, urlunsplit
 
+import gdelt_headlines
 import gdelt_news
 
 LIMIT = 4 * 1024 * 1024
@@ -125,7 +126,7 @@ def fetch(url):
     return data
 
 
-def collect(store, feeds, fetcher=fetch, now=None, *, queries=(), gdelt_client=None):
+def collect(store, feeds, fetcher=fetch, now=None, *, queries=(), headlines=None, gdelt_client=None):
     now = now or datetime.now(timezone.utc).isoformat(timespec="seconds")
     day = now[:10]
     index = read(store / "index.json", {"schema": 1, "days": {}})
@@ -165,10 +166,30 @@ def collect(store, feeds, fetcher=fetch, now=None, *, queries=(), gdelt_client=N
         return new
 
     status = {}
+    end = datetime.fromisoformat(now)
+    previous = index.get("feeds", {})
+    if headlines:
+        source_id = headlines["id"]
+        rows, health = gdelt_headlines.discover(
+            fetcher, end, previous.get(source_id, {}), headlines["title_pattern"],
+            lookback_minutes=headlines.get("lookback_minutes", 360),
+        )
+        entries = []
+        for row in rows:
+            source = {"kind": "gdelt-headlines", "id": source_id}
+            if isinstance(row.get("lang"), str):
+                source["language"] = row["lang"][:100]
+            if isinstance(row.get("date"), str):
+                source["seendate"] = row["date"][:100]
+            article_url = canonical(row["url"])
+            if article_url:
+                entry = metadata(article_url, row["title"], urlsplit(article_url).hostname, None, source, now)
+                if entry:
+                    entries.append(entry)
+        status[source_id] = {"kind": "gdelt-headlines", **health, "matched": len(rows),
+                             "entries": len(entries), "new": archive_rows(entries)}
     if queries:
         client = gdelt_client or gdelt_news.Client(fetcher)
-        end = datetime.fromisoformat(now)
-        previous = index.get("feeds", {})
         for partition in queries:
             query_id = partition["id"]
             prior_health = previous.get(query_id, {})
@@ -188,7 +209,7 @@ def collect(store, feeds, fetcher=fetch, now=None, *, queries=(), gdelt_client=N
                     window.get("discarded", 0) for window in health["windows"])
 
     for feed in feeds:
-        if feed.get("fallback") and queries and all(
+        if feed.get("fallback") and queries and not headlines and all(
             status[query["id"]]["coverage"] == "complete" for query in queries
         ):
             status[feed["id"]] = {"kind": "rss", "ok": None, "coverage": "standby"}
@@ -218,13 +239,16 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--store", type=Path, required=True)
     ap.add_argument("--registry", type=Path, default=REGISTRY)
+    ap.add_argument("--gdelt-doc", action="store_true", help="use DOC queries in place of headline files")
     args = ap.parse_args()
     registry = read(args.registry, {})
-    queries, feeds = registry.get("gdelt_queries", []), registry["feeds"]
-    ids = [source["id"] for source in queries + feeds]
+    headlines = None if args.gdelt_doc else registry.get("gdelt_headlines")
+    queries = [] if headlines else registry.get("gdelt_queries", [])
+    feeds = registry["feeds"]
+    ids = [source["id"] for source in queries + feeds] + ([headlines["id"]] if headlines else [])
     if not ids or len(ids) != len(set(ids)):
         ap.error("registry source IDs must be present and unique")
-    return 0 if collect(args.store, feeds, queries=queries) else 1
+    return 0 if collect(args.store, feeds, queries=queries, headlines=headlines) else 1
 
 
 if __name__ == "__main__":
