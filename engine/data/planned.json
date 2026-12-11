@@ -181,6 +181,27 @@
         {"title": "Korea JoongAng Daily: OpenAI's Stargate project in Korea stuck at starting gate (2026-09-07)", "url": "https://www.koreajoongangdaily.com/business/openais-stargate-project-in-korea-stuck-at-starting-gate-as-samsung-sk-report-little-progress/12856484"}
       ],
       "as_of": "2026-11-28"
+    },
+    {
+      "id": "planned:nscale-monarch",
+      "name": "Nscale Monarch Compute Campus",
+      "developer": "Nscale (Monarch Cloud Campus, LLC)",
+      "users": [{"name": "Anthropic", "confidence": "confident"}],
+      "country": "United States",
+      "lat": 38.909875, "lon": -82.100642,
+      "location_note": "Approximate campus point: coordinates of Data Center #2 in the June 2026 WVDEP waters permit application, east of Ohio River Road, north of Point Pleasant, Mason County; not the campus centroid.",
+      "power_mw": 1350,
+      "stage": "stalled",
+      "stage_date": "2026-12-09",
+      "note": "Nscale announced a staged construction wind-down and temporary pause on 9 December 2026 pending project financing; critical safety and compliance crews remain active. Financing closure and construction restart are targeted for Q1 2027, not assured. Reuters reports an approximately $45B Anthropic compute agreement and over $69B in planned investment. The 1,350 MW figure is announced Phase 1 AI computing capacity, not operating capacity or the potential 8 GW-plus gross power expansion; Nscale's earlier delivery target was early 2028. The project is not cancelled.",
+      "sources": [
+        {"title": "WSAZ: Work temporarily pausing in stages at data center site (Nscale statement, 2026-12-09)", "url": "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"},
+        {"title": "Reuters: Nvidia-backed Nscale halts work on Anthropic data center over funding crunch (2026-12-09, updated 2026-12-10)", "url": "https://www.investing.com/news/stock-market-news/nscale-to-temporarily-pause-work-at-west-virginia-ai-campus-over-financing-delays-5077953"},
+        {"title": "Nscale: Monarch Compute Campus West Virginia", "url": "https://www.nscale.com/ai-infrastructure/monarch"},
+        {"title": "WVDEP: Monarch Compute Campus Data Center #2 waters permit application, p. 1 (2026-06-17)", "url": "https://dep.wv.gov/pio/Documents/SWP-26-0002-file0001.pdf"},
+        {"title": "Nscale registration statement (SEC EDGAR, 2026-09-18)", "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526395475/ck0002110365-20260918.htm"}
+      ],
+      "as_of": "2026-12-10"
     }
   ]
 }
