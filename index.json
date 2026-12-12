@@ -3,229 +3,78 @@
     "GDELT Project": "https://www.gdeltproject.org/"
   },
   "days": {
-    "2026-12-11": 358
+    "2026-12-11": 358,
+    "2026-12-12": 150
   },
   "feeds": {
     "canary-media": {
       "entries": 100,
       "kind": "rss",
       "matched": 7,
-      "new": 7,
+      "new": 0,
       "ok": true
     },
     "dcd": {
       "entries": 20,
       "kind": "rss",
       "matched": 20,
-      "new": 20,
+      "new": 14,
       "ok": true
     },
     "dck": {
       "entries": 50,
       "kind": "rss",
       "matched": 50,
-      "new": 50,
+      "new": 2,
       "ok": true
     },
-    "gdelt-construction": {
-      "coverage": "failed",
-      "covered_through": null,
-      "entries": 0,
-      "kind": "gdelt",
-      "new": 0,
-      "ok": false,
-      "query": "(\"data center\" OR \"data centre\" OR \"AI campus\") (construction OR groundbreaking) (begins OR started OR broke)",
-      "uncovered_since": "2026-12-11T01:07:13+00:00",
-      "windows": [
-        {
-          "end": "2026-12-11T13:07:13+00:00",
-          "error": "GDELT HTTP 429; remaining requests skipped after rate limit/backoff",
-          "start": "2026-12-11T01:07:13+00:00"
-        }
-      ]
-    },
-    "gdelt-financing": {
-      "coverage": "failed",
-      "covered_through": null,
-      "entries": 0,
-      "kind": "gdelt",
-      "new": 0,
-      "ok": false,
-      "query": "(\"data center\" OR \"data centre\" OR \"AI campus\") (financing OR refinancing OR funding) (secured OR raised OR delays OR debt)",
-      "uncovered_since": "2026-12-11T01:07:13+00:00",
-      "windows": [
-        {
-          "end": "2026-12-11T13:07:13+00:00",
-          "error": "GDELT HTTP 429; remaining requests skipped after rate limit/backoff",
-          "start": "2026-12-11T01:07:13+00:00"
-        }
-      ]
-    },
-    "gdelt-international": {
-      "coverage": "failed",
-      "covered_through": null,
-      "entries": 0,
-      "kind": "gdelt",
-      "new": 0,
-      "ok": false,
-      "query": "(\"data centre\" OR \"AI datacentre\" OR \"computing campus\" OR \"hyperscale campus\") (planning OR construction OR power OR delays)",
-      "uncovered_since": "2026-12-11T01:07:13+00:00",
-      "windows": [
-        {
-          "end": "2026-12-11T13:07:13+00:00",
-          "error": "GDELT HTTP 429; remaining requests skipped after rate limit/backoff",
-          "start": "2026-12-11T01:07:13+00:00"
-        }
-      ]
-    },
-    "gdelt-new-campus": {
-      "coverage": "failed",
-      "covered_through": null,
-      "entries": 0,
-      "kind": "gdelt",
-      "new": 0,
-      "ok": false,
-      "query": "(\"data center\" OR \"data centre\" OR \"AI campus\") (campus OR site OR expansion) (announced OR proposed OR unveils)",
-      "uncovered_since": "2026-12-11T01:07:13+00:00",
-      "windows": [
-        {
-          "end": "2026-12-11T13:07:13+00:00",
-          "error": "GDELT HTTP 429; remaining requests skipped after rate limit/backoff",
-          "start": "2026-12-11T01:07:13+00:00"
-        }
-      ]
-    },
-    "gdelt-nscale": {
-      "coverage": "failed",
-      "covered_through": null,
-      "entries": 0,
-      "kind": "gdelt",
-      "new": 0,
-      "ok": false,
-      "query": "Nscale (Monarch OR construction OR financing OR campus)",
-      "uncovered_since": "2026-12-11T01:07:13+00:00",
-      "windows": [
-        {
-          "end": "2026-12-11T13:07:13+00:00",
-          "error": "GDELT HTTP 429; remaining requests skipped after rate limit/backoff",
-          "start": "2026-12-11T01:07:13+00:00"
-        }
-      ]
-    },
-    "gdelt-operators": {
-      "coverage": "failed",
-      "covered_through": null,
-      "entries": 0,
-      "kind": "gdelt",
-      "new": 0,
-      "ok": false,
-      "query": "(CoreWeave OR Nebius OR Stargate OR Crusoe OR xAI OR hyperscaler) (\"data center\" OR \"data centre\" OR \"AI campus\") (construction OR pause OR delivery OR financing)",
-      "uncovered_since": "2026-12-11T01:07:13+00:00",
-      "windows": [
-        {
-          "end": "2026-12-11T13:07:13+00:00",
-          "error": "GDELT HTTP 429; remaining requests skipped after rate limit/backoff",
-          "start": "2026-12-11T01:07:13+00:00"
-        }
-      ]
-    },
-    "gdelt-permits": {
-      "coverage": "failed",
-      "covered_through": null,
-      "entries": 0,
-      "kind": "gdelt",
-      "new": 0,
-      "ok": false,
-      "query": "(\"data center\" OR \"data centre\" OR \"AI campus\") (permit OR permits OR planning OR rezoning) (approved OR denied OR hearing)",
-      "uncovered_since": "2026-12-11T01:07:13+00:00",
-      "windows": [
-        {
-          "end": "2026-12-11T13:07:13+00:00",
-          "error": "GDELT HTTP 429; remaining requests skipped after rate limit/backoff",
-          "start": "2026-12-11T01:07:13+00:00"
-        }
-      ]
-    },
-    "gdelt-power": {
-      "coverage": "failed",
-      "covered_through": null,
-      "entries": 0,
-      "kind": "gdelt",
-      "new": 0,
-      "ok": false,
-      "query": "(\"data center\" OR \"data centre\" OR \"AI campus\") (interconnection OR grid OR energization OR energisation OR substation)",
-      "uncovered_since": "2026-12-11T01:07:13+00:00",
-      "windows": [
-        {
-          "end": "2026-12-11T13:07:13+00:00",
-          "error": "GDELT HTTP 429; remaining requests skipped after rate limit/backoff",
-          "start": "2026-12-11T01:07:13+00:00"
-        }
-      ]
-    },
-    "gdelt-setbacks": {
-      "coverage": "failed",
-      "covered_through": null,
-      "entries": 0,
-      "kind": "gdelt",
-      "new": 0,
-      "ok": false,
-      "query": "(\"data center\" OR \"data centre\" OR \"AI campus\") (paused OR halted OR cancelled OR canceled OR delayed OR postponed)",
-      "uncovered_since": "2026-12-11T01:07:13+00:00",
-      "windows": [
-        {
-          "end": "2026-12-11T13:07:13+00:00",
-          "error": "GDELT HTTP 429; remaining requests skipped after rate limit/backoff",
-          "start": "2026-12-11T01:07:13+00:00"
-        }
-      ]
-    },
-    "gdelt-tenants": {
-      "coverage": "failed",
-      "covered_through": null,
-      "entries": 0,
-      "kind": "gdelt",
-      "new": 0,
-      "ok": false,
-      "query": "(\"data center\" OR \"data centre\" OR \"AI campus\") (tenant OR lease OR contract OR hosting) (signed OR awarded OR terminated OR renegotiated)",
-      "uncovered_since": "2026-12-11T01:07:13+00:00",
-      "windows": [
-        {
-          "end": "2026-12-11T13:07:13+00:00",
-          "error": "GDELT HTTP 429; remaining requests skipped after rate limit/backoff",
-          "start": "2026-12-11T01:07:13+00:00"
-        }
-      ]
+    "gdelt-headlines": {
+      "coverage": "available",
+      "documents": 63503,
+      "downloaded_bytes": 8947684,
+      "entries": 52,
+      "expired_retry_minutes": 0,
+      "kind": "gdelt-headlines",
+      "matched": 52,
+      "new": 52,
+      "next_minute": "2026-12-12T09:20:00+00:00",
+      "ok": true,
+      "outcomes": {
+        "published": 47,
+        "unpublished": 313
+      },
+      "requested": 360,
+      "retry_minutes": []
     },
     "google-campus": {
       "entries": 100,
       "kind": "rss",
       "matched": 100,
-      "new": 100,
+      "new": 30,
       "ok": true
     },
     "google-financing": {
       "entries": 100,
       "kind": "rss",
       "matched": 100,
-      "new": 82,
+      "new": 27,
       "ok": true
     },
     "google-global": {
       "entries": 100,
       "kind": "rss",
       "matched": 100,
-      "new": 99,
+      "new": 24,
       "ok": true
     },
     "utility-dive": {
       "entries": 10,
       "kind": "rss",
-      "matched": 0,
-      "new": 0,
+      "matched": 1,
+      "new": 1,
       "ok": true
     }
   },
-  "last_run": "2026-12-11T13:07:13+00:00",
+  "last_run": "2026-12-12T09:35:51+00:00",
   "schema": 1
 }

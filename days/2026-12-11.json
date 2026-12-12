@@ -1285,6 +1285,10 @@
       {
         "id": "google-campus",
         "kind": "rss"
+      },
+      {
+        "id": "google-financing",
+        "kind": "rss"
       }
     ],
     "title": "Nscale Pauses Construction of a Major Data Center for Anthropic - Yahoo Finance",
@@ -1461,6 +1465,10 @@
     "sources": [
       {
         "id": "google-campus",
+        "kind": "rss"
+      },
+      {
+        "id": "google-financing",
         "kind": "rss"
       }
     ],
@@ -1860,6 +1868,10 @@
     "sources": [
       {
         "id": "google-campus",
+        "kind": "rss"
+      },
+      {
+        "id": "google-financing",
         "kind": "rss"
       }
     ],
@@ -3099,6 +3111,10 @@
     "sources": [
       {
         "id": "google-financing",
+        "kind": "rss"
+      },
+      {
+        "id": "google-campus",
         "kind": "rss"
       }
     ],

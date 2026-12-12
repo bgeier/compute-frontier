@@ -1,0 +1,2372 @@
+[
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "a70008a1caaae5c5119cffb1e5631bb25140b47264dbe2507ab954a0b6555443",
+    "published_raw": null,
+    "publisher": "www.wpsdlocal6.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-12T03:31:00.000Z"
+      }
+    ],
+    "title": "Data center tax breaks face repeal as lawmakers cite voter anger",
+    "url": "https://www.wpsdlocal6.com/news/data-center-tax-breaks-face-repeal-as-lawmakers-cite-voter-anger/article_db99e1d0-5060-4744-8c18-86b1c51d3a12.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "4f4ca03034566dece9a93567ea29f11ce376fd9ee405068416bcd6cfb1c05a0c",
+    "published_raw": null,
+    "publisher": "www.businessday.co.za",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-12T03:32:00.000Z"
+      }
+    ],
+    "title": "Rights watchdog mulls subpoenas in data centre inquiry",
+    "url": "https://www.businessday.co.za/business-times/2026-12-12-rights-watchdog-mulls-subpoenas-in-data-centre-inquiry/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "0bf6d5a69505030ca53bb4f0a8930b49eb30984d6e211031c89a8770891bbfb9",
+    "published_raw": null,
+    "publisher": "www.latimes.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-12T03:46:00.000Z"
+      }
+    ],
+    "title": "SpaceX wins key approval for its $50-billion data center",
+    "url": "https://www.latimes.com/business/story/2026-12-10/spacex-wins-key-approval-for-its-50-billion-data-center"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "ac740695454393ae560eb6a66057e362e298912cae65ec6d2d0e411b4c0c4d88",
+    "published_raw": null,
+    "publisher": "www.wsbtv.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-12T03:46:00.000Z"
+      }
+    ],
+    "title": "Data center moving forward in Cherokee County, but some residents have concerns",
+    "url": "https://www.wsbtv.com/news/local/cherokee-county/data-center-moving-forward-cherokee-county-some-residents-have-concerns/YK5JJF4GPVFJJDMVKFDTEFZ6DA/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "ff1e7e0e7463e1a585c30c370bf5b044b8e7b0a5e311aa7c677f6a03a5238922",
+    "published_raw": null,
+    "publisher": "hermistonherald.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-12T03:46:00.000Z"
+      }
+    ],
+    "title": "Hermiston council to vote on new Amazon data center agreement",
+    "url": "https://hermistonherald.com/2026/12/11/hermiston-council-to-vote-on-new-amazon-data-center-agreement/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "3a3047e66eaa20855f37921788daefa24761527b2dd9d69dfacb5de4f707beb2",
+    "published_raw": null,
+    "publisher": "abc17news.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-12T04:01:00.000Z"
+      }
+    ],
+    "title": "Email shows data center company has interest in Miller County development",
+    "url": "https://abc17news.com/news/abc-17-news-investigates/2026/12/11/email-shows-data-center-company-has-interest-in-miller-county-development/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "53567787beb55055b5ecf53eb2f2ac719751fee814c871713fd7600d1308d072",
+    "published_raw": null,
+    "publisher": "www.realtid.se",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "sv",
+        "seendate": "2026-12-12T04:01:00.000Z"
+      }
+    ],
+    "title": "Datacenter byggs som aldrig förr i Texas – men de flesta saknar kunder",
+    "url": "https://www.realtid.se/bors-finans/datacenter-byggs-som-aldrig-forr-i-texas-men-de-flesta-saknar-kunder/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "c8916f0c1a30bdff983a1b3c5ec1c211163dd57904963a6bebee2d883105b60d",
+    "published_raw": null,
+    "publisher": "laopinion.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "es",
+        "seendate": "2026-12-12T04:01:00.000Z"
+      }
+    ],
+    "title": "Elon Musk construirá en Mississippi un muro de 64 pies para reducir el ruido de sus centros de datos",
+    "url": "https://laopinion.com/2026/12/11/elon-musk-construira-en-mississippi-un-muro-de-64-pies-para-reducir-el-ruido-de-sus-centros-de-datos/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "36217572ce4a713e7da39423b547c14bdd4053ee216de90f9959508f6fdb8ea9",
+    "published_raw": null,
+    "publisher": "www.inewsgr.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "el",
+        "seendate": "2026-12-12T04:01:00.000Z"
+      }
+    ],
+    "title": "Ο Έλον Μασκ χτίζει το δικό του «Σινικό Τείχος» γύρω από το νέο data center της SpaceX",
+    "url": "https://www.inewsgr.com/97/o-elon-mask-chtizei-to-diko-tou-siniko-teichos-gyro-apo-to-neo-data-center-tis-SpaceX.htm"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "66a1d417ee5342738d82af02cb76f0d8a4fd9a36f8101aad2f696b46f568f207",
+    "published_raw": null,
+    "publisher": "www.dailyadvertiser.com.au",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-12T04:16:00.000Z"
+      }
+    ],
+    "title": "Wagga residents on data centre plans, concerts and housing tax | The Daily Advertiser",
+    "url": "https://www.dailyadvertiser.com.au/story/9406589/wagga-residents-on-data-centre-plans-concerts-and-housing-tax/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "abf2fcf9a66fa8484b2e13b654a3a9cc70bf4a4203e125cf7271e619e36d83b4",
+    "published_raw": null,
+    "publisher": "www.hometownsource.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-12T04:46:00.000Z"
+      }
+    ],
+    "title": "Rosemount to hold data center input session",
+    "url": "https://www.hometownsource.com/psa/rosemount-to-hold-data-center-input-session/article_f44af59a-4e8a-4543-900c-721420f24029.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "a7eab079f2b31d35c4a371d4e1b7c07be4738597db0cc7d1354273ce342c10b5",
+    "published_raw": null,
+    "publisher": "www.local3news.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-12T04:46:00.000Z"
+      }
+    ],
+    "title": "Hamilton County leaders set to discuss limits on future data center development",
+    "url": "https://www.local3news.com/local-news/hamilton-county-leaders-set-to-discuss-limits-on-future-data-center-development/article_0d8f65a4-6c04-4b14-9199-5a1972bdd2d1.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "8fa482db6566a583885747b2b91b153a70170e09d8db4221695cf2c04a1a87f3",
+    "published_raw": null,
+    "publisher": "www.timeslive.co.za",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-12T04:46:00.000Z"
+      }
+    ],
+    "title": "Rights watchdog mulls subpoenas in data centre inquiry",
+    "url": "https://www.timeslive.co.za/news/business/2026-12-12-rights-watchdog-mulls-subpoenas-in-data-centre-inquiry/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "fea83523fdf91b446e59780cc148eb973e7572fae566be3cfb573bc23f743696",
+    "published_raw": null,
+    "publisher": "www.abqjournal.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-12T05:01:00.000Z"
+      }
+    ],
+    "title": "Energy Vault eyes Mesa del Sol site for potential Albuquerque data center power project",
+    "url": "https://www.abqjournal.com/business/energy-company-eyes-mesa-del-sol-land-to-power-potential-data-center/3179264"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "5c890c632fa81f76e9e997a8f00d769f95e8ac83697dc196efc060e06902b95e",
+    "published_raw": null,
+    "publisher": "www.pressenza.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-12T05:16:00.000Z"
+      }
+    ],
+    "title": "ESO statement on approval of launch of one million space data centres",
+    "url": "https://www.pressenza.com/2026/12/eso-statement-on-approval-of-launch-of-one-million-space-data-centres/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "aeabf26412742459b9557016ad38f0f26fdaa67fc47667fa4f58d3c3aca720f8",
+    "published_raw": null,
+    "publisher": "www.wsaz.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-12T05:17:00.000Z"
+      }
+    ],
+    "title": "Nscale slows construction at Mason County data center while it seeks financing",
+    "url": "https://www.wsaz.com/2026/12/12/nscale-slows-construction-mason-county-data-center-while-it-seeks-financing/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "d8ffd8cb97f26d89eae7820d0c36f605d859d9534c9aabb7dff39433b61763f1",
+    "published_raw": null,
+    "publisher": "www.madata.gr",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "el",
+        "seendate": "2026-12-12T05:31:00.000Z"
+      }
+    ],
+    "title": "Στάσσης: Η Ευρώπη χρειάζεται datacenters χωρίς ακριβότερο ρεύμα – Το σχέδιο της ΔΕΗ στην Κοζάνη",
+    "url": "https://www.madata.gr/epikairotita/economy/1001032-stassis-i-eyropi-chreiazetai-datacenters-choris-akrivotero-reyma-to-schedio-tis-dei-stin-kozani.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "04b0ca0cefafbd652616e9183195221596c9906ee46ed1f2a88bf6decd9778a7",
+    "published_raw": null,
+    "publisher": "www.wcpo.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-12T05:32:00.000Z"
+      }
+    ],
+    "title": "Data centers face growing resistance in Butler County",
+    "url": "https://www.wcpo.com/news/local-news/data-centers-face-growing-resistance-in-butler-county"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "afd063d4dc0589a8a3af6532ac1f3fc4b4a41abe07a50ca002525d3303a9d522",
+    "published_raw": null,
+    "publisher": "www.zazoom.it",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "it",
+        "seendate": "2026-12-12T05:32:00.000Z"
+      }
+    ],
+    "title": "Data center è scontro Comitato ricorre al Tar | Stop al piano attuativo Troppe le criticità",
+    "url": "https://www.zazoom.it/2026-12-12/data-center-e-scontro-comitato-ricorre-al-tar-stop-al-piano-attuativo-troppe-le-criticita/20045972/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "53e1d73f8a878af62f5f22c1cf37e425c4b9645bb1366e9c173be3710473e888",
+    "published_raw": null,
+    "publisher": "www.mariettatimes.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-12T05:46:00.000Z"
+      }
+    ],
+    "title": "MOV Climate Corner: Yet another reason to object to data centers — air emissions",
+    "url": "https://www.mariettatimes.com/opinion/local-columns/2026/12/mov-climate-corner-yet-another-reason-to-object-to-data-centers-air-emissions/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "f19faf4b53db47b7d6002bf0197845b46e288bdd31e5d98537507181f6b53c19",
+    "published_raw": null,
+    "publisher": "thevwindependent.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-12T05:46:00.000Z"
+      }
+    ],
+    "title": "DeWine chides some data center companies «  The VW independent",
+    "url": "https://thevwindependent.com/news/2026/12/12/dewine-chides-some-data-center-companies/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "d65b8358f92419ad816b7c8fac325d073d644e7610979136bf5ac497459d1892",
+    "published_raw": null,
+    "publisher": "www.livemint.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-12T05:46:00.000Z"
+      }
+    ],
+    "title": "Elon Musk's SpaceX planning to construct a 64-foot-tall wall around data center in Mississippi: Here's why",
+    "url": "https://www.livemint.com/companies/news/elon-musk-s-spacex-planning-to-construct-a-64-foot-tall-wall-around-data-center-in-mississippi-here-s-why-11797046760180.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "262f86915a0afc7a0f8c868163d0791591c7a323e9b28a2808067e48307b796a",
+    "published_raw": null,
+    "publisher": "africanreview.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-12T06:01:00.000Z"
+      }
+    ],
+    "title": "Revolutionising Gauteng data centre connectivity",
+    "url": "https://africanreview.com/ict/revolutionising-gauteng-data-centre-connectivity"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "91d287b7740a9fd4dd0f0e1ddf884211304929c9e3e1dd921b5a7625a3021ffe",
+    "published_raw": null,
+    "publisher": "en.shafaqna.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-12T06:01:00.000Z"
+      }
+    ],
+    "title": "Datacentres push Irish power bills sky-high - Shafaqna English | International Shia News & Fatwas",
+    "url": "https://en.shafaqna.com/498932/datacentres-push-irish-power-bills-sky-high/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "85895a751569b7dcae0265ffefbf8f7224440fd61fdef7b407399435dba31e36",
+    "published_raw": null,
+    "publisher": "www.zazoom.it",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "it",
+        "seendate": "2026-12-12T06:16:00.000Z"
+      }
+    ],
+    "title": "Data center | Lo studio sul microclima? Da rifare Nel mirino anche il rischio per agricoltura e biodiversità",
+    "url": "https://www.zazoom.it/2026-12-12/data-center-lo-studio-sul-microclima-da-rifare-nel-mirino-anche-il-rischio-per-agricoltura-e-biodiversita/20046145/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "bacaac8072b3d07ef93a23af2bd7702a1be12174bc9499a4da42bebff64b90f9",
+    "published_raw": null,
+    "publisher": "www.newsandsentinel.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-12T06:31:00.000Z"
+      }
+    ],
+    "title": "Mid-Ohio Valley Climate Corner: Yet another reason to object to data centers – air emissions",
+    "url": "https://www.newsandsentinel.com/opinion/local-columns/2026/12/mid-ohio-valley-climate-corner-yet-another-reason-to-object-to-data-centers-air-emissions/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "b9274dd566a8518896743d5da172b2d59a6d921adc6113da320ffd7274603723",
+    "published_raw": null,
+    "publisher": "www.topontiki.gr",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "el",
+        "seendate": "2026-12-12T06:31:00.000Z"
+      }
+    ],
+    "title": "Στάσσης: Η Ευρώπη χρειάζεται datacenters χωρίς ακριβότερο ρεύμα – Το σχέδιο της ΔΕΗ στην Κοζάνη",
+    "url": "https://www.topontiki.gr/2026/12/12/business-stassis-i-evropi-chriazete-datacenters-choris-akrivotero-revma-to-schedio-tis-dei-stin-kozani/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "75ae343d34127ee1e68729d7ab2a0bca2879881a3a4e6fe97edfad45d7521407",
+    "published_raw": null,
+    "publisher": "www2.ljworld.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-12T06:46:00.000Z"
+      }
+    ],
+    "title": "As Evergy plans new power projects for growing demand from data centers, ratepayer protections are in question | News, Sports, Jobs - Lawrence Journal-World: news, information, headlines and events in Lawrence, Kansas",
+    "url": "https://www2.ljworld.com/news/general-news/2026/dec/11/as-evergy-plans-new-power-projects-for-growing-demand-from-data-centers-ratepayer-protections-are-in-question/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "9f08d56811338cef99999a805ef6df26577f8b36d0a8aa79ddd3b556bb98d084",
+    "published_raw": null,
+    "publisher": "www.eldiario.es",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "es",
+        "seendate": "2026-12-12T06:46:00.000Z"
+      }
+    ],
+    "title": "Ana Valdivia, investigadora de Oxford: \"Aragón va a necesitar energía de otras comunidades para los centros de datos\"",
+    "url": "https://www.eldiario.es/aragon/sociedad/ana-valdivia-investigadora-oxford-aragon-necesitar-energia-comunidades-centros-datos_1_13729805.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "6e0df4baec7dd2c8faa0c9fd4e9e1d1bdd2fc00499e4ce5f41e7f4451e83f84a",
+    "published_raw": null,
+    "publisher": "peakoil.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-12T07:01:00.000Z"
+      }
+    ],
+    "title": "Data center boom could triple Texas electricity demand         | \n        Peak Oil News and Message Boards",
+    "url": "https://peakoil.com/consumption/data-center-boom-could-triple-texas-electricity-demand"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "3cf094b4527f87efc82d30cf8916c10d2724cae5f1548b6e9488a64e58a0950d",
+    "published_raw": null,
+    "publisher": "www.st.nu",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "sv",
+        "seendate": "2026-12-12T07:01:00.000Z"
+      }
+    ],
+    "title": "Flera platser intressanta för datacenter",
+    "url": "https://www.st.nu/ange/flera-platser-intressanta-for-datacenter/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "ce00cf14dacf5961f08341a54f5af5bca00d860276a27a425320a9e1c786d994",
+    "published_raw": null,
+    "publisher": "www.sydneysun.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-12T07:31:00.000Z"
+      }
+    ],
+    "title": "ESO statement on approval of launch of one million space data centres",
+    "url": "http://www.sydneysun.com/news/279498827/eso-statement-on-approval-of-launch-of-one-million-space-data-centres"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "004b8ef15e08763835c5cef888a4bfd09f04ab25689ed06c46baa149d11f866f",
+    "published_raw": null,
+    "publisher": "www.springfieldnewssun.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-12T07:32:00.000Z"
+      }
+    ],
+    "title": "New federal law aims to protect residents from data center electricity costs, but questions remain",
+    "url": "https://www.springfieldnewssun.com/local/new-federal-law-aims-to-protect-residents-from-data-center-electricity-costs-but-questions-remain/article_d3e9b19a-a282-5e8f-9dee-3a4f277008d4.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "1981fa48f4e7f37739053da4bf34fab7b1f40b01c04dce9804460380efeb3940",
+    "published_raw": null,
+    "publisher": "www.jmonline.com.br",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "pt",
+        "seendate": "2026-12-12T07:32:00.000Z"
+      }
+    ],
+    "title": "Uberaba poderá ter dois data centers na ZPE, revela secretário Celso Neto",
+    "url": "https://www.jmonline.com.br/colunas/alternativa/uberaba-podera-ter-dois-data-centers-na-zpe-revela-secretario-celso-neto-1.693351"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "fc95a201c93e21e286a127b8bb4bf5d36a6b8dcf0cd64ac6cb2a0e857c658a76",
+    "published_raw": null,
+    "publisher": "www.ledevoir.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "fr",
+        "seendate": "2026-12-12T07:46:00.000Z"
+      }
+    ],
+    "title": "Toronto impose un moratoire d'un an sur les centres de données pour l'intelligence artificielle",
+    "url": "https://www.ledevoir.com/actualites/1032146/toronto-impose-moratoire-an-centres-donnees"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "47e7e0ada0f2a41a9289a2acdd7506e0010900cecb55a2cf41cfcd723dcd665a",
+    "published_raw": null,
+    "publisher": "www.bergamonews.it",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "it",
+        "seendate": "2026-12-12T07:46:00.000Z"
+      }
+    ],
+    "title": "Data center: \"Lo studio sul microclima? Da rifare\". Nel mirino anche il rischio per agricoltura e biodiversità",
+    "url": "https://www.bergamonews.it/2026/12/12/data-center-lo-studio-sul-microclima-da-rifare-nel-mirino-anche-il-rischio-per-agricoltura-e-biodiversita/944084"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "95fbaf926fcacbc0413d74b2b87e2224fca4508d03be05513c8f7357b7514605",
+    "published_raw": null,
+    "publisher": "www.zazoom.it",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "it",
+        "seendate": "2026-12-12T07:46:00.000Z"
+      }
+    ],
+    "title": "La nube inquinante di Colossus 2 il data center di Elon Musk si osserva perfino dallo spazio",
+    "url": "https://www.zazoom.it/2026-12-12/la-nube-inquinante-di-colossus-2-il-data-center-di-elon-musk-si-osserva-perfino-dallo-spazio/20046538/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "5e46b58bced27ea35e4790315019c9e10b057e6260ed418887f7d5f6cec065e4",
+    "published_raw": null,
+    "publisher": "jmonline.com.br",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "pt",
+        "seendate": "2026-12-12T08:01:00.000Z"
+      }
+    ],
+    "title": "Uberaba poderá ter dois data centers na ZPE, revela secretário Celso Neto",
+    "url": "https://jmonline.com.br/colunas/alternativa/uberaba-podera-ter-dois-data-centers-na-zpe-revela-secretario-celso-neto-1.693351"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "85dc1f5471737b9c4e2fa3b2e3216bb087b301c332671026ae9ea2cb5593ac80",
+    "published_raw": null,
+    "publisher": "economictimes.indiatimes.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-12T08:02:00.000Z"
+      }
+    ],
+    "title": "SoftBank sold data centre startup SkyVault over possible Alice Huang link: WSJ report",
+    "url": "https://economictimes.indiatimes.com/tech/technology/softbank-sold-data-center-startup-skyvault-over-possible-alice-huang-link-wsj-report/articleshow/136675261.cms"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "ff83208d71306288e55744373878e3c75e7bcda456f163240a15d3983c435423",
+    "published_raw": null,
+    "publisher": "www.fox13memphis.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-12T08:02:00.000Z"
+      }
+    ],
+    "title": "Dyer County commissioners to vote on proposed data center zoning regulations Monday",
+    "url": "https://www.fox13memphis.com/news/dyer-county-commissioners-to-vote-on-proposed-data-center-zoning-regulations-monday/article_6f79cb9d-5b55-4d07-92f1-c26d67431244.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "a51d2871782fdd5b4d64231b181795e3bf919fca175c3888e48ef0b8ae217f9c",
+    "published_raw": null,
+    "publisher": "www.repubblica.it",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "it",
+        "seendate": "2026-12-12T08:02:00.000Z"
+      }
+    ],
+    "title": "La nube inquinante di Colossus 2, il data center di Elon Musk, si osserva perfino dallo spazio",
+    "url": "https://www.repubblica.it/cronaca/2026/12/12/news/la_nube_inquinante_di_colossus_2_il_data_center_di_elon_musk_si_osserva_perfino_dallo_spazio-425789918/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "d8c8159a441e1b1ea6c3852e5072a221f4950cd63122b566bd5b4b1b027a6c42",
+    "published_raw": null,
+    "publisher": "www.finanzen.net",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "de",
+        "seendate": "2026-12-12T08:02:00.000Z"
+      }
+    ],
+    "title": "Amundi Global Data Center ETF (IE000GA7JQV8): Warum der Rechenzentren-ETF fällt und welche Chancen 2027 bietet",
+    "url": "https://www.finanzen.net/nachricht/etf/rechenzentren-etf-milliardeninvestitionen-trotz-ki-kurssturz-welche-chancen-bietet-der-amundi-data-center-etf-fuer-2027-00-16114743"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "38c73a0552a0050770968d5f7443cc75092698c178dfe10d3532d3680f27bcb0",
+    "published_raw": null,
+    "publisher": "www.bucksfreepress.co.uk",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-12T08:16:00.000Z"
+      }
+    ],
+    "title": "M40 data centre gas plant could run for years, MP warns",
+    "url": "https://www.bucksfreepress.co.uk/news/26806695.m40-data-centre-gas-plant-run-years-mp-warns/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "787c00385bd63fd9f9742513766f700429cb114c0f273762733b984d186b4f11",
+    "published_raw": null,
+    "publisher": "news3lv.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-12T08:32:00.000Z"
+      }
+    ],
+    "title": "Nevada assemblyman defends public discussion after heated data center town hall",
+    "url": "https://news3lv.com/news/local/nevada-assemblyman-defends-public-discussion-after-heated-data-center-town-hall"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "956da57522fa3a449af12b962b0a2b1104c36f615716371459eda7eca458b4c5",
+    "published_raw": null,
+    "publisher": "www.theuknews.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-12T08:46:00.000Z"
+      }
+    ],
+    "title": "ESO statement on approval of launch of one million space data centres",
+    "url": "http://www.theuknews.com/news/279498827/eso-statement-on-approval-of-launch-of-one-million-space-data-centres"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "7ca6ac78ed97a18e5cbc58a6fd53a2c23209b0a498259d291580454910adc513",
+    "published_raw": null,
+    "publisher": "www.yumasun.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-12T08:46:00.000Z"
+      }
+    ],
+    "title": "Ariz. AG urges county to reject Space X data center for hiding involvement",
+    "url": "https://www.yumasun.com/news/ariz-ag-urges-county-to-reject-space-x-data-center-for-hiding-involvement/article_2d248292-7c34-4457-a77d-c2bec603afe6.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "3ab1e997d4592f4ecb10e113b890580b3be4d8f253b05336a7e6c5efbea2e56e",
+    "published_raw": null,
+    "publisher": "www.daytondailynews.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-12T08:47:00.000Z"
+      }
+    ],
+    "title": "New federal law aims to protect residents from data center electricity costs, but questions remain",
+    "url": "https://www.daytondailynews.com/local/new-federal-law-aims-to-protect-residents-from-data-center-electricity-costs-but-questions-remain/article_ac8bb39a-6e18-5b4e-97eb-15d65a0ccc9b.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "e19f506944aa1901c1a8111f06e78411434033ab53ff365a2377b683cd4340b4",
+    "published_raw": null,
+    "publisher": "www.journal-news.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-12T08:47:00.000Z"
+      }
+    ],
+    "title": "New federal law aims to protect residents from data center electricity costs, but questions remain",
+    "url": "https://www.journal-news.com/local/new-federal-law-aims-to-protect-residents-from-data-center-electricity-costs-but-questions-remain/article_cefdf56f-d3a2-5dca-88ad-fd6469a5bc32.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "b1759620ae1ff87b822d9b67d3a76bbe56eaaba7488c060d64086c482dca8b68",
+    "published_raw": null,
+    "publisher": "www.kpbs.org",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-12T08:47:00.000Z"
+      }
+    ],
+    "title": "Congress could give San Diego more say over proposed data center",
+    "url": "https://www.kpbs.org/news/military/2026/11/20/congress-could-give-san-diego-more-say-over-proposed-data-center"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "ffd7be840afaf1954cc4c423aae4caccf17e8131772ded1f3cd7f8834625c6f3",
+    "published_raw": null,
+    "publisher": "developingtelecoms.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-12T09:17:00.000Z"
+      }
+    ],
+    "title": "Huawei's Stellar AI Campus Network powers enterprises for the agentic AI era",
+    "url": "https://developingtelecoms.com/telecom-technology/telecom-cloud-virtualization/20975-huaweis-stellar-ai-campus-network-powers-enterprises-for-the-agentic-ai-era.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "0a1a097b886c87d1ff120c0ebe63b054aeaf5ead14f35d7bdf4803431563e34e",
+    "published_raw": null,
+    "publisher": "www.thailand-business-news.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-12T09:17:00.000Z"
+      }
+    ],
+    "title": "Beyond AI: The ASEAN Companies Building the Region's Data Centre Backbone – Thailand Business News",
+    "url": "https://www.thailand-business-news.com/set/343038-beyond-ai-the-asean-companies-building-the-regions-data-centre-backbone"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "52031ef14522d042ee6035a5c8ba4083414704661a7c43aa9245ecb78fcbb6e9",
+    "published_raw": null,
+    "publisher": "www.radiofrance.fr",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "fr",
+        "seendate": "2026-12-12T09:17:00.000Z"
+      }
+    ],
+    "title": "Data centers : enquête sur une bombe à retardement écologique",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/recits-d-enquete/recits-d-enquete-chronique-du-samedi-12-decembre-2026-7623830"
+  },
+  {
+    "feed": "dcd",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "d38498422839076b9f2b79efa45927d6f4bb37b30d7928de11145f236d4612c9",
+    "published_raw": "Fri, 11 Dec 2026 17:23:37 +0000",
+    "publisher": "dcd",
+    "sources": [
+      {
+        "id": "dcd",
+        "kind": "rss"
+      }
+    ],
+    "title": "Sea gets approval for 40MW data center in Singapore",
+    "url": "https://www.datacenterdynamics.com/en/news/sea-gets-approval-for-40mw-data-center-in-singapore/"
+  },
+  {
+    "feed": "dcd",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "fba8eb9c7a55851752c6203ad0ee227bcf5dab8f31d4a854af3cc8281efe6bec",
+    "published_raw": "Fri, 11 Dec 2026 16:44:38 +0000",
+    "publisher": "dcd",
+    "sources": [
+      {
+        "id": "dcd",
+        "kind": "rss"
+      }
+    ],
+    "title": "Data center project in Reșița, Romania, canceled",
+    "url": "https://www.datacenterdynamics.com/en/news/data-center-project-in-re%C8%99i%C8%9Ba-romania-canceled/"
+  },
+  {
+    "feed": "dcd",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "21e23d79a2f9ba9f0e6ebd64b780c2de499f861099264f61a5de0608b7a47d89",
+    "published_raw": "Fri, 11 Dec 2026 16:42:01 +0000",
+    "publisher": "dcd",
+    "sources": [
+      {
+        "id": "dcd",
+        "kind": "rss"
+      }
+    ],
+    "title": "CoreWeave plans 192.5MW data center in Indiantown, Florida",
+    "url": "https://www.datacenterdynamics.com/en/news/coreweave-plans-1925mw-data-center-in-indiantown-florida/"
+  },
+  {
+    "feed": "dcd",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "957e7c5634b1498f21813ed83ef309bec6819212967205a45315f8e3527d777f",
+    "published_raw": "Fri, 11 Dec 2026 16:37:24 +0000",
+    "publisher": "dcd",
+    "sources": [
+      {
+        "id": "dcd",
+        "kind": "rss"
+      }
+    ],
+    "title": "ERCOT projects Texas power demand could double by 2032, driven by data centers",
+    "url": "https://www.datacenterdynamics.com/en/news/ercot-projects-texas-power-demand-could-double-by-2032-driven-by-data-centers/"
+  },
+  {
+    "feed": "dcd",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "1bde2855233284e56dfbd48fa8e6331b012716a8d8dc4d5219b7f770386b6afa",
+    "published_raw": "Fri, 11 Dec 2026 16:33:22 +0000",
+    "publisher": "dcd",
+    "sources": [
+      {
+        "id": "dcd",
+        "kind": "rss"
+      }
+    ],
+    "title": "Samsung powers Verizon toward 6G with vRAN deployment",
+    "url": "https://www.datacenterdynamics.com/en/news/samsung-powers-verizon-toward-6g-with-vran-deployment/"
+  },
+  {
+    "feed": "dcd",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "b2e18d95d4a1bcbb64f0f766a775418695f47871fa468d8bde249ae73a631001",
+    "published_raw": "Fri, 11 Dec 2026 16:32:59 +0000",
+    "publisher": "dcd",
+    "sources": [
+      {
+        "id": "dcd",
+        "kind": "rss"
+      }
+    ],
+    "title": "ZutaCore extends Series C funding - adds NTT and Mitsubishi as investors",
+    "url": "https://www.datacenterdynamics.com/en/news/zutacore-extends-series-c-funding-adds-ntt-and-mitsubishi-as-investors/"
+  },
+  {
+    "feed": "dcd",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "bb161eb0d661aa94ee56f273f1e1dd127618c86f418f87ffb23a8dd20286dcaa",
+    "published_raw": "Fri, 11 Dec 2026 16:26:49 +0000",
+    "publisher": "dcd",
+    "sources": [
+      {
+        "id": "dcd",
+        "kind": "rss"
+      }
+    ],
+    "title": "Nvidia to stop selling GPUs to some \"regional cloud providers,\" will instead supply \"integrated computer systems\"",
+    "url": "https://www.datacenterdynamics.com/en/news/nvidia-to-stop-selling-gpus-to-some-regional-cloud-providers-will-instead-supply-integrated-computer-systems/"
+  },
+  {
+    "feed": "dcd",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "db3648fe8a4f3465da7021cf432186766542c68581db2d83094f6d0f4faf86c6",
+    "published_raw": "Fri, 11 Dec 2026 16:16:16 +0000",
+    "publisher": "dcd",
+    "sources": [
+      {
+        "id": "dcd",
+        "kind": "rss"
+      }
+    ],
+    "title": "NextDC board unimpressed with Digital Realty and Goodman attempts at stealth takeover",
+    "url": "https://www.datacenterdynamics.com/en/news/nextdc-board-unimpressed-with-digital-realty-and-goodman-attempts-at-stealth-takeover/"
+  },
+  {
+    "feed": "dcd",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "542ff06162f4e7de3fe7d1b5a2aaaac99398e7b8d071428b6253cbd63c90a474",
+    "published_raw": "Fri, 11 Dec 2026 16:00:00 +0000",
+    "publisher": "dcd",
+    "sources": [
+      {
+        "id": "dcd",
+        "kind": "rss"
+      }
+    ],
+    "title": "Sponsored: Rear-door heat exchangers explained: Cooling capacity, applications, and key considerations",
+    "url": "https://www.datacenterdynamics.com/en/opinions/rear-door-heat-exchangers-explained-cooling-capacity-applications-and-key-considerations/"
+  },
+  {
+    "feed": "dcd",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "5d6a7d3e1998c422b45ed26c8ee8f6143da7938bdb80758f31909c41745c4c47",
+    "published_raw": "Fri, 11 Dec 2026 15:53:41 +0000",
+    "publisher": "dcd",
+    "sources": [
+      {
+        "id": "dcd",
+        "kind": "rss"
+      }
+    ],
+    "title": "Eutelsat launches 32 next gen OneWeb broadband satellites",
+    "url": "https://www.datacenterdynamics.com/en/news/eutelsat-launches-32-next-gen-oneweb-broadband-satellites/"
+  },
+  {
+    "feed": "dcd",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "5a522446939ce2394cb38f6ad830fd33fbfe4dcc7b692d8fbdfa80c61ebcd161",
+    "published_raw": "Fri, 11 Dec 2026 15:51:40 +0000",
+    "publisher": "dcd",
+    "sources": [
+      {
+        "id": "dcd",
+        "kind": "rss"
+      }
+    ],
+    "title": "Digital Realty breaks ground on Cyberjaya data center",
+    "url": "https://www.datacenterdynamics.com/en/news/digital-realty-breaks-ground-on-cyberjaya-data-center/"
+  },
+  {
+    "feed": "dcd",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "f2fc9e42100c5a2e80ad083cecd91909bb266e1a540eb3dddc0195e281d8d2a4",
+    "published_raw": "Fri, 11 Dec 2026 15:48:44 +0000",
+    "publisher": "dcd",
+    "sources": [
+      {
+        "id": "dcd",
+        "kind": "rss"
+      }
+    ],
+    "title": "Vantage sells Jo'burg data center to African Infrastructure Investment Managers",
+    "url": "https://www.datacenterdynamics.com/en/news/vantage-sells-joburg-data-center-to-african-infrastructure-investment-managers/"
+  },
+  {
+    "feed": "dcd",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "8e2b60da6f026dfdf80d2b74bf9bf2cfd82cc3cd9650b8001da21f5dae350f0c",
+    "published_raw": "Fri, 11 Dec 2026 15:46:30 +0000",
+    "publisher": "dcd",
+    "sources": [
+      {
+        "id": "dcd",
+        "kind": "rss"
+      }
+    ],
+    "title": "Fiber firm Exa Infrastructure appoints former Vodafone UK chief Ahmed Essam as new CEO",
+    "url": "https://www.datacenterdynamics.com/en/news/fiber-firm-exa-infrastructure-appoints-former-vodafone-uk-chief-ahmed-essam-as-new-ceo/"
+  },
+  {
+    "feed": "dcd",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "941e106877f0ff589a72e60027dc0b523d56b8f9e9e2b6bb6a224b9b233dd0b8",
+    "published_raw": "Fri, 11 Dec 2026 15:29:30 +0000",
+    "publisher": "dcd",
+    "sources": [
+      {
+        "id": "dcd",
+        "kind": "rss"
+      }
+    ],
+    "title": "After the grid date, who reads the first fault?",
+    "url": "https://www.datacenterdynamics.com/en/opinions/after-the-grid-date-who-reads-the-first-fault/"
+  },
+  {
+    "feed": "dck",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "4cfd88837f4e87d5cd174cc4e399ebd36272da1e55b7145ddcb5698c90cef461",
+    "published_raw": "Fri, 11 Dec 2026 18:52:15 GMT",
+    "publisher": "dck",
+    "sources": [
+      {
+        "id": "dck",
+        "kind": "rss"
+      }
+    ],
+    "title": "The 800 VDC Shift Runs Through Every Connection Point",
+    "url": "https://www.datacenterknowledge.com/energy-power-supply/the-800-vdc-shift-runs-through-every-connection-point"
+  },
+  {
+    "feed": "dck",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "767d2a4b8178ca05ced027b9cf26277573987c7692385d17e2ab172db3223d99",
+    "published_raw": "Fri, 11 Dec 2026 17:30:39 GMT",
+    "publisher": "dck",
+    "sources": [
+      {
+        "id": "dck",
+        "kind": "rss"
+      }
+    ],
+    "title": "Data Center Expansion Outpaces Monitoring, Survey Finds",
+    "url": "https://www.datacenterknowledge.com/cooling/data-center-expansion-outpaces-monitoring-survey-finds"
+  },
+  {
+    "feed": "utility-dive",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "9088a7f5a8ccf253033503cd7238eddbe9c7f0a880a4c6cd0a4d4e57a2c84c9d",
+    "published_raw": "Fri, 11 Dec 2026 09:07:04 -0500",
+    "publisher": "utility-dive",
+    "sources": [
+      {
+        "id": "utility-dive",
+        "kind": "rss"
+      }
+    ],
+    "title": "Most data centers planned in Texas ‘have no end-use customer under contract’",
+    "url": "https://www.utilitydive.com/news/most-data-centers-planned-texas-no-end-use-customer-under-contract-ercot/877057/"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "7721bdd802e37f90365a720fd05490f7a6e92c1329a29735bbe84de2c0302cc3",
+    "published_raw": "Fri, 11 Dec 2026 14:22:13 GMT",
+    "publisher": "Tom's Hardware",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "400-megawatt Texas AI data center pauses construction amid uncertainty about electrical grid connection — operator complains of unfair ERCOT reclassification following Governor Abbot moratorium - Tom's Hardware",
+    "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQU2tBMUhkSjZ2ZmtFUWVYR2ZkM3ZxdEJKTEJGQjhWUFIyejBJWi1QbDNCRlp3eFB5ei1HYktnN1lCdVJKNXdIREROOVVDWDd0TmE2aWFzeGJzRC1abXhEVlJuNXBvdjNSdzFpTUNSMHB0b2VkYzdXSFQxYmVvVGRBZDcwSENhRXZpTk10VHJtT0JMcU9YYm1vODZDV19lVHNJNGNYemlyNy1LalFPc1lnY29acWNQVVRLZnpxcE9BdUdTMHRWSW04NFFMeDJEcEpERThwRDV6ZmJMRnlQVDNKMy00WE9objBRWjlEdUNpVGJ2X2xGdV96aHA2LVlXdjV3Q19hYjFQUGpieDNua3ItVUNzT29KTU8zUVlNd2FwR2tRLVRZaXFtZzg1TGlRQWlSbVR5Tmc4MkVMMHJZZjBxMUhGUkdGSkwtY2k2MTl3MXhBZFVkOEFjNnJyTGhHSHFoVUVWV2NB"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "43d6883f0ed30f14eab5401e2e5b20554466ab1f91c853cf3ba58f2995813265",
+    "published_raw": "Tue, 08 Dec 2026 15:29:31 GMT",
+    "publisher": "The Michigan Independent",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Where do major data center projects stand in Michigan? - The Michigan Independent",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbmdBWDFpclB3b0NPbG5xc1F3Z1lpNC1lT0hoRlpQUlNHU2dqdmpOaGx6YUpGc0FqTzNWSEVVeHIycmhhTzZ2OXdqbmMySWNCNEFhT0RHMmRtcjJKbnpUVloyV19nLWVOMlJDVjI4LVRvdmJHdDBiTFFEYndNbVJYODhsOXlsWXIycDdZZjU2WjFmSms1NUNxRHN5ZkxVS1libUtF"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "94a484e5681cff72efb4debb51136d16e1f657db552b65c4660ebde3a58fac63",
+    "published_raw": "Fri, 11 Dec 2026 16:13:47 GMT",
+    "publisher": "Yahoo Finance",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Nvidia-Backed Data Center Player Nscale Pauses Construction Due To Financing Issues - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQelJuaTc0Z3hscFR0ckxVNWhEU3hKSElEU3J3RW02ZHBvbnBXeDMtNmVCLWlmOW9HUkZOYjludm91QWlUUW80ZWs2M01COFNwUUNiWldCb3JyQm5DWmlhM1NIWTVRNzdLVVBVc0RxQWRoOUtUcDFnNVJic01zeUpnN1Nfcm5YMGVtUEx4eVVTUERqNFVBSG0tc3JuTkY"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "3c1cb65f5f4efa14a88cef34ffe5432400cbc8b6560b5641e74594bf385717aa",
+    "published_raw": "Fri, 11 Dec 2026 10:30:00 GMT",
+    "publisher": "WSJ",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Elon Musk Is Building a 64-Foot Wall Around His Data Center to Stop the Noise - WSJ",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0wSjY4Rkw4c3hYbDRxSWtUb01VS1U2SnhEaG54eU5DZlp2cHc4NVI0ZE9aa3ZWSS1OeTVabnRZRUoxVURPdlNmakcxSUl6NkstZ3VvbGNRRER1Qy10aklDQjZHekZqTG9naUJkOVdZLThzblFVLU9PejR5YVE"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "b739868737b0612b9d3f15bff112502c40bd16984180cdc735975a0be20e2a80",
+    "published_raw": "Fri, 11 Dec 2026 20:56:52 GMT",
+    "publisher": "West Virginia Watch",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "What’s going on with Nscale? - West Virginia Watch",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5PN2lwdkpnWmFDb01zdkwtOTMtVkxHUGhGd25faFFmaUcwUVc1UGVocDA2SVJ5am5oaUNyQWg5clRYX3NLX2Qzajd1TGc1QUtxRXpFZVZobGNwTF9VRkV3dGdZalBsUmYxZnVhdlZpa2d4V0xrc240"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "25de04604497f6ebc4d8d08df0e5a4ca0b20fca6e302e9cbc3db30368c9aeb4b",
+    "published_raw": "Thu, 10 Dec 2026 21:08:44 GMT",
+    "publisher": "Mississippi Today",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Hattiesburg mayor voices opposition to data center for industrial park - Mississippi Today",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWWdRNDhUSjRQdG9iQTgyZFlzWVU0QUpwMXNyREZaNGVScEVPd3gtdW5CeWV3bVZGblJMQnAzakdXWmlrd3VJSEtaT2JGelNoS2hac0Q1bGkxdUoyRzZFNkJOOV9YTmZ3WWNQeFRJaDlJLVNoV1lOQXU1elYxVU9wNzJRVQ"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "c3d49fd65859ffcf6523ddeda28b1f94c1d61d7bafed350049d0bea4f0fe69bb",
+    "published_raw": "Tue, 08 Dec 2026 18:20:00 GMT",
+    "publisher": "CBS News",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Sutton, Massachusetts weighs data center pause after controversial Kraft Group proposal - CBS News",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWFE0aWdYcjBBOW0wa3JuR1V5c0VHQy1pY1dVMWxsR3FPTWdzc2l6SndpNHNfMFJkZ3dleUk1anV1M3E1OVJZUTQyakRoM1hIOE81dHZsMlVUWk1qTjlKamJyeHRueXlUaGhHbk9acmFhYW1xSFk0VXdDVnhqc3RVbmpOLUtDLW9tc2RTN0JB"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "e604a2e677fae9b10017e117a6d15c357652e58277960543a69bd6433710ee9a",
+    "published_raw": "Fri, 11 Dec 2026 20:46:18 GMT",
+    "publisher": "Construction Dive",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Walbridge targets data center construction training with new center - Construction Dive",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNbVl2bnZWSU53OHcyVmVZNEFuN2Fud28zZ19qZGJ3ZnpzNGx6cURWVTVIN29nWW1NeUJ4N0h0bW5RSUdBMHF0MWJ5Qy1zVnJzZEV1QTd1S3lpRTdXdTlySWstQWliTGdiUjhUQTNTZUZuZVdxelg3WDFrUDZiNFIwdXNvTTY5U0RwMEJ2SGlXd1lNZHp0TjZxMkhOT1Y"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "80ce5471d21646049e5f8857ead4beca48cdc7da0e526c3d87b6f9ac16d1bf91",
+    "published_raw": "Fri, 11 Dec 2026 20:06:26 GMT",
+    "publisher": "San Jose Inside",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "New Data Centers to Resume Construction in San Jose, Others Face Tougher Review - San Jose Inside",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaWRTN0hJVjFGTmZDSm9sLU5PWVN0WlhCUC1NdWZYeVJsOXRUSVczbUUwLWp3ZU5fNDQweTVWTUlDX3NhbHJ5aWlvNUlncTJJOGRYaHJwVDhpbXlNTnZMbklhRXJSZDBSLXlpQUxRdHhybk12RC1pc21KMTBlNUxNRi1ua3loOFpGQ1otaWJyaEtjdEF5S0NqbGJfZ281SFprb3lpZGhNMWxET2hUWkNaU3k4eVVRMXdwcWc"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "f4888861dc4945a4bd438873027abfa0849a8eacf2810d4c2da070c1b2a6e8e7",
+    "published_raw": "Wed, 09 Dec 2026 05:30:00 GMT",
+    "publisher": "Cincinnati Enquirer",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Ohio could get new power plant for massive OpenAI data center - Cincinnati Enquirer",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTzh3SVg1d2NkdldPbUdreF9jd3lyWnU0M2gtT0UwY0xxOWg0M0Z4VUsxT0MtRmNBZUNpNXpKRFJMQlRQNGx2RENUODREN1pkSXZjS3NTNXlfd0hJVUFLa3VocXZuRzNPV0NWWVZ6LXJwV044aHF1aEI3bU96akY2NDJ1UnFSZU1CaTVyQVNrNm1YVzFRSFBtdGJtb1lFZGcteEJPdGtOTjRMaFZOTkI3Y2U2eFloVTlSOHNjREJWTHVjTTllOFZaendlZDRGR2pwY0kw"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "730e85058f793f962fcf02df58bf228cb283174d6fa274cae772be7de14d0b78",
+    "published_raw": "Fri, 11 Dec 2026 16:01:26 GMT",
+    "publisher": "Data Center Frontier",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      },
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "DCF Signal: Capital Meets Reality | December 7–11, 2026 - Data Center Frontier",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZWNac0hTZTlNZkpsRFhYcWFhVnpJcl9HbDQ4Z0pEZDhPN0JSZlVVdE1RQmdqMkZjQmlfa0FpUm5mOWxGbUlSUlkyQ2ZfdzJjY1h2NlBoMWN1S2xIbEJVUVV6YlVOMVZDUFF1YlFsNHNwRWNkWVJrTUF4cnFHaE1fMGVhY0V2UHk5YlNPTWdqTUJiRmJsS2ppWll3RkJBcWdBYnBjc1RFUGM4ZlNjLXVyZzdTclk"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "db365030c6dd54a1257700bf057c6d83e84036a0b41634377dec0b21aef82c98",
+    "published_raw": "Fri, 11 Dec 2026 21:26:18 GMT",
+    "publisher": "Construction Dive",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      },
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Anthropic data center provider Nscale pauses $69B West Virginia project - Construction Dive",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaVZPMzJSZFRNb1FFWjZDQ2t3T1pqWmR0a3d0MUpFVUgyUDN1cDk5RFJaREcwQmZpNmFId0dOOEtaSDBuaWJVUmd1UUlDMzVwUkx2Y3ZaUllsY3VRU3ZlX1FVaTd3M1huWUgwUHB0ZHB1VUhZTW8tb0FxNTdZY0I0dmsyR0pSdU1mMXBWWjMtM19pVm5HX0ViRXVyVF9yV09GcHdOOXUyMEM1X1NpNGdOTE5n"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "31a81ec6e2fd4b505bb1c917790c87ac27c3d61e59f9d7fbfa88a90973d9e1dd",
+    "published_raw": "Tue, 08 Dec 2026 15:43:00 GMT",
+    "publisher": "Northeast Mississippi Daily Journal",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Proposed 2,400-acre data center campus could locate in Chickasaw County - Northeast Mississippi Daily Journal",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOX2N1REg2QWZoZjRRRElvOHJRT1d3SzE5MGVIMVkzTUZvX05TMzJNTkloeWlsY3Zad2otUkl0YkJSSGQ0YXFHQkp4b2I4d1R1U0E2RkRrNzlsMGo2dVBIRUZQRjlWcFNyc0FQMi04REdncmpYYzdPdmkxZkcwRllobW5YbGRYc21PUTQ3V1VUNVhpaVZGT0R0NWxXWFNETmcxQ1F0WXFDZTRXRUdKMjZESGtmd0NDSF8tVlgzUHVWX00zNnI3cnd4R05Jb0FBV05hZkRZUV9BUFBabGhoVVVGaDBvYjlyd0F4QWhOenlBa2llZw"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "525bc6f3f92f3663bfe624b5ab44e7eb6b7988fa57a1118d304496166ba8a3dc",
+    "published_raw": "Mon, 07 Dec 2026 23:31:41 GMT",
+    "publisher": "Cincinnati Enquirer",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Amazon ends $5B project after Ohio township passes data center ban - Cincinnati Enquirer",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQR0twV3luUlBROGl5MkFiRldBdlNaS1dma1psR0puQVZzX0gyOHNwRWk1YW9YRmFOanR4NXlOdmpHaGU1Yjd5VXNkVG52cEktU3BZa2owTFhUTXV3Y0VPS2hwRUNoZlY0bTNhOHFONTE3NzJYeTdSOUdhc1EtX3VtLUZveExXbjNIajBacHhWOVdEdlVqUEJSRlA4aGhHLW1iOUFYcTBNOFk2T2J6bGJkWWY0bGV1NzBSYnNRd1l0d3M"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "542f7bb7be82bb77ce26e4240c4ee4088a07ce7296709c72c1fd20c345540c10",
+    "published_raw": "Fri, 11 Dec 2026 11:55:00 GMT",
+    "publisher": "Politico",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "No Shell Company, No Code Name — Just a Hometown Billionaire and His Data Center - Politico",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUnQ1RjFQdWNzNjczTHZLVmt3Q1YwdVJrYklvZnc2T0JyY2s2VXB1OWhQcjhSMVZmX09sMTRvX0h4SEN6cm1HR05tcC1wbURwdlRMWWlocGtabkZJNVpqMHVvM1VFXzRtNUQ1a0NtbVRtTU5VaDJoTzFQVHdFM1lKODhOZU5IbThTR3RBdzVDQVdIUll5UmdMYXBOenRrcVdleHIyelFYb2swbUk"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "f1e93e208a2e30112713ff227c4da6edf97affd4614d11968836ba45a3864f80",
+    "published_raw": "Sat, 12 Dec 2026 04:28:00 GMT",
+    "publisher": "WSAZ",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      },
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Data center pauses construction and seeks funding - WSAZ",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZm8wNy1ZeHkzdENWVVhYb1MtTUZqWVp1dFU3LTkwdHpUNV9kQlRwTlNVTm5uYl94enNVMWpzWGswQjZaNmJvXzZUOG53a3o5Z25RMUpwRkNXY1RjNlhHbGoyYTcwWHl1clZKaTNueVgxVjFDWHFLZnJCb1VicERkT3JkeUZTQThvY09zeA"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "8aaaf3de795a98bb97633f18409579eccb3255a3fb7715a01968010717cb3e11",
+    "published_raw": "Sat, 12 Dec 2026 04:29:00 GMT",
+    "publisher": "WSAZ",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      },
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Nscale slows construction at Mason County data center while it seeks financing - WSAZ",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMHhGZ3ExUzREN2ZjTzh4M2FpSXRZTTE4eGRfTmdodHNnWFZfRDFST1dzS2RBS0M1NUhSZGFsOFpMX1pzMjBxYTR5N3lfSk5nQldYNjJydGpoWG9FLVNrU3FPaFNwMjVTSllmdGtRdDg0SEc4R3dFMVEzWEpsWHgxYnNBRHNlVVJBTklBZ29rNVU3eVQtNXp0NEFCaEczSVRMdFBSemhQdzNFTW4t0gHAAUFVX3lxTE5yTjR4d2dod0IzOTh2ZnNuWWV6X1FmazZ0TDdXV2kyTkdCTVc2Q19tQzZZaVpPcUg1ZG9fYXZiYU9vQ1JlT2xKMXBCNTJnVjUtalg2TVJST0w4X3dHQWNHclo2eUN2ZjYzYUZUOHA4d2ZXSDhldHFvRnhyOGdRdUg4Z1FYWkNZZmV4N2EtV1hPMmVQaENWaWxTZkdIZkJIN1pLZTUyTEVFekNLbk1na2Jjd1hTQ3ozUDFUcXpXUWZ0Zg"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "1ac8a606971ab794aa73b5bd99491b9ec7e5c37883d98d439b4b46e11c01248a",
+    "published_raw": "Thu, 10 Dec 2026 07:06:33 GMT",
+    "publisher": "Arizona Daily Star",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Cochise County planners approve SpaceX data center despite protests - Arizona Daily Star",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeGwzY3VxRkh6Rk5nTkdzOW05YUtBeGlyRFNjUUpXSGRsakp6NFI1WVRkS05tc21vS0htd0c4VlB1cVRKdmFwVjF2c0pQdllmMUtnNEZpYk8ycHM1Q0tWdFJfZ3VkOEZTNkdXSVlTNzBHaVJBQV9ueGdxMzZkWlVhSnhITEpEYmxEVXhyOEJGZmI5cUM2eVRFR3N2bUdud2hN"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "ae76f7880ffd3b1db5048476ef116bf364dd029b175c840e419bd2561fbbd1bf",
+    "published_raw": "Thu, 10 Dec 2026 18:58:20 GMT",
+    "publisher": "Cardinal News",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Botetourt resident who sued over Google data center disagrees with the company’s assertion that construction work can continue at the site - Cardinal News",
+    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOaTZBTVlkcERnQmNQR2MtellpTUt1Smp1bC1Zd2U1Q1hoNkxpMWM1dXk5czQ1R3J2T0JCbXUwaURmMklrSGxGbjY2ZjBaOVFXWkQtTEh0M0tQeFk1NTVxc1VqQXRvS2M3b0VkZW4zS1Y3SGp5cDRaMkJlaE1NdkRQc1VzcHhFcWdjTGVRdXhnbDNHUlEyS3B0OWFEM0tNM1ZPYnNrNFktT3g5SE1mRVZNb1g3RGNZMlQyWkhPaFFJVDMxZFdia2s2bjF3YkR6Y2thM1FCYlhMMnlwUXROTUFSV1JXQ2xoczNYb3ZRZ1dhTXVGSTBIdGVaMjE0eWJvSUxtTlMwRw"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "56f16cbcc912287dd0beda8b83c46c438b13c724b687f5f6b49ff0e54b0077fb",
+    "published_raw": "Fri, 11 Dec 2026 20:28:38 GMT",
+    "publisher": "Bloomberg",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Most Data Centers Planned for Texas Don’t Yet Have Customers - Bloomberg",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbDBtNWhWWml2YVNHTWRLdGF1am9Sa201eHJXR0dhSndXZV9OTEdLSEFFMUtLaGRHdmdPZWs3VWtTVmpNcWY4ejN0Qk05RzI3Nmh6YzF5bzBqUDVIUkszNXphdFVCSkt6QS1JUlBHbnFSVF9JY1pMTEFjc1c3WnJmUlI4TEpuQXp0TkdyemxQNy1aSm5PT0prLXg5UzVkeFlGdFdBRWxzS0NYdGhVcm9WaA"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "7b90d719e0403a03f24da8f7eca279e0758b474e88be61c94b6801b8e327fea6",
+    "published_raw": "Sat, 12 Dec 2026 00:26:21 GMT",
+    "publisher": "5 EYEWITNESS NEWS",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Monticello to vote on 550-acre data center campus on Thursday - 5 EYEWITNESS NEWS",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeksxelhGOHNRQ0ZZaTNWM2w1dXFpei00Wms5ZWpxN2Y3bVdvaGc5Rk1uZWxVWFo1X1pDbUhMeTBOaXpkTFR4N0VldzZqMkJSYTVzV19CV2lORkV3ZXhEVTN0alBBQWRSVG5UUElQOXJsU3VNLUNVTDJuc1pxYVZ6VWpCTVJXRGVnX0hNXzdCZUlqSGVLNldYVE0xNWNFM00"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "b9f7f9480dba1a62f92035e846b59c6a02092d1a5b24be1d77d4ac868b344138",
+    "published_raw": "Fri, 11 Dec 2026 20:39:00 GMT",
+    "publisher": "The Hill",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Musk to build 64-foot wall around Mississippi data center to block out noise - The Hill",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRDFQcmROYzMwdm0wZ085amM2Mno5QlNlSzlPc3dDZG5POUNpdXJYM3ZrbGFEcGNGQzY3TlVRTFR6VVV1Q3h5S3A5eVZrbzFrWURVR2JqZXF6bXoxZ0F1WWc3aFE3Y1ZPQng2QUI3TEtQeDFDMGRMd0NZeEJNVTM0TXFfWC3SAYoBQVVfeXFMT3d2YzA2S2hhczJNVV9vMmdwLWhIMXd1UWVndFRWY2xUSGpVcjkydHdhdVRNbl92U3M5ajFMY2RfYi1wa1ZaUDkyZ0p6aHZKWkpkOEFIUmhoRjhZZXhQNFhUNDJmSzU4RUJVTTFsekJHRC1xSlRaR0NGa3VEekM0SVdzR1QtSHJJNGJ3"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "c7436c986465a66b13ec59bcc2b0d939ade0dd2d8f2c14c27f68acbe9db2d1f3",
+    "published_raw": "Fri, 11 Dec 2026 15:12:19 GMT",
+    "publisher": "Data Center Frontier",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "BAAJA Is Law: Rewriting the Data Center Development Playbook - Data Center Frontier",
+    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObnFna3FHUTVpRVVPZnhJeFJWa0luSDBqdUlySHkxUnlhRVNqRHdJTi0wNkRBdGllbHN4cGVBRTk1Z1FTelRFS2RGcEg5cE43LXVyTnJlVWV5TV9QYjBPeWtXbDJ2UEVfOE5HLVE0TE5lLXctclNpUjFBcUVxSTJkTmJIbVM0M3g4cEpTaVdnU0x6LUx4ZTRqWDkwNUNFUTlNRGhtcVAyOUwyMVJrclNJVVZsVzNlMHpwWnc"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "2702136d2650b364de2887979bfdd8126033763b0d95ebaab6d4c09ce0ced2e0",
+    "published_raw": "Fri, 11 Dec 2026 04:12:26 GMT",
+    "publisher": "WCHS",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Monarch data center campus work paused in Mason County - WCHS",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSUUxcnNsZkJ4QmkzNldLaURCM1VWRTRCZy1GcE5OcW5acFdyQVdzNmFReUxCeEwwWER3NUhnMGJlcWVGRElCOTJ1Um5RRkk0d2NnQkV2dlRlSTQwR2VYT3VCOVFuUUFnVW52aVM1c3NmVG1aaFRHUmRqSjcwb2ZBRW1FVG1DNlZIa0hldQ"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "e5bf08067334c6f9cf89fbda9f7e5158cd5e855cb6029225e03eb12683c1bf66",
+    "published_raw": "Fri, 11 Dec 2026 14:31:55 GMT",
+    "publisher": "Rio Grande Guardian",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Fluidstack answers frequently asked questions about its Cameron County data center project - Rio Grande Guardian",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQV21Pc2htVDlKbmhxeWhjWVVUZHdsUkx6bkdCVXdxYUVpTWFLSHdSV2hkek5OQWVkTGxkMWJFZHBXd1kxM1N5WUtHd3VlcWlPLWJQci1zc2RPcW1Vc0pKMnNPcjNEVllFVWpQWDcyVEh5NWVEN1l6QUxQNVB5ZHVMVmpINzVTUjZlSkZnQVFCbmFWa25nNlJtNnlDcDF1WXhhbzN4d0xacUZseHNBSmJnbHNSUUtSWFRfa1YwVF9tSU5DS20ySGRkSzNJbjljOTQ"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "4eb5644a0168039504b1f57beba2864473daab014cd45100ae7eb0eeb85f7412",
+    "published_raw": "Fri, 11 Dec 2026 23:29:14 GMT",
+    "publisher": "The Texas Tribune",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Fewer than 1 in 6 data center operators say they want to come to Texas for its tax incentives - The Texas Tribune",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNanVQaGh2OVBnOUZnUUdPNVFsMWQ0UU1xYXJfSXdseklTcHBEU1RONkdOckxLajZrbG45dmx3M1dnckItX3BHR3lFZm5ULTlaaENoUXRvSmVaQTdFS3EwY3pBcFoyVUZaR3VEYVNJaDNDTzFHeEUyLXFGUHB2cTZoMEJwaEFZcHM5NVBhanZtZXIwXzVmMUFr"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "3b9da284075857c4b5d2553d26a6d0ff19f29ab0fe0fab93bb93e2b013a0bca1",
+    "published_raw": "Fri, 11 Dec 2026 11:47:10 GMT",
+    "publisher": "Milwaukee Journal Sentinel",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Watch construction continue at night at Port Washington's AI campus - Milwaukee Journal Sentinel",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRFdidm9RU0V1X2lXQmZQbm11TW9HRDBrZ2d4UU1pZEstREdaanJRbU8tVGZpWVlMSXltcTJGRWo3UVJzYzNmeTZNQTh4ZGJmVDVsNUxMd3VobTNUX2tGNlVTV3QtMDJkSVJrcWcxUk1iSUhqVDdWcnlkVGRlWXNDeWVwdVFDYmVmWnU2ZGhYXzQ5U1lMR3lndlVxdjFySi1VNGpCX045bUNDelI0RThXTGlkY0I"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "f00cfe8deca91bdb4db5a3abf1d9bcadb2bb007056e2f5c3d5626563b62a1ebe",
+    "published_raw": "Fri, 11 Dec 2026 17:52:00 GMT",
+    "publisher": "CBS News",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Elon Musk's solution to data center noise? Building a wall taller than the Great Wall of China. - CBS News",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQR3c1WGF3bzk1VzdETnpwbU1IT2dyZzVuV2NPSEZDM2o4cFVmTUtjdU9aeTRvaEpFUlVqRXhwSTJ2Q1FUZG5WeGVIdjZNM3BJaVRKTkNjZXU0RVVqUmN1NVVIbjdLZFd0dk5NaEdnMUY1eGJCREJkdGh1TEl0Xy1hM3NKNVNrTFdQ"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "90c84847862e075284b738d674c389c46b54b2e350e51bfc7ea669c9ee89e3e9",
+    "published_raw": "Fri, 11 Dec 2026 12:03:39 GMT",
+    "publisher": "Stateline",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Data center tax breaks face repeal as lawmakers cite voter anger - Stateline",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUVluSDl1ODZTdml3aGdZcS00WVc4OHZ5azA0YWw2cjRLNU81SGtKYURPYWJhdm1DY2U5TjAyckJianBUajJsZE1KR0kydFl6dUlrUDJsVVFUaDNzYlNqVnRkZzc1MW11N2xfWjdFN05BRFczaktVNnUyUktWSVI1bUZKTlMzM2ZCYlcyQnJsVFFTSHpxM3lpS0FhejhDOGs"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "a46b4982d569ef34918e38ec18d0a123fbc327b42d399c058be0c176cea2f26b",
+    "published_raw": "Thu, 10 Dec 2026 12:00:00 GMT",
+    "publisher": "WyomingNews.com",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Council committee advances construction regulations, proposes data center advisory group - WyomingNews.com",
+    "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQVlZJUTZmb3JHTmxONm51QUxsUEF5cHdyUElUU0pJYlhLOWZ3bzVjLWxiME4zaC1zWTlYRVJVU2taWjJqSjE1QWJIOU9OZW5ISGNmc1FZTGpRc1dnal9QUDlQdmMwYkdzRVpVbmYwMEk4WjhMN093c284MW5tVnpndEdqMWtpV3AyaHVSSnpwQ2lZV01tQW41dGx1VFpuU1V2bjBnRjVFN0lxRUVxd0JTYzYtSVZvTTdoSzlZOWpwQjRSOXQ3V2w5OUI1bWFOUFhVLWZfNzRqM2FPMUtKVkV4aFh0YkNJai1GdGtrY0Vld3dCdmJ2NEgwR1NXSE9TdXh1S0hXbUl6LXBUUWk0aHMxanFxM2tCdw"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "f3b37dab29ecbb6c7d782be8e03ee8a3745bc3dc017a9fad1e1c59c59a617b03",
+    "published_raw": "Fri, 11 Dec 2026 18:19:26 GMT",
+    "publisher": "Chron",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Environmental group wants to overturn SpaceX's South Texas data center permit - Chron",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSVl1SVBieU83bU5qRE1uSW5GZ2RneTkycFI5TDdCejN0UTIxcjJHT3kyMDhlQVRMWnRhUEgzdU5pczg2M0h0OUkxM1JFOGw5WVJIVDRzN2drU2JUNmlMbWd4Sm1FckJJaWozUG45N1lrMnhDeGZ4bGlFTTVRWnpKQTFBdTczSElIM0JDZ3gxcUJfQQ"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "d387c38fa6ce9cbd5e878c42da35953191070f1dee50ca2261020fe379ec7957",
+    "published_raw": "Fri, 11 Dec 2026 20:17:52 GMT",
+    "publisher": "Reuters",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Dell shares slide as Nscale financing woes put AI data center project on hold - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPc1JfM3hOS240T1BkQTdwYjktWFRTMHNRcXl5RjJzODBFRkpfejNhWTBmaERvcEwyX08tNUpNaHo2bThPa3BxQnpUWE5WZHY3bWpjNm5Qa3cxa213UGMzb082SXJudkFROXdXOXpXTGpKVzByRDc5ME5yTHp1RmZKejVqNjlmVndxTnp2eFM3ekNCTlp6M19EWGJ0NjBWeHpJdEp0Y2l4TjF6NUF6UWRXaXMzcTFYRGc"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "20040ad0ceb9bd58177bfe02882e901badbdf95e4aabec1b190fb6dbcf52d942",
+    "published_raw": "Fri, 11 Dec 2026 11:08:00 GMT",
+    "publisher": "Yahoo Finance",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Nvidia Shares Fall to $124.30 as AI Infrastructure Financing and Regulatory Concerns Persist - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONHNnNHVBM2E1ay1jdDhNX1RrVHNkNjJFQ3RrMTZobHU2ZVY4dWdZbW42SG5ZQnZMM3RRY1RHVkZBODlUNDVtelZQb1lwbkxvMUJCR1F1bl9CdnRrTlBFU0NENmFjajN1SktzckxCYk1NREF5dWxBbnA4a04xekJnSUt4UWlCa0twY2JoSlN3MDFJLTg"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "dfc83558d591641c26dbe5ef3637b0a76c3ffab7c5248b4339f0ac0c1e2d25ae",
+    "published_raw": "Fri, 11 Dec 2026 07:23:00 GMT",
+    "publisher": "AZ Family",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Crowd packs Nevada data center listening session on school funding plan - AZ Family",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWkxhRXBCYV9zMjhVYjBvQTg1UTlkYVh3QWJsdGdjNm9XNFZ5LWxPaUpRRlhPWEJxUDdUX0NkQzg2ZHp3MEg0dkZ5U2tjVnpUQmUtMDdwRTQzUUEtRGJHV3ZxUlQ4Rmc0XzRHcXpGRFBEMXJwbHZvc1A0Y1gxY3lKMHNaV05EUko3Yy1yaE5pd3dFaVIwYmlLbTdrU3NJWUlvR2l5VUZlUHkzdU1sNndZbQ"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "b7c567430800c911966e795d9d753b9a8367893619935855d540dbb8ea3af88d",
+    "published_raw": "Fri, 11 Dec 2026 18:40:42 GMT",
+    "publisher": "​​Lewiston Sun Journal​​ ​​​ ​​​",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Dixfield says solar permit does not include data center - ​​Lewiston Sun Journal​​ ​​​ ​​​",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOTVURGtfOEtUc285UlNlYVd2amZKZVRvVUZrMXNpZ2s3R0ZrTHFUcWs0d3RTdzItbXVRYTJ0NUw2aTlGZ2dmY0l2TVNyY1BfUS1QM2M4OFZvR1hKd243ckoyYndhSVMzVEFjSmtHU3V3S21nQ1NUZG5iVjdtUkxhSlczXzdGeFJDU2s2ai1peFZmbDFCblNseEVB"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "8866a625bb603913b69544c7039ade4f8c15f9780456b0d09bfb191205537407",
+    "published_raw": "Fri, 11 Dec 2026 13:08:29 GMT",
+    "publisher": "Gephardt Daily",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "WVC Planning Commission approves permit for data center on land owned by LDS Church - Gephardt Daily",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaFZmQ3AyNGllcmpHMmpYVG16MHlCMExLQ3A0b2htNmx2TmROTGd0VXM3T2ZsU2hZbWZfTVB2V1F6Y0huekVLY3NPc3ZseTBqY2VEZ3phWC11N0U3REw2WnhEM2s2dndaZ3F6N2V1Wm5LWk5WVXpPeDdtT3VqbmF5NFBnN0RTWDRodEEwbnB5MGE4Y3lrcHVSWmE0SVh5dUsyV0hmd2tQTjZJd0xwQnhPSGVNTHp5OTA"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "48da4cd6efaa6db167312380a755b4581882705c0e7640b3a2425ed2255b5f0b",
+    "published_raw": "Fri, 11 Dec 2026 02:25:37 GMT",
+    "publisher": "State Affairs Pro",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Mayes says Cochise County approval of SpaceX data center permit is ‘very sad’ - State Affairs Pro",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOSGJkdWZ2TDRVNFFGcGFvNlg1NlBnTVNmTXdTSDJRckxvYkN6Z0xZS2RkSU1xQmVzUzBMVXExSkdUSzgtZUh4cEdkMGhOc09tM1lFMkJJYl9ReE1hSnpZdXRyMHdoWkVubzVOTmt6WXZvMzhaVzF0dTduV21MV2s1dlhQUjh1NEg0WXlPRXBpcUZBZ01EdmdOLW5CclBnbWFvczVOOUo3NFdmdWtFQ2tfRFg3aVdNZmtzLWZfZFR1SkUyajJqZXhFZTJJMWthMVVkZUNZ"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "0558585869057bb4989082f67bd4c240c0e6fa82c5613c5cba875171c897f90a",
+    "published_raw": "Sat, 12 Dec 2026 03:33:37 GMT",
+    "publisher": "Sioux County Radio",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "PathOne Receives Conditional Use Permit for Perkins Corner Data Center - Sioux County Radio",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQaS1OSnI3c1FvTm9Fc19ZamNnREtYWmowVjgxcjBSd1g1M2o3SnRxYURDV1VzVWJnaFgtckR1VjBKLXJpVk90QXZrVXRnb2dYTlpUNm5zRlNpLWhmZml0Snp5WmNDa0I5dVRzQllpYjllaHljeWh2SFVqZ1dfNzFKc0tFRDRmWV9IenFVN0VFb3U5Njk3ZGVQRFpub2tiVFV2Y3NTUVRPOGs4MUl0WUc2bQ"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "89ac40e7f6399c4efab2cf8c13f1963270582e8b772d8056b1ce17b57df2daf1",
+    "published_raw": "Fri, 11 Dec 2026 07:23:00 GMT",
+    "publisher": "KCRG",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Crowd packs Nevada data center listening session on school funding plan - KCRG",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPanVEMHFNbElvRndMcTByd2RrZk1HVUNMUnVXV0k0cnB0SmtSeXVBcjI3OTZ6ZGo1MFA1RGljSmdiMzJyQTE3VVJiNFVMSDB6OFdta3Bzak1SMktLcVNzdzNIcEpUeUw0cUVseHZDODlzYS1IX0w5VVVfZmRMSE92VF9qNXdhT3haSGVhSndqaE8wSHZZSUxmajBlS2M0ZmdMM2FVNW5zR3ptazA"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "838cb1d886013e892668ffaa0e9b82bd011eb19fdf5e84b653ca2af879166a31",
+    "published_raw": "Fri, 11 Dec 2026 13:42:00 GMT",
+    "publisher": "Dakota News Now",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Sioux County approves permit for proposed data center near Hull - Dakota News Now",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOQjhUc1FoeVI5LVk3a1hiOFIyZXM5d040cHNZTmg1X2VCZDdUM05BenNlZHM4aGJtbzRoT3A2Q1FrQXJ0TWtQdC1oeG9ILW1NYVpEY2dFaXhZeUE3YXlFN3QyN1lMcjMxV09fb2dackRYYTY1WEIzNXBaeVk4VmxqSDlsdGt3ZG9EOThfdmRDZFpueXZPZzlVd01rb0FiWU1nc1Fr0gG3AUFVX3lxTFBvZ01EMmVkdmpTazhSWHBka1RXU2djbEQtX3BZelA3TGZ4S3IzYWs4M09rNjhwRXVIQnZ4OUJVQWxLWGZFWmZmdWJwVzg3czVnNnluUjBveWlBMEhXNVVhaVY3a1BpUjhVRzRMazUzSW90U0l6aWl2T2M3YldZb0VmdkVBcTVaX3BqVEhyZzMzdlFDYl9JLVNGS0QwNVpZVDFzd0hUeGczSFB4ZGotYmh4M0FVajVjYw"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "e2f3598e0f5a09489b06ff875cf50bd5f69a08d5436580f1fe4e7fe4924a0ec6",
+    "published_raw": "Thu, 10 Dec 2026 11:43:19 GMT",
+    "publisher": "ET Datacenters",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Nscale pauses West Virginia AI data center construction amid financing delays - ET Datacenters",
+    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZU5mQVlhMUNJci1yamt1Mk5NMU1nWEdha0QzckxtSFpRbVpwLXVDMzdVLUJiaFVhRXRIS0dqbzNoYUtzUkVTS292WmpDWi1OdEhRQzdJUzA1MDdhdUE1NUJta1JQTEQxd1RESGcweGJ0anR4d0dCNUVtdTB0UzRZOGhlTURWUjZVSUtreVZKVGJTbXZYdl9DMkpoWW9rYmtKMXE5Y2tJN0w1OEFDWldFSUROTzdNUl9hdmlJMTA2TEc4MVNVaDJidnhuSUlvUnFjTVN5eUVkTjNRTE5xeUZaQnl0N0hsc1JSMjZaYUY2eExDOEJrbDRFOFhvUdIBgAJBVV95cUxPWUh5eGVqYlUxeXUyR05JYW4tdnUwb0hOcEwzTk9TeHdBRi14UmpjUHY5X2NuNXItRF80alpJc2tsdERjV1E0b00xZUJ5eHFWNEZOUlhQdUN3VHhybWRvZUhrbWQ0RFIzNlVRb3ZKWENqa0ZXNkU3cEVmdVVRcWc3dGdkVkFMZHJ0VkM1ZEUxTlpGOXpkYW9FNmdRcW8xSFVEZzdPZGZUV21KR05BaTJrYUpQdTlQbENQamZ3WEpxMHB0YnVCNjVQSGp4c25BdWQxQzhGUWdQU01aSEM4WEhwZFhPZFFwU0swX3JJTEZJR1VUUGJXaFN3dklfeEpNTUpX"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "96d94155028ffef4e83989570f1d42596b4ad68f4e0cc54044be233b84ea4559",
+    "published_raw": "Fri, 11 Dec 2026 07:23:00 GMT",
+    "publisher": "fox10tv.com",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Crowd packs Nevada data center listening session on school funding plan - fox10tv.com",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaDAwR05aVEo3R3ZvTkMtMi15bGxReElCZ2tjUk5mQkI0b1Zkd2xHNEdVX21wa3ZMMFNOdnlwbm9WRmpxMnFnT1lBSWNGTVY3UXNSNXlISG53OHN6Y0FPc1JLcUdrNXBIYmNfWFpqUnQ2aWNVUmdKN29hWUdpeENzdXBhTzZSaTZvMkZ3UHRrT1luRl9pTGNuNTFwZ1BrUlZFNXJ2aVNEVWpjQVh6UUVj"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "62fa94e06eebbc1fb5f9ff4423ca89f768baf157a1cf9122018013d89fadda8d",
+    "published_raw": "Fri, 11 Dec 2026 22:30:05 GMT",
+    "publisher": "Yahoo Finance",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Jim Cramer Sounds Alarm on Data Center Stocks as AI Boom Hits Power and Financing Wall: ‘Can’t Live With Em and Can’t Live Without Them’ - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd2lacWVrM2xKVVRkMVZOb0QwZkJ6RkRNMG9hR0Z4VmJITWZtWTdqRnhjSnk3bzhQbHVqeERwOGZISFc5R0JzVmdUYWM2em5ybFFYeUNTcG03Z29EY0ZVb3dZcHFxNDBQTmNnNDRwUzR1dmF6WFZET3hhQllIWGRkemt2bGkxUEpqZGpNVkxQR3Y3MEc3NXhz"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "1af28883ef03681b78d57a981cefece9a578b4fe8ad273f33038fb684a282936",
+    "published_raw": "Fri, 11 Dec 2026 16:45:06 GMT",
+    "publisher": "Wichita Eagle",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Dell shares slide as Nscale financing woes put AI data center project on hold - Wichita Eagle",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56RGVyQWVDWlNDY01ZZUhDeEVQcmkycnBGQVJRQ3QzTmY4YzJzeWlnUTR4YUZad2EwZ3pMbmt0NGNvdUVRTnNsUWk4SDJFR0NfYllOQ2ppYWlDRGZaNl9DZVl1OG5qQnBZQUE"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "74dc0abbde3955038b9a3c483b26d6889a6c5dfe80cccb8ffbe13e244c39529d",
+    "published_raw": "Fri, 11 Dec 2026 16:45:06 GMT",
+    "publisher": "Miami Herald",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Dell shares slide as Nscale financing woes put AI data center project on hold - Miami Herald",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9GcHpnQVV1endDdUpiRkgwU1J4ZzdKbTN5b3JHb0czRUNVV3ROQlB0VE1RTDk4TDVqcUJFMGYycmNOTEw0R1g3RHQ5aUxCd0xqR0hFY2Eycko3NmtOQ3RqU20tTmRvWDdUNU9pQ2FielY"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "f8b0f7e65663c026f0d2d535b224bf868d9da58c17a20eb2678aafe8f99de1e1",
+    "published_raw": "Fri, 11 Dec 2026 15:53:47 GMT",
+    "publisher": "The Motley Fool",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Nvidia-Backed Data Center Player Nscale Pauses Construction Due To Financing Issues - The Motley Fool",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUVZIekFiV3hjOUQ3Tm5xNHZlRnRqOVQ3QW9TaUswVXlhYnZyQnFmLTBoUkZqeV9HMjZfLVlZSmRhX1ZkOTFMQmhNY1o4c2wwZHVhR1QxQ0dRWHBsd3JCUlNyT2ZQNUg3bHBxRXEyRWd5SXMzaW5zeVNlRWVEa1g2bEo2aEtiWGVfNDhsd3JEZmhOMzkzMjNVaUExbHRDRmNLWWVIR1hMWkhMUEU4YUdXRmV2eTVpVWNwMGMwNTBRdGV5ZE1R"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "43a0ceb6412f9b976cd5f7ba1b84e7cff8c8cc243356e8d42bd138300c9cdecc",
+    "published_raw": "Fri, 11 Dec 2026 13:10:00 GMT",
+    "publisher": "The Business Journals",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Phoenix startup raising $2M to help utilities plug AI data centers into the grid - The Business Journals",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMUdpX3FyTXpic19waTRFTDE5azhUeHRkSEstX2ZodDJwb19FT2xtTGROSGpYcmRhdDVzM254RW5TeHdwV21Rb1RqcTcwWDNwZmdFYl9Tak5KU2dmWlJ0SC1VOTlGZlRUTHVzS1FlRHpBdGl4dnBpZl9Rc1pLeDRKMER5bXpDaVh1NlU2SEtaUVZ5S2RwVnRrUVlsTzllelJlMVgxa0ZwRHU"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "d6cb121b7de667331c9d3b86e55ac955b58ab3cdd5b7514fb945ad7a68dfbcd7",
+    "published_raw": "Wed, 09 Dec 2026 11:03:13 GMT",
+    "publisher": "Energy Connects",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Apollo Says Appetite High for Investment-Grade Data Centers - Energy Connects",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPbDZCakJLTTd3STU2UlRzQ3VCWk5ZR1pzQTNWWjBqc2h2YkJLbjNrcVBpelVqYlhya01wcmNmQll6MklnbnFla2c2dXp0TDBaYnR1NTdnbl9sekJZZFZFQjRpR0RpZThnQnRTcHpfQ3FHSHk5QUx1bVJhb1htWmNnZzRHaTBNY3lXV1dFYjJXQldRaThZd1AyT3NoeDlEV1NYZ2lEdmNTVHZpZVpVYS0tODM4NWd5NDVMRjdJUA"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "3acbb89962c6e8ac1ae57b519ce46541be190a521836b5aa3b289964318483fc",
+    "published_raw": "Fri, 11 Dec 2026 11:43:00 GMT",
+    "publisher": "Fortune",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Global selloff in stocks on doubts about AI financing: Texas says data centers don’t have customers - Fortune",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQzNXYXN2T2dlVTBVdjAyZVJqd3VEbzAtLWgyYkRMc0ptdThaU0g1REgyOC1CcFFiWWl1dTZ5QXBxVXRmcUFCOHhNaHRtWWhlZE5CdHZnYjVYVFk3aS1hcUV2ZHNzVlhqMnYteGs1N3BrT0ltOTVMV2FnXzRiQ3MxYkJlUE5iX21Hb01lOERqQ3RGbVZE"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "0120d3b7911f1d7215e70d8bbb4bb9c26c18f5bbbe37705c2dc604e21c4e0784",
+    "published_raw": "Fri, 11 Dec 2026 18:35:00 GMT",
+    "publisher": "BigGo Finance",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "IREN Shares Slide as AI Data Center Financing Fears Deepen Across Sector - BigGo Finance",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1xQ050MlNHTW92ZEF0SkIwZnVoSlZiMGh1ck0xU3RUbGNyUTRWaTZrX1pGZEVmLU9NUnBKX09iTGhPd2RsVGJPUVpqVVRERHJHOVFSVFFjLUpGcDNjVGRvSEQxV1NyVU9pRHJMeFd2TmVXcDljdXc"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "4dbd96cd2d9e22a3f8e0195faa118311717326d4003b65ef9aa1a2c30e6aa554",
+    "published_raw": "Fri, 11 Dec 2026 11:08:10 GMT",
+    "publisher": "Tech Times",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Nscale Pauses Anthropic Data Center Build: Reported Exit Clause Hinges on Financing Close - Tech Times",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQWp4V3ZQS2dydDhFeVB1OF81RnV1YjN0eDBtUkVDSW82T0swMFpiU3ppeXRGclVLLUhnckJ4QjlQT3A1aFluNnd2c2xTbXA0d29GZS1IV1JNOWliZzhJN1U2M1hLNXp4LXR2NnV4NlJ3UmZjaGhWbkhhWW5MTVhoNjc3dzZlMmJaRWVob3lRQVZvY0owVGJZQXhvSFdidV9GMEtWM0htd3JER1FXT1lha25CZ2VmNmJvU29udE9oUlpvcUNhU25oVGFxeE9MTFNtQjJBOENmYw"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "8a999b0078ec9269e11e8dc112f3427e8a61342d0dda1b109fbe532a7bfb4c02",
+    "published_raw": "Fri, 11 Dec 2026 13:29:00 GMT",
+    "publisher": "Nasdaq",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Stock Market News for Dec 11, 2026 - Nasdaq",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBrVWZRZlZnNnBQZk83SGhfSG5haFp4MDVXeTJNSy0yY0ZnMFBCT1B4M3ZQQnVRcjRQTmZpVm9Ncmt5YlBFRi05SWVjSl9wQzh4Q1VzcUN1MDlBX1IxbmxQZG9ieXFnV2RRWnhlUlNB"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "12c9ad1129260a54cfcde2087cbd3ba8f3ac723a3f428855bd86b96e2ac860bc",
+    "published_raw": "Fri, 11 Dec 2026 20:57:05 GMT",
+    "publisher": "TechCrunch",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints? - TechCrunch",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOWpnZFdtd0psY01JOHdBV0JwRFFVUzZFT2QtSU5HY0c5d3E4UUdWZ0ltUkxjaGt2RlY1QWxwX0s1TklORE8wVndTTVU1ajdMdUJ6dWxFTTlKdElWOVFGMlZaTDRtWUU5YURaNmUwbktaYmJGN2RqemdhVUFPWkw5UVhfWW1WanZTeElkRGJzdlhuVWJaWm40cEY2MmpyNDlQVk9yZWY0Zlp5RmZFQUlJMjFEMUZtZFU"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "ee12e50bead1042ee3e879c5a9f0774669c4c12b9a2bfd9330af5c4ac5f7076d",
+    "published_raw": "Fri, 11 Dec 2026 05:49:00 GMT",
+    "publisher": "Dakota News Now",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Sioux County approves permit for proposed data center near Hull - Dakota News Now",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSGF6a0ZHaE8tNUxoM3lDSmhSZ1piSkw1VENkSXYtRGJvSE1FeDcwZS04MFM2cTN2cXB0ZGtvLURFU2c1VUlkM3lfbW1UQ1k3U2JRSGx6eERITWs5enp2MzZleFpxUVZrSW4wRkhuaUtHc054MzFZSnhCX1BfNlBGenlzbHlITnZXekIwOWVUb2pYZWdkYVJYU2pwRzl4NTRlTGxsX3NDY2tRVFU"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "66e48db8bff1e3ec4bc3d3bbfb0933b757c6790e323f7c4e624d330fcf20ec2f",
+    "published_raw": "Wed, 09 Dec 2026 11:05:01 GMT",
+    "publisher": "Building Salt Lake",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Developers Want to Build a New Data Center in West Valley City - Building Salt Lake",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVy1FbnF4bTNQZ2NEeGpuaGdqMFBwenJBUnNBdWdKeUcwUC1CaDhEcEN0WnNhREhJZUdDcHZhVEtWenFHUTc2Zk5zOEcxb2Eycl9vZkNkUk84UkMzRjVyWmNZTTN6ejVHUVNoR0pSdS1LQ0ZyaTVaN2JxNjZhSEQ4Wml1VjNENkw4ME94X0U3dUM5OUQ1ck9j"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "0673252e6937599a964bc8f75671e656adb6d07646be44f282293306a499a300",
+    "published_raw": "Thu, 10 Dec 2026 11:08:12 GMT",
+    "publisher": "Yahoo Finance",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Elon Musk Issues Grave Warning About Financing After Nscale Pauses A Crucial West Virginia Data Center For Anthropic - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeGk1dlNTeFVaM0NCZ19KN01CeHZnSV8xRl9jNVZsM1YtZFJROGtSVVpES3BwSFFBdklIR1F1SnYwekdVVTNRZExCNWp5bWxjdV8tZTI0V2oxci1KajdiVmtaX0xFRHRScHZJZ1JOb09PRHUtZnpEUXdqLUZvRElOVTdaRHBrZG9WSXNxajNGWklPRDZhLUk4eDRB"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "627c1f393bf30da403315d14809d2358ed7f879d7906db2dfebaafd13d0c96d2",
+    "published_raw": "Fri, 11 Dec 2026 16:00:00 GMT",
+    "publisher": "Taipei Times",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Nscale pauses work on Anthropic site amid funding lags - Taipei Times",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE54X0hRcWpXYVdYZVJRbXh2RVNqTkxBeVlEVHppVERuQ3A0elU1b2FCdU9ST2FIVXotM09IWGhiQXllcXV1dTBIak9PQ2txZ0pMQzRoeWs3ekw1U2Y1LWt5UzFWZ3ZUMFljWmlpbmw5bGNvZHRrU1E"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "71d4246f3a7db3c91dc62ac539152a9b8ce958e810b74db96bb6a68776bc65a1",
+    "published_raw": "Fri, 11 Dec 2026 11:25:00 GMT",
+    "publisher": "DataCentreNews UK",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Europe data centres face six-year wait for grid power - DataCentreNews UK",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWmxobkcxLXhfVlBHVVNXeDY0RktpOTU4ZTRoSGxfZmFQYTI4dzZkNGRoRC1lYktITjNFVFlUc0VmVjlzZjlnLTk2ejYtUThDNkZhTHNBVW9MYmI5dFZ3ZDVCMnFyWEhjSTlZcWVlNjVHRWZMQ0xRb0hmZWtpcGY5WmFOTWJkQ2RfQmwxOVVB"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "51ae9e5f6dd6676814dd4023a3857532b5a0c5c7b77053123e25e5a5c6d2aeb9",
+    "published_raw": "Fri, 11 Dec 2026 14:14:25 GMT",
+    "publisher": "Data Centre Solutions",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Cloud simulation tools help engineers stress-test AI data centres before construction - Data Centre Solutions",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTVhEMGZwVC1tYW9YMHZBRXFTZG5zYUdfR2pMUHlCdnZFaUVpdGxFS3I2MW9yV1VudzBZaUdRS2FUMUhoUmlTRFpGY0hZblBRYjhZNU1Dd29YUFNyT09LeUxNVDJwTnhtaDFaYVFJdG1JcWZaNGlQdlBCQ0pnMHFhOE1pcGZTZzBKY055Ykl3LXgyZ0ZNRmxQMnM3ZEJ3QTBqNlFKbVhZUnNsSjAxWmtDdU5VUlNrWjRBWi1QaWRUeFVxbms"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "aa18f75c7f0cbe68c35d04d921bddb8e0db331d90080073834f63652b57ffba4",
+    "published_raw": "Mon, 07 Dec 2026 08:00:00 GMT",
+    "publisher": "Techerati",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Ofgem identifies 75.8GW of data centre power demand in Britain’s grid connection Queue - Techerati",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTkwybDlORTdsWlJ5SDdpUVRKSnBQSllfVXU0aEhMUm9jZFZSbjdtTTd1eDUzQXJLYjVmaHMyRV8wUlVjQWJldktuMThuVExheDJyOHZ4ZG9qcVFDaVFxOWViMlhfaE1hRk5Hbm9kbHdEMEhmWlBnUFYwVk9CWVFaTDZFbldESERqcExJaWE5YUhLZURLc3JIWVVvVFAwUTlqb1NYVWwweC1sY2pwLWszODJJNHJIZWtFQ0ozamtn"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "11195f84ec7f9ed40aa95fa3c7e00e9e4262830cc924e8a5d553c49cf7535fec",
+    "published_raw": "Sat, 12 Dec 2026 08:30:00 GMT",
+    "publisher": "Data Centre Magazine",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "This Week's Top Five Stories in the Data Centre Industry - Data Centre Magazine",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNWRMaFJyY2xZUml5dWNBY1FXN0VQTzFxcmlGOFBJcU82Z1hqWGpxekIzTFdqcXhLY1czVjdyenAxWUJEb0gwU0VFSTRQcGlpTm9rTDlvdWtRNVczMmlVZ0dJNUNBTTZMdUFvVHhOT2ZyWHY0cDlPYXR0UGt4X1FkSVB0N3hmbWhnQldHYUpHUzhRWG0xQ3VIUHFlQm5mb09FdmFVdVhjampzY0ZJ"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "267ace0703ab225a41d163e3d75968322faeeff3c730a7cf7064d62cd899bbab",
+    "published_raw": "Fri, 11 Dec 2026 11:37:45 GMT",
+    "publisher": "Legal 500",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Data Centre Real Estate Investment in Japan: From Structuring to Exit - Legal 500",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNT21tVkkwNDJ5djBBWUp6QzRHZWdMX185NGE2N3kxRTRVblJoZVVNalBEd1dGY0YxdGtFNmN0d2ROQmczTHBpTWhOZzE5dWpPemxNc2VZYjg3YXlFMllnbEdpcHZ2c2pSZFZCd2E1WElYQ3pZaEJCdHhhd2JaLU1KeTV4dWJOWDlucUhMcy02YkZtVEZIVzJSekFwa1VxWFZ0WWdRdW9SaE1ZdHNzX1Fr"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "8e83779cdbac3951e28d7d9c65eca17fabc25967d10c773b46e965b03f50275c",
+    "published_raw": "Tue, 08 Dec 2026 15:47:44 GMT",
+    "publisher": "Tees Business",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Amazon tipped to build UK’s biggest data centre on Teesside - Tees Business",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNGZXbzhkWkJUb3R3Z0pjelZRSkZKdzgybl9sNV93UXBQVVpmY3FEZ2NqajdURHkwUEhyemZIYXBidnhHLW12ZVpnQjYzSVdaMjdUQ2cwMkY0TU9iWktvQW5zX2ZXdkczeGM1MWhHYmtzNlphUWJNellJUVpMVHBiUDcwaS1rcHRkOEVtX2JuNXV1OVlDNVRMUXl3dnBHdw"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "cd927218880dd87b751568c236896bdc062af864003c30d7ec711f5503cb0f11",
+    "published_raw": "Fri, 11 Dec 2026 07:36:07 GMT",
+    "publisher": "FXCM Markets",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Who pays for the next data centre? - FXCM Markets",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5UUHhDR0RVTTFyLUh4TDRJbVExcHo2VHFaV0ZYSW1ZRGQtNFhiVjRwRjZoTFZ1ZnhKQzlzLTJfMUNLUUUzVkdVd3ZDbUMwa0xWTzh1ZXVJN3haeTY4TDFmU2lCcWtFWXdQa2RSNVN0ZlRnUmtYdkE"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "46868056a53c0f1b413b2cbd8c17027b45cc11479ae8b8877190a789f85e4b0a",
+    "published_raw": "Thu, 10 Dec 2026 17:15:08 GMT",
+    "publisher": "Data Centre Solutions",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Navigating the new regulatory landscape - Data Centre Solutions",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVzd2M3lMV05UcUdvUWpiLTl0MHF3aXhBZ3JaTzVVVzAyODNSRHV1ekdLNURDb0g3aTVfWjhqOWRrUVg2N21JLWNmVDlfdnhuQUJmUnJpMllpRjVDVEU0Ymx5aHJtOG51eXptNFNzeFJQTVJ2M2xVZWx4WXc3NGJtQldldTZLaFk"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "5f82f5d67a267cd6f5fa2192ec006b0babbcd98b6c5a40b9511d175cc57cc46d",
+    "published_raw": "Thu, 10 Dec 2026 13:02:02 GMT",
+    "publisher": "Great Yarmouth Mercury",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Nscale puts Anthropic data centre project on hold amid financing set back - Great Yarmouth Mercury",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUDF1U1U2cGRvQzdjZEctVHRDbVc4ZnpraFNBc2swMEs0WkNIalRmOFZ3Z2k4UDBpSk1wSFhmSnF1TjJKQ0dTNkhxLW90djV4QWdFWnZweWhXSksxQWpMaml4X1NUZGdDNHNETUpFYnJkNS1pbHhJNUk5WC1EcVF4TGF0QWJsNjB5X0dQU215dDhCdmNEb1VrVkpMem5IbmZNQnplYnhJSFZfbEh2Qm9TLUtUd2lqNVF2anV1NTBrY3dNNWpaZVd1dkxKUUJBQQ"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "6dfa92b0fb3c93f281d045ae4aae18357dbd39f01dcab72ecd4413feaf4ccb6d",
+    "published_raw": "Fri, 11 Dec 2026 15:58:00 GMT",
+    "publisher": "kalkine.ca",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Canada’s AI and Data-Centre Investment Boom Could Lift Productivity if Power Supply Keeps Pace - kalkine.ca",
+    "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSUhvZERVZW1WbEU2V2FYX3h3M0JrYWJEb1ZTZWk4emlDVFNJRFdYNHI4NC16MEpfWXlnUWtGeHlyZGhzSXpYN280TVhOYUJYbWdEV3JWYVFnU3oyTnhRRE1fNEJjTVV0VTgzekZzTEZDT3pCQjdnOFd3ZjVwbjFmRjZxVlZ3OVpuSXVLdzNWbFBNZEFjV3psbDZuLTJyUkJ6cHBJMDVFVmFVV1piVUxyQlBXWnRJbVpLMkhhTjMyUlRKYVZjX2t4bXdmOA"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "882d8fd5820e5b7e5d8ff06e4b8bbb79b34990072ca1599e4efc64efbdacd368",
+    "published_raw": "Thu, 10 Dec 2026 13:02:02 GMT",
+    "publisher": "Stourbridge News",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Nscale puts Anthropic data centre project on hold amid financing set back - Stourbridge News",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOb2xGUFlCdkdwMkkwYjZWYnJRQlJDNkIwMHplWWk4QXZ4OEdrYkY5SjZJMFNDenRFN0o5eGNyYU9DbVlTbFV2SEI4d1d1Ukg1MkRWUjdhRHFiRFdOWHdHbHVCRkZ3X2tPZC1NOGRFV256MDM1NExtakF3clVkVlNiNEhkTk1sNzYxdGduUVJoUEFSNjlpaWIxSm9FbEtvOFUyQWZuRGZ3NnRveG9Qc2dFNTVhOFBYZEcwNHFmMnF5M3owSzFfS0gw"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "8cee9912c48d6f2cdc43a45b2b36d6ddc09eb6a205b14c581dd313ef9d770f43",
+    "published_raw": "Wed, 09 Dec 2026 13:17:15 GMT",
+    "publisher": "Euronews",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Belgium blocks second Google data centre in under two weeks - Euronews",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWG5nS1dWb3VmZjZGZ2Zjd0Zyek9fRXY2eUhoeHpDNjdzc3RYV1BuWktsbUk3Y3YtbjY1R3NZMzBpWVVaeEk2dkJUWGRfOFZ2Q180allXb3NUR2JFeXprR1R2UFlLNXZCd2tGek9WdUtvRzJ2ZUpfVmpQRTQxdTVyQ3RBX3FtdDhuWnBsWjRWNEJCQmt3bXIyNVVJaw"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "785e67323b878e73ca032c62d60ddfc7f2f94d8dafe7a19409ef685c3d0ce01e",
+    "published_raw": "Thu, 10 Dec 2026 11:31:05 GMT",
+    "publisher": "Policy Options",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Who pays when AI data centre plans change? - Policy Options",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE50VnJXTnd6YXRUYU1VRzhVRVh1V0txUGQ2RG02U2p3MklNWHRWMkIxSXRxUVNaYmpzM3lnRGRUa1J0am52bXZxZHJhcTNvOTU4b3FKNkFGVlkxX1hzTFlwbndXMmlyNGRvMWdJbQ"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "bad2d73618ec75acfeb3fce5afcd808ee94bc2450f26452caef567e5aaa05065",
+    "published_raw": "Fri, 11 Dec 2026 13:20:00 GMT",
+    "publisher": "kalkine.co.uk",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Tritax Big Box and the Data Centre Pivot: Can Power-Backed Land Rewrite the Growth Story? - kalkine.co.uk",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQODhGUmNnaVI1M296dFVzSUhFeDctcW9iSnNOeHlYbWhzVnZsQjFxanJuQWY0d3VsbmZsQWxIdWxDdmg4aUZJTWo0NUZDZGxLT2RqckUzdkxVMWgzejFyeUx6cjFRRFJjX1NRTFduNEgxMWRjNmRQM1pUeTA1MkN4T0Z6U1NaLWRIX1RucEtvYXN1SVZuNklheWRFZUlXZTNJMVVNUEhKUGlBRWwyZkxLSzl1NmVjOWxRS0NIdy1RY3AyM1h3"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "d99e7cfe257aa8e1a4bf6b5a001666290dc8d4b368dc8c3e04690cfa24cbbf85",
+    "published_raw": "Tue, 08 Dec 2026 13:58:40 GMT",
+    "publisher": "Arab News",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Saudi data centre executives prioritise AI capacity amid rising demand - Arab News",
+    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdU1HeDFLS3lMX0Z4aUZpWlNPR2xRTlhqSDVXMl8xSmdtT1o2b1BjQmhDdTM5ZzE1SW9BMWF2VXZscnRLQnVOWTRzR1h2UG5pWVh4R1FUQVp4SW1nU1dkTjZ1dkZqdDQteTh3T3EzZS1LdUdiaHQwdVVGaTUyeG9yakJjX3RVX2lNSUJpcGREZUhCQ1o0TGFXZ2RfU0Q2UndtbTg3OEFucXN4YjlLbHhINGhn"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "ef8700f72dee1e9270604c5f2551bf2cd654e368d7920c535e12a186ced85262",
+    "published_raw": "Fri, 11 Dec 2026 13:17:00 GMT",
+    "publisher": "Kalkine",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Can Kalina Power (ASX:KPO) Turn Alberta Data Centre Demand into Contracts? - Kalkine",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSmNrZVNwLTdlUEhLcG44YzVFV1d3ZzZMdFJ0OUJHcWtzS0RZekNyTXBpTzZtM3JlSlY5NFc0dHFuREdaV0dWT2FtVzdXUHVnbk9HcncySUxRNFNGTURITnpUdUF5WXVjajVsQ2VaOFNvRTZacjQ3Skdkek5MczYweVpSa2l2V253OVlvVlhDaC1KbjRpWXZpOVFsa1U5My1VTnNjRlBPWVg3dm1LN094Wg"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "70811c10a49ffe38baf10737af091f2c67d4e1ebc3e3bb3688d0f4060e34fcf2",
+    "published_raw": "Fri, 11 Dec 2026 21:28:07 GMT",
+    "publisher": "Halifax Herald",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "EverWind awards $1.5B construction contract to Quebec's Hypertec for Anthropic's Nova Scotia data centre - Halifax Herald",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxONjdOVUcxX3QwS2g3alZleUl3WmNUQ2FueDh0TE5UdDBJQ1NSSHprQzJpOGlEamNwcHhlQjdhS0RjT0JycS14NmYxNmdKWWZOOS1KQm9PSlRKcVBQeTkzR0M5VEd5Rk1mejlmbEN1bTdfeEItR0VYRzJ1UEs1Z3hQNDhHUG5DYnVOSVJaZkx1TWlEUk9ZZEpQMEVvTEdoaU5hZFVXUDdQRmZ3bTZ2akhDY1RtLVB6LURrQlp6WGdCN0FhUDJWZWttWQ"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "7cfb07c96adc48c0f93cd9405c220bd5cc6dd7cfc19af868c8aba00d9b701d76",
+    "published_raw": "Tue, 08 Dec 2026 08:17:59 GMT",
+    "publisher": "The National",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "UAE–US AI Campus: Two completed buildings to generate 200 megawatts - The National",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTGFxNUhEdktzX19ta2pHRnlZc2lXaWdjbHBVSm9qNE5lUU9PM1dRLW9EV3dpM0VUN200eU5LVEo5aUxjMG9ZRTFiM0hDUHlYU1AyRG8wc2lnYkxXVlc4cjNlT3lVVnMzTE5uM1JwVnBuSDg2LWhpNXVfVTcxRGx2MEhwV3ZOVWE0aTFFZUtGUlZJZ3ZFaHplWThPSFg3bGtjOXpGa1B6OUdnNEFKQ1ZZWDRpczdPUWVfTi1LVi1XZ1JPa2s"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "39125965c902e75f7984b6f9b64faba3295ed9f968a58ad21a4c04fe33ff151e",
+    "published_raw": "Sat, 12 Dec 2026 04:24:25 GMT",
+    "publisher": "Certified Strategic",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "RBA staff warn AI sell-off could spill into Australia - Certified Strategic",
+    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORFZEV2xsbVNtdW1CUnItM3gxa3k1UXEwaDVtSE80RThhdFY0R2pKMV8xUV9QR3lkQkZmSV9hWFNRNTg1VmZua1JtQTlDMVBnbXNHZExXdDBTMmJscHlOQmdZUjFmM05NZFBWQ25wS3lKSmd3ZE5Zdm90NFhJNzFvVHlwejZObmotNVlwdXA3WjdTRnJo"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "5117fff16e434b407f77d0ada95e8299badbcab057d43fe9455f824faef52967",
+    "published_raw": "Fri, 11 Dec 2026 04:56:18 GMT",
+    "publisher": "Open Magazine",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Anthropic signed a deal worth up to $44.6 billion. Why has work stopped at the data centre? - Open Magazine",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc0tkWVNMdnphNGUyYU9nZ0ZzYmc5amlicTVpbjhDamJBTDIzOFVtaTZDR1NhU2FXdG5FU2k2Zko1azRxZjZyR1Q2OGhuOEw2a2RvVEdYNmNzNU1YUkZYNzZUWlpvSjVwZDc0cnN1aHlQU0lNMnFxZksxTUNqNUVNMU95d1UyRTlUMF9oRHF3RE14Q0k3enVHcnNtREcwSmhYMUNQbTdKd1BEOHR0ZW5tdGFOS25sWW9JTW84YlhoeXY4cWlI"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "ea7298a709f12fa96b1ad576060d0770c437474387a0aaa181916ddcee730151",
+    "published_raw": "Sat, 12 Dec 2026 07:00:01 GMT",
+    "publisher": "Rediff.com",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Can India Become A Data Centre Power? - Rediff.com",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdEcxYVZhRGxRYTBlNWNBbHM0dXByQ0p0dHF2R2J2MU9NMVRtT0p5VUREeUhOZGd4bXBKc3RlMXlsQ1g1S2hjcGJUWjFRa3A1bDJzXzhXUy0zamg1R0I5dzgxX1dDQ1I5ZlFYaVJ0dTJaMzNVS1c1VllDbk5qcEU0a0V1SXExVFg3aHh3eUtqNFJtR0nSAZYBQVVfeXFMTXFQQnFPWXprcFV0NktpU3ZBcXdsaVA1ZDdHd0JsVE90WXNkaHJTNnlRVE1EckFoNm5lTFJIUjRjMFc1MDRBd1VMVTZMU21fS0pTU09rWmZhLXJOS2ZwREEtN1lTVlJscVdDLXNNZ1h0ekFkV1B0ajRYTWx3SEktbnZfbzUybWtIMjI2X0N5SDc1ay1HNDdn"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "2f405844fe24b2637ba0894c5d0bc6a24d7280ecd97ed86b8b43af45fd6418a3",
+    "published_raw": "Fri, 11 Dec 2026 23:32:09 GMT",
+    "publisher": "DealStreetAsia",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Vietnam’s growing data centre development faces a power test - DealStreetAsia",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQUNBMDZMSEVFUS1Ed3RQU3JaV2wxeEZOTlRyRTRka0FSbzRZd3ZvTTNacWxpWkdEWFBrM0F4Z2xfQmR5NXJHQllWOUNUenhLOWlycHpaZC05LXNtY005bVQ4YzNBTFBaZXpHcmNzNWdVNC1NSGhTaWM0REhMUkp1dUNvZw"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "0c821ca5addb669b3bdba9c45fb666e4c25fa2d3917420045dc1d51347ca4c56",
+    "published_raw": "Fri, 11 Dec 2026 02:12:34 GMT",
+    "publisher": "Asian Power",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Malaysian solar firms' Q3 profit up 36% on data centre and utility work - Asian Power",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWEEzOXVrVFBsc2xYMWRRQmdld2hBUTZHMnA1TmhZdXQxeDQ3cFZubVNKb0Q4eXh1T3B1Qmd4VG81ZFVTTkFtLVhhc3N3emxIZ1l5ZXlIcHp3ZHVYNzdWTzlMTXc5YTJBRUFfQk9OZW9Qb3dOS0tNZXFfTU1zUUNkcWU0Zzl4dUZkNDNFSGtiY0d2ZFVRVVRPU0FzcHlCWmUtSVhDcXY2NzF4cUlLU3Br"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-12T09:35:51+00:00",
+    "id": "2ca5143690a7905a2aece0e765fad337f0b3ddcf068fd35c58cb46d98c3bf342",
+    "published_raw": "Fri, 11 Dec 2026 12:56:02 GMT",
+    "publisher": "DPA Magazine",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Data centre pollution now visible from space - DPA Magazine",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOT0xFNXNta08wYWdVWXZucDlWMFNHbVdGY21lYlFaWVBSazd0Q3AzWllOeEtQX0xSNzczYkNXTWQ5aWkzLUV6WGdfcFZPNWFGWjFNdFBkd2piMlVQWlFtNEF1aXhfamJCN19nZ1A4bHVza1Y5NlBGSzR0amdOVEw5S1pJcHpVYm9zczdzT3JiWFljeXFNRmNn"
+  }
+]
