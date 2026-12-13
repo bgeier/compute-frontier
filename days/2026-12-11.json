@@ -3611,6 +3611,10 @@
       {
         "id": "google-financing",
         "kind": "rss"
+      },
+      {
+        "id": "google-campus",
+        "kind": "rss"
       }
     ],
     "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites - Yahoo Finance",

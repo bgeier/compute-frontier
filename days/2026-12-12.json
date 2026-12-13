@@ -1768,6 +1768,10 @@
       {
         "id": "google-financing",
         "kind": "rss"
+      },
+      {
+        "id": "google-campus",
+        "kind": "rss"
       }
     ],
     "title": "Nscale pauses West Virginia AI data center construction amid financing delays - ET Datacenters",
