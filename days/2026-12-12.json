@@ -1498,6 +1498,10 @@
       {
         "id": "google-campus",
         "kind": "rss"
+      },
+      {
+        "id": "google-financing",
+        "kind": "rss"
       }
     ],
     "title": "BAAJA Is Law: Rewriting the Data Center Development Playbook - Data Center Frontier",
