@@ -5,7 +5,95 @@
     <link>https://bgeier.github.io/compute-frontier/</link>
     <description>Weekly change log of the AI compute build-out: campuses, status, owners, scalers.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Changes 2026-12-15: 64 changes</title>
+      <link>https://bgeier.github.io/compute-frontier/</link>
+      <guid isPermaLink="false">compute-atlas-changes-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <description>## Compute Frontier changes, 2026-12-15
+
+### Campuses
+
+- New campus: **Nscale Monarch Compute Campus** (Nscale (Monarch Cloud Campus, LLC), United States, stalled, 1,350 MW) ([source](https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/))
+- Moved: **OpenAI Stargate New Mexico**, 1.6 km
+
+### Status
+
+- **CoreWeave Marble NC**: unknown → **operational**: 2026-05-06 “Core Scientific reported full handover of Marble to CoreWeave by May 6, with about 65 MW of customer power billing.” (Compute Frontier research) ([source](https://investors.corescientific.com/sec-filings/all-sec-filings/content/0001628280-26-031246/q1fy26earningsdeck.htm))
+- **Google Midlothian**: under construction → **unknown**: 2023-11-28 “Land clearing around the area for Building 1” (observed `†`)
+- **Fermi America Project Matador**: planned → **stalled**: 2026-04-20 “Planned 11 GW campus powered by gas turbines, solar and batteries, with four nuclear reactors proposed. Construction had started and gas power was permitted, but no tenant had signed. In April 2026 the CEO and CFO left and the company anno…” (cited) ([source](https://www.eenews.net/articles/ceos-exit-casts-doubt-on-massive-texas-data-center-plan/))
+- **Stargate Korea (Pohang, Samsung)**: planned → **stalled**: 2026-09-09 “OpenAI, Samsung and SK announced Stargate Korea in October 2025, with one center reported for Pohang (Samsung) and one for South Jeolla (SK). By September 2026 sites, power and funding were still unsettled; Samsung SDS said nothing was con…” (cited) ([source](https://openai.com/index/samsung-and-sk-join-stargate))
+- **Stargate Korea (South Jeolla, SK)**: planned → **stalled**: 2026-09-09 “The SK side of Stargate Korea. SK Telecom said in September 2026 there had been no progress since the October 2025 memorandum and OpenAI's demand wasn't finalised; an industry source said finding a site with enough power and water was the…” (cited) ([source](https://openai.com/index/samsung-and-sk-join-stargate))
+
+### Timeline
+
+- **Anthropic Barber Lake**, new entry 2026-11-02: “Cipher targets first capacity in Q4 2026. It projects rent commencement in Q4 2026 for halls 1–2, Q4 2026 to Q1 2027 for halls 3–4, and Q1 2027 for hall 5. These are lease delivery targets, with no confirmed operational date.” (Compute Frontier research) ([source](https://investors.cipherdigital.com/static-files/2fbbb1c7-59b4-4f0c-8a01-1868499d05cd#page=22))
+- **Coreweave Helios**, new entry 2025-05-01: “Construction starts on Building 1: The former [crypto mining](https://web.archive.org/web/20250423225644/https://investor.galaxy.com/news/news-details/2025/Galaxy-Announces-Commitment-with-CoreWeave-to-Host-Additional-Artificial-Intelligen…” (cited) ([source](https://web.archive.org/web/20250423225644/https://investor.galaxy.com/news/news-details/2025/Galaxy-Announces-Commitment-with-CoreWeave-to-Host-Additional-Artificial-Intelligence-and-High-Performance-Computing-Infrastructure-at-Helios-Data-Center-Campus/default.aspx))
+- **Goodnight**, new entry 2026-09-20: “Progress is made on all buildings. Buildings 1 and 2 now have fully installed cooling units. Both are also in the process of adding backup generators on their periphery. Collections of BESSUPS have been added around the site and west of th…” (cited) ([source](https://drive.google.com/file/d/1sI8t1MzjDTAEnn-yY4zv3SiiTCpruzSQ/view?usp=sharing))
+- **Google Cedar Rapids**, new entry 2024-05-01: “Land clearing begins.” (observed `†`)
+- **Google Fort Wayne**, new entry 2024-03-01: “Land clearing begins.” (observed `†`)
+- **Google Midlothian**, new entry 2023-11-28: “Land clearing around the area for Building 1” (observed `†`)
+- **Google Red Oak**, new entry 2023-03-01: “Land clearing begins.” (observed `†`)
+- **Meta Aiken**, new entry 2024-03-01: “Land clearing begins.” (observed `†`)
+- **Meta Prometheus**, new entry 2025-07-01: “Approximate date. Buildings 28-30, three H-shaped buildings which were [reworked for frontier training](https://engineering.fb.com/2026/10/19/data-center-engineering/inside-prometheus-meta-gigawatt-scale-supercluster), are operational. A M…” (cited); 228 MW, 212k H100e ([source](https://engineering.fb.com/2026/10/19/data-center-engineering/inside-prometheus-meta-gigawatt-scale-supercluster))
+- **Meta Prometheus**, new entry 2027-02-28 (projected): “Socrates North is fully operational, enabling the remaining tents in Buildings 16-21. Projected about 3 months after the partial operation seen on 2026-12-01, similar to the ramp assumed for Socrates South.” (inferred `**`); 1,294 MW, 1.15M H100e
+- **Meta Prometheus**, new entry 2027-05-06 (projected): “Buildings 22-27 (3rd set of 6 Meta tents, north-east) are operational. Projected using the typical 14 months timeline.” (observed `†`); 1,577 MW, 1.70M H100e
+- **Meta Prometheus**, new entry 2027-09-30 (projected): “We estimate EdgeConneX Phase II (Buildings 33-34) is operational on the off-grid 216 MW PowerConneX II plant, based on its announced schedule. All its engines are due to be running by [June 2027](https://www.edgeconnex.com/pcx-new-albany-e…” (inferred `**`); 1,848 MW, 2.23M H100e ([source](https://www.edgeconnex.com/pcx-new-albany-energy-center-ii/))
+- **Meta Prometheus** MW (entry 2025-09-20): 0 → 299 (+299)
+- **Meta Prometheus** H100e (entry 2025-09-20): 0 → 274k (+274k)
+- **Meta Prometheus** capex (entry 2025-09-20): $0.00B → $8.71B (+$8.71B)
+- **Meta Prometheus** MW (entry 2025-10-14): 99 → 397 (+298)
+- **Meta Prometheus** H100e (entry 2025-10-14): 87k → 360k (+274k)
+- **Meta Prometheus** capex (entry 2025-10-14): $2.88B → $11.59B (+$8.71B)
+- **Meta Prometheus** MW (entry 2026-01-18): 478 → 707 (+229)
+- **Meta Prometheus** H100e (entry 2026-01-18): 419k → 632k (+212k)
+- **Meta Prometheus** capex (entry 2026-01-18): $13.94B → $20.61B (+$6.67B)
+- **Meta Prometheus** MW (entry 2026-03-12): 478 → 707 (+229)
+- **Meta Prometheus** H100e (entry 2026-03-12): 419k → 632k (+212k)
+- **Meta Prometheus** capex (entry 2026-03-12): $13.94B → $20.61B (+$6.67B)
+- **Meta Prometheus** MW (entry 2026-05-18): 478 → 707 (+229)
+- **Meta Prometheus** H100e (entry 2026-05-18): 419k → 632k (+212k)
+- **Meta Prometheus** capex (entry 2026-05-18): $13.94B → $20.61B (+$6.67B)
+- **Meta Prometheus** MW (entry 2026-08-31): 612 → 840 (+228)
+- **Meta Prometheus** H100e (entry 2026-08-31): 536k → 749k (+212k)
+- **Meta Prometheus** capex (entry 2026-08-31): $17.84B → $24.47B (+$6.63B)
+- **Meta Prometheus** MW (entry 2026-11-30): 878 → 1,083 (+205)
+- **Meta Prometheus** H100e (entry 2026-11-30): 770k → 962k (+192k)
+- **Meta Prometheus** capex (entry 2026-11-30): $25.61B → $31.56B (+$5.95B)
+- **Meta Prometheus** MW (entry 2027-01-15): 962 → 1,167 (+205)
+- **Meta Prometheus** H100e (entry 2027-01-15): 843k → 1.03M (+192k)
+- **Meta Prometheus** capex (entry 2027-01-15): $28.03B → $33.98B (+$5.95B)
+- **Meta Prometheus** MW (entry 2027-04-15): 1,045 → 1,377 (+332)
+- **Meta Prometheus** H100e (entry 2027-04-15): 916k → 1.31M (+393k)
+- **Meta Prometheus** capex (entry 2027-04-15): $30.46B → $40.12B (+$9.66B)
+- **Meta Prometheus** MW (entry 2027-07-14): 1,128 → 1,660 (+532)
+- **Meta Prometheus** H100e (entry 2027-07-14): 989k → 1.86M (+873k)
+- **Meta Prometheus** capex (entry 2027-07-14): $32.88B → $48.38B (+$15.49B)
+- **Meta Prometheus** MW (entry 2028-07-01): 1,328 → 1,848 (+520)
+- **Meta Prometheus** H100e (entry 2028-07-01): 1.16M → 2.23M (+1.06M)
+- **Meta Prometheus** capex (entry 2028-07-01): $38.72B → $53.83B (+$15.11B)
+- **Meta Prometheus** MW: 676 → 833 (+157)
+- **Meta Prometheus** H100e: 770k → 962k (+192k)
+- **Meta Prometheus** capex: $25.61B → $31.56B (+$5.95B)
+- **Microsoft Fairwater Wisconsin**, new entry 2026-10-23: “Building 2’s roof is complete and most of its cooling equipment is installed, with framing in place for the remaining fans. In Area 2, site preparation and foundation work continue, and the northern substation is further along than in May.…” (cited); 442 MW, 446k H100e ([source](https://www.wpr.org/news/microsoft-fewer-data-centers-sprawling-mount-pleasant-campus))
+- **Microsoft Fairwater Wisconsin**, new entry 2028-09-01 (projected): “Building 2 is operational. This is estimated from Microsoft [announcing](https://local.microsoft.com/wp-content/uploads/2026/06/Boards-Mount-Pleasant-6.2.pdf) that this phase is scheduled to complete construction in mid-2028, plus an addit…” (inferred `**`); 885 MW, 1.38M H100e ([source](https://local.microsoft.com/wp-content/uploads/2026/06/Boards-Mount-Pleasant-6.2.pdf))
+- **Microsoft Fairwater Wisconsin**, new entry 2029-02-01 (projected): “Buildings 3-6 are operational. This is estimated from Microsoft's June 2026 [community boards](https://local.microsoft.com/wp-content/uploads/2026/06/Boards-Mount-Pleasant-6.2.pdf), which plan the first four buildings in this area to compl…” (inferred `**`); 1,988 MW, 4.13M H100e ([source](https://local.microsoft.com/wp-content/uploads/2026/06/Boards-Mount-Pleasant-6.2.pdf))
+- **Microsoft Fairwater Wisconsin**, new entry 2030-03-30 (projected): “Buildings 7-9 are operational. Microsoft [plans](https://local.microsoft.com/wp-content/uploads/2026/06/Boards-Mount-Pleasant-6.2.pdf) the remaining buildings in this area to follow throughout 2028-2030. We assume construction finishes in…” (inferred `**`); 2,816 MW, 7.12M H100e ([source](https://local.microsoft.com/wp-content/uploads/2026/06/Boards-Mount-Pleasant-6.2.pdf))
+- **QTS Cedar Rapids**, new entry 2024-12-01: “Land clearing begins for Building 1-3.” (observed `†`)
+- **QTS Eagle Mountain**, new entry 2024-04-01: “Land clearing begins on an area that is specific to QTS's site.” (observed `†`)
+- **Stream Phoenix**, new entry 2023-08-01: “Land clearing begins for non-PX1 buildings. This is the first time where there is major activity not for PX1, namely, the staging/parking lots which are now visible.” (observed `†`)
+
+### Scalers
+
+- **Anthropic** scorecard #3 → **#2**
+- **Microsoft** scorecard #2 → **#3**
+
+**Totals:** 112 campuses (+1), 12.83 GW operational (+0.22), 17.49M H100e (+0.19M)
+
+Basis marks: cited (no mark), `**` inferred by Epoch, `†` observed (usually imagery).
+</description>
+    </item>
     <item>
       <title>Changes 2026-12-08: no changes</title>
       <link>https://bgeier.github.io/compute-frontier/</link>
