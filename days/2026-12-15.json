@@ -2681,6 +2681,10 @@
       {
         "id": "google-campus",
         "kind": "rss"
+      },
+      {
+        "id": "google-financing",
+        "kind": "rss"
       }
     ],
     "title": "The Deepening Challenges Facing A.I. Data Center Companies - The New York Times",
@@ -2831,6 +2835,10 @@
       {
         "id": "google-campus",
         "kind": "rss"
+      },
+      {
+        "id": "google-financing",
+        "kind": "rss"
       }
     ],
     "title": "State lawmaker weighs in as Nscale pauses data center construction while it seeks financing - WSAZ",
@@ -2980,6 +2988,10 @@
     "sources": [
       {
         "id": "google-campus",
+        "kind": "rss"
+      },
+      {
+        "id": "google-financing",
         "kind": "rss"
       }
     ],
@@ -3355,6 +3367,14 @@
     "sources": [
       {
         "id": "google-global",
+        "kind": "rss"
+      },
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      },
+      {
+        "id": "google-financing",
         "kind": "rss"
       }
     ],

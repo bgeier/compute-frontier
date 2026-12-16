@@ -1391,6 +1391,10 @@
       {
         "id": "google-campus",
         "kind": "rss"
+      },
+      {
+        "id": "google-financing",
+        "kind": "rss"
       }
     ],
     "title": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction - MarketWatch",
