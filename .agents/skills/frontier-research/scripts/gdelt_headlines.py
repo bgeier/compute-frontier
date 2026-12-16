@@ -14,7 +14,8 @@ from urllib.error import HTTPError
 BASE = "https://data.gdeltproject.org/gdeltv5/weblegacy/ngrams"
 INDEX_LIMIT = 16 * 1024 * 1024
 MINUTE = timedelta(minutes=1)
-REQUEST_LIMIT = 420
+# One day of minutes. The time budget still bounds each run; leftover minutes stay queued.
+REQUEST_LIMIT = 1440
 
 
 def matches(raw, pattern):

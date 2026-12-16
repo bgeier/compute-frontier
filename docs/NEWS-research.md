@@ -1,9 +1,12 @@
 # Frontier news and independent research
 
-## Six-hour collection
+## Hourly collection
 
 After merge, manually run **Actions → frontier news → Run workflow** on `main`. The job then
-runs at 00:17, 06:17, 12:17 and 18:17 UTC. GitHub can delay scheduled jobs. The first run
+is scheduled every hour at :17. GitHub delays and drops scheduled jobs: on a six-hour schedule
+it ran only once or twice a day in December 2026, which let GDELT minutes expire from the
+retry queue and let the 20-item DCD feed roll over between runs. Hourly scheduling keeps
+coverage whole when runs are skipped, and each run then has less to fetch. The first run
 creates an orphan `news` branch. Its only outputs are metadata and source health. Collection
 requires no API key or LLM and never updates main, the data branch, or Pages.
 
@@ -18,7 +21,8 @@ requires no API key or LLM and never updates main, the data branch, or Pages.
   health reports published files, unpublished minutes, total bytes, HTTP errors and the
   retry backlog. A 429 stops further requests to the bulk source for that run. Failed
   or deferred minutes are retried across runs for at most 48 hours. A run attempts up
-  to 420 minutes with a bounded time budget and prioritizes recent minutes.
+  to 1,440 minutes (one day) within a bounded time budget and prioritizes recent minutes, so a
+  run after a long gap can catch up before minutes expire.
 - DCD, Data Center Knowledge, Utility Dive, Canary Media and Google News RSS continue
   alongside GDELT. Utility Dive and Canary Media filter headlines for data centers and
   related power coverage. Verify the publisher behind Google News redirect URLs during
