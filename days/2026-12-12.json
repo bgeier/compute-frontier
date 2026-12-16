@@ -1148,6 +1148,10 @@
       {
         "id": "google-campus",
         "kind": "rss"
+      },
+      {
+        "id": "google-financing",
+        "kind": "rss"
       }
     ],
     "title": "400-megawatt Texas AI data center pauses construction amid uncertainty about electrical grid connection — operator complains of unfair ERCOT reclassification following Governor Abbot moratorium - Tom's Hardware",
