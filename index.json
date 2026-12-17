@@ -9,7 +9,7 @@
     "2026-12-14": 174,
     "2026-12-15": 235,
     "2026-12-16": 837,
-    "2026-12-17": 405
+    "2026-12-17": 598
   },
   "feeds": {
     "canary-media": {
@@ -23,51 +23,53 @@
       "entries": 20,
       "kind": "rss",
       "matched": 20,
-      "new": 2,
+      "new": 20,
       "ok": true
     },
     "dck": {
       "entries": 50,
       "kind": "rss",
       "matched": 50,
-      "new": 0,
+      "new": 1,
       "ok": true
     },
     "gdelt-headlines": {
       "coverage": "available",
-      "documents": 92677,
-      "downloaded_bytes": 13470008,
-      "entries": 180,
+      "documents": 133970,
+      "downloaded_bytes": 20299112,
+      "entries": 118,
       "expired_retry_minutes": 0,
       "kind": "gdelt-headlines",
-      "matched": 180,
-      "new": 175,
-      "next_minute": "2026-12-17T09:33:00+00:00",
+      "matched": 118,
+      "new": 112,
+      "next_minute": "2026-12-17T16:15:00+00:00",
       "ok": true,
       "outcomes": {
-        "published": 52,
-        "unpublished": 342
+        "published": 54,
+        "unpublished": 348
       },
-      "requested": 394,
+      "requested": 402,
       "retry_minutes": []
     },
     "google-campus": {
       "entries": 100,
       "kind": "rss",
       "matched": 100,
-      "new": 6,
+      "new": 14,
       "ok": true
     },
     "google-financing": {
-      "error": "HTTP Error 429: Too Many Requests",
+      "entries": 100,
       "kind": "rss",
-      "ok": false
+      "matched": 100,
+      "new": 25,
+      "ok": true
     },
     "google-global": {
       "entries": 100,
       "kind": "rss",
       "matched": 100,
-      "new": 11,
+      "new": 21,
       "ok": true
     },
     "utility-dive": {
@@ -78,6 +80,6 @@
       "ok": true
     }
   },
-  "last_run": "2026-12-17T09:48:50+00:00",
+  "last_run": "2026-12-17T16:30:39+00:00",
   "schema": 1
 }
