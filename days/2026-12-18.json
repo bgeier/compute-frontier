@@ -10971,5 +10971,2064 @@
     ],
     "title": "Hirose expands connectors for data centre backup power - DataCenterNews Asia Pacific",
     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ2NVM2Zmb2xkZ1BFcDJDbWhqeHd1Rm9QeWxBbWtxMlV1MjNUT1k1VFI4T0tONS1HRTVZRjM5MzBWc0YtcXRTX205TXE2clNvZDBuLUdRazVFXzhGY1ZhbWs3aGo4czMwdExXZEtUSEF0MGN6R0JnSU5DQVd0N3VXaERZTGV4aEtMTi1UY0dTczl3UQ"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "96cb992b84e253cb3797d9f5fd77dd4a36c37f3d7b9e9a030454929e8ef05a14",
+    "published_raw": null,
+    "publisher": "www.dailyindependent.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "da",
+        "seendate": "2026-12-18T18:46:00.000Z"
+      }
+    ],
+    "title": "Ariel Fugate: What eastern Ky. solar farms can teach communities facing data center proposals",
+    "url": "https://www.dailyindependent.com/opinion/ariel-fugate-what-eastern-ky-solar-farms-can-teach-communities-facing-data-center-proposals/article_a6d9ab54-6631-48e3-91d4-8da2a4e1a491.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "c3420c97a2dc88ec08d5cc07eb8a22796bed2ce46f30be11a3d4061c00ce364c",
+    "published_raw": null,
+    "publisher": "www.nrc.nl",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "nl",
+        "seendate": "2026-12-18T18:46:00.000Z"
+      }
+    ],
+    "title": "Datacenters veranderen het landschap, maar we kunnen niet meer zonder. Een roadtrip langs de belangrijkste datadozen van Nederland",
+    "url": "https://www.nrc.nl/nieuws/2026/12/18/datacenters-veranderen-het-landschap-maar-we-kunnen-niet-meer-zonder-een-roadtrip-langs-de-belangrijkste-datadozen-van-nederland-a4943056"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "c93368a73e5f027635851e162d521374518e80120a652ba6813f1b638a68045b",
+    "published_raw": null,
+    "publisher": "www.courant.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T18:47:00.000Z"
+      }
+    ],
+    "title": "Floating data center to show how offshore wind could power AI",
+    "url": "https://www.courant.com/2026/12/18/floating-data-centers-offshore-wind/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "4b4e5769c6aedb8564f8ea9d090731b1c9b42470af526261cdf0abe20b871508",
+    "published_raw": null,
+    "publisher": "www.thetimes-tribune.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T18:47:00.000Z"
+      }
+    ],
+    "title": "Floating data center to show how offshore wind could power AI",
+    "url": "https://www.thetimes-tribune.com/2026/12/18/floating-data-centers-offshore-wind/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "1b770a21c3bf2c74891a5465c275365f5d7b64229384084d0935fbea8d002f03",
+    "published_raw": null,
+    "publisher": "www.citizensvoice.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T18:47:00.000Z"
+      }
+    ],
+    "title": "Floating data center to show how offshore wind could power AI",
+    "url": "https://www.citizensvoice.com/2026/12/18/floating-data-centers-offshore-wind/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "685039c4f682400498d26b47225fd58e3559713a135fc81a0943c61960e49b4b",
+    "published_raw": null,
+    "publisher": "www.linformatique.org",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "fr",
+        "seendate": "2026-12-18T18:47:00.000Z"
+      }
+    ],
+    "title": "OVHcloud : grève historique dans trois data centers en France",
+    "url": "https://www.linformatique.org/ovhcloud-greve-historique-data-centers-gravelines-roubaix-strasbourg/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "e962f6364c95053e6d8b89722ebf2ae4d3e2c9a9e0098af7629e0b4b5795b9bf",
+    "published_raw": null,
+    "publisher": "patch.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T19:02:00.000Z"
+      }
+    ],
+    "title": "South Windsor Weighs Ban On AI Data Centers | South Windsor, CT Patch",
+    "url": "https://patch.com/connecticut/southwindsor/south-windsor-weighs-ban-ai-data-centers"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "8dd15c543136508203db1e3299f18e697df2e248e71de83547daf968082d7448",
+    "published_raw": null,
+    "publisher": "www.spotandweb.it",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "it",
+        "seendate": "2026-12-18T19:02:00.000Z"
+      }
+    ],
+    "title": "TIM e BEI, 500 milioni di euro per 5G, cloud e data center",
+    "url": "https://www.spotandweb.it/news/942865/tim-e-bei-500-milioni-di-euro-per-5g-cloud-e-data-center.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "6ecc22f102fe5f8b684a582bbc670b77a6ed859acf33a28a87ea62d9b9ebd102",
+    "published_raw": null,
+    "publisher": "www.orlandosentinel.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T19:17:00.000Z"
+      }
+    ],
+    "title": "Floating data center to show how offshore wind could power AI",
+    "url": "https://www.orlandosentinel.com/2026/12/18/floating-data-centers-offshore-wind/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "f45f007236bddb2a41f8edb89674758b7722228470e8598cc7b76dfd11a13852",
+    "published_raw": null,
+    "publisher": "www.aol.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T19:17:00.000Z"
+      }
+    ],
+    "title": "Energy Transfer Stock: Regulators Approve Its Pipeline for Oracle's Data Center",
+    "url": "https://www.aol.com/articles/energy-transfer-stock-regulators-approve-190222000.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "0b0efe486de84a667a663aa2ded00f4d5b8b6d9db3d931db12f16071e485598c",
+    "published_raw": null,
+    "publisher": "www.meteoweb.eu",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "it",
+        "seendate": "2026-12-18T19:17:00.000Z"
+      }
+    ],
+    "title": "Energia nucleare, gli USA accelerano: oltre 1.000 MW di potenza aggiuntiva entro il 2034, spinta dai data center",
+    "url": "https://www.meteoweb.eu/2026/12/energia-nucleare-gli-usa-accelerano-oltre-1-000-mw-di-potenza-aggiuntiva-entro-il-2034-spinta-dai-data-center/1002017468/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "5e97eef2f0deff1d68bb19f60497ef45ebf4773f5c187f6ea7d144fc99f230e2",
+    "published_raw": null,
+    "publisher": "www.punjabkesari.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "hi",
+        "seendate": "2026-12-18T19:17:00.000Z"
+      }
+    ],
+    "title": "डिजिटलीकरण के लक्ष्य को प्राप्त करने में डेटा सेंटरों की भूमिका अहम: मनोहर लाल | Delhi News Data Centers Play A Crucial Role In Achieving The Goal Of Digitalization Manohar Lal",
+    "url": "https://www.punjabkesari.com/delhi-ncr-news/delhi-news-data-centers-play-a-crucial-role-in-achieving-the-goal-of-digitalization-manohar-lal/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "8d626f88d9eabbda5d34e9f2c6934416fe63b5ab2cbc9c334c024c57ed64fabe",
+    "published_raw": null,
+    "publisher": "homenewshere.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T19:31:00.000Z"
+      }
+    ],
+    "title": "Local communities scrambling to enact data center regulations",
+    "url": "https://homenewshere.com/middlesex_east/article_5cfe546a-3530-4288-8f8b-a15b0715884b.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "775e1fcdf0f169b81ced438a5f14f49cb0154b3fa54f9cc358f49de1b9238965",
+    "published_raw": null,
+    "publisher": "www.orovillemr.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T19:31:00.000Z"
+      }
+    ],
+    "title": "Floating data center to show how offshore wind could power AI",
+    "url": "https://www.orovillemr.com/2026/12/18/floating-data-centers-offshore-wind/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "71e5e78730cc0cbbbe8020f58be5ee45b917a5374353233cbbac23fad7234f3c",
+    "published_raw": null,
+    "publisher": "www.mcall.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T19:31:00.000Z"
+      }
+    ],
+    "title": "Floating data center to show how offshore wind could power AI",
+    "url": "https://www.mcall.com/2026/12/18/floating-data-centers-offshore-wind/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "0dc1076b69b8e0b038f818853effba41f0c0e83d48840d69c892a8c87ae3f98b",
+    "published_raw": null,
+    "publisher": "www.applevalleynewsnow.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T19:31:00.000Z"
+      }
+    ],
+    "title": "Amazon, local officials show support for data center development ahead of Hermiston project",
+    "url": "https://www.applevalleynewsnow.com/news/amazon-local-officials-show-support-for-data-center-development-ahead-of-hermiston-project/article_8dcdc5b6-b765-43ab-a60e-f1515bf8ae9d.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "02783b62c31455aab4765ba221d3af2742496f948ecc5879f70f64d86023a27f",
+    "published_raw": null,
+    "publisher": "www.heraldo.es",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "es",
+        "seendate": "2026-12-18T19:31:00.000Z"
+      }
+    ],
+    "title": "Barcelona suspende temporalmente las licencias para instalar centros de datos",
+    "url": "https://www.heraldo.es/noticias/nacional/2026/12/18/barcelona-suspende-temporalmente-las-licencias-para-instalar-centros-datos-2078405.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "19d3beedf52c4a0b7ca02c4939a65f6b519d8a6f6b9a49ffe5ef72e9abf64e0d",
+    "published_raw": null,
+    "publisher": "www.gtreview.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T19:47:00.000Z"
+      }
+    ],
+    "title": "US roundtable: Data centres, distribution and evolving products",
+    "url": "https://www.gtreview.com/news/americas/us-roundtable-data-centres-distribution-and-evolving-products/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "17bf5b12146ff8aa58a98b41969de28d484c2dc2251d6d779d2a72d0731fc576",
+    "published_raw": null,
+    "publisher": "www.texastribune.org",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T19:47:00.000Z"
+      }
+    ],
+    "title": "Texas data centers to receive $6.6B sales tax break in 2027-2028",
+    "url": "https://www.texastribune.org/2026/12/18/texas-data-centers-sales-tax-exemption-estimate-2027-2028/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "d94674368015428e921ab8e621a09de150a634b4c9d4a6d194b7c252884ab7c8",
+    "published_raw": null,
+    "publisher": "www.govtech.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T19:47:00.000Z"
+      }
+    ],
+    "title": "Minnesota Data Center Foes Tried Everything, Came Up Short",
+    "url": "https://www.govtech.com/artificial-intelligence/minnesota-data-center-foes-tried-everything-came-up-short"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "efa7b12feed17945b3ad80236fe75860da5c4a16745f2231d50477d9386257c2",
+    "published_raw": null,
+    "publisher": "www.govtech.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T19:47:00.000Z"
+      }
+    ],
+    "title": "Data Center Tax Breaks Face Repeal Amid Voter Anger",
+    "url": "https://www.govtech.com/policy/data-center-tax-breaks-face-repeal-amid-voter-anger"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "f0934c21c072bc81ae59a1aa8836131d5e791b7fe04ccd3a06e3996cac4d8148",
+    "published_raw": null,
+    "publisher": "www.902.gr",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "el",
+        "seendate": "2026-12-18T19:47:00.000Z"
+      }
+    ],
+    "title": "Data center: Τεχνολογικό επίτευγμα για τη λαϊκή ευημερία ή για τα κέρδη των λίγων;",
+    "url": "https://www.902.gr/eidisi/politiki/435435/data-center-tehnologiko-epiteygma-gia-ti-laiki-eyimeria-i-gia-ta-kerdi-ton"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "23d2a7260ca64778ae0bf8dc4ba0e7e98c869a5cfefbffe7221ab417e52483f6",
+    "published_raw": null,
+    "publisher": "www.pilotonline.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T20:01:00.000Z"
+      }
+    ],
+    "title": "Floating data center to show how offshore wind could power AI",
+    "url": "https://www.pilotonline.com/2026/12/18/floating-data-centers-offshore-wind/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "55a841a37a305e808f6a25da4bb6d24b9f5a855e9a149674aa8dec9571484835",
+    "published_raw": null,
+    "publisher": "www.kpbs.org",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T20:01:00.000Z"
+      }
+    ],
+    "title": "California could limit cooperation with federal officials on data center construction",
+    "url": "https://www.kpbs.org/news/science-technology/2026/12/18/california-could-limit-cooperation-with-federal-officials-on-data-center-construction"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "8f6cb920d2db5102f26038a070c449ae008ed96216edde81f2a73273da27aafb",
+    "published_raw": null,
+    "publisher": "www.sun-sentinel.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T20:01:00.000Z"
+      }
+    ],
+    "title": "Floating data center to show how offshore wind could power AI",
+    "url": "https://www.sun-sentinel.com/2026/12/18/floating-data-centers-offshore-wind/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "2e63d1d4d7867ee54c9786edb5f877a0005b1adf7f45154384e76f0232928ee5",
+    "published_raw": null,
+    "publisher": "www.elpais.com.uy",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "es",
+        "seendate": "2026-12-18T20:01:00.000Z"
+      }
+    ],
+    "title": "El centro de datos de Google en Canelones quedó operativo y es el segundo de la firma en América Latina",
+    "url": "https://www.elpais.com.uy/informacion/sociedad/el-centro-de-datos-de-google-en-canelones-quedo-operativo-y-es-el-segundo-de-la-firma-en-america-latina"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "db7ef0f5013d65d85a55c89611dc979f73fcb8dce96eeb3a515a6a1b012e03ea",
+    "published_raw": null,
+    "publisher": "www.republicanherald.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T20:02:00.000Z"
+      }
+    ],
+    "title": "Floating data center to show how offshore wind could power AI",
+    "url": "https://www.republicanherald.com/2026/12/18/floating-data-centers-offshore-wind/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "583ad56db6f38705494ce01e0cc5378fa3eca2fc48c5fa869384a015be1800f1",
+    "published_raw": null,
+    "publisher": "www.wjfw.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T20:02:00.000Z"
+      }
+    ],
+    "title": "Wisconsin Rapids sued over data center permit denials",
+    "url": "https://www.wjfw.com/news/local/wisconsin-rapids-sued-over-data-center-permit-denials/article_d2213019-0a95-4957-8056-85f8e3c8a05d.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "df0a5519befb0652bc5cc9caafd7eacca7e93a3f4c91d955c2ef519b03712346",
+    "published_raw": null,
+    "publisher": "www.uol.com.br",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "pt",
+        "seendate": "2026-12-18T20:16:00.000Z"
+      }
+    ],
+    "title": "EUA podem cortar energia de data centers para evitar apagões em 2027",
+    "url": "https://www.uol.com.br/tilt/noticias/redacao/2026/12/18/eua-podem-cortar-energia-de-data-centers-para-evitar-apagoes-em-2027.ghtm"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "d0b6ea6fa5bf36248274bd8a607754c61e5c3a020346cef57286d1164d4a8f6a",
+    "published_raw": null,
+    "publisher": "www.elplural.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "es",
+        "seendate": "2026-12-18T20:16:00.000Z"
+      }
+    ],
+    "title": "Barcelona suspende la concesión de nuevas licencias para instalar centros de datos",
+    "url": "https://www.elplural.com/autonomias/cataluna/barcelona-suspende-concesion-nuevas-licencias-instalar-centros-datos_807712102"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "ad0944689542918665d2ae8f702304d24b606441ddd61e484e7bd03328003dba",
+    "published_raw": null,
+    "publisher": "www.wemu.org",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T20:17:00.000Z"
+      }
+    ],
+    "title": "The Washtenaw Weekly: New county commissioner, data center tax cut, jet crash and more",
+    "url": "https://www.wemu.org/show/the-washtenaw-weekly/2026-12-18/the-washtenaw-weekly-new-county-commissioner-data-center-tax-cut-jet-crash-and-more"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "893f1c125fd10255d08c342e5359cae02c1b97b6c6aa37d26c68f8b1f1bae64d",
+    "published_raw": null,
+    "publisher": "www.lowellsun.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T20:17:00.000Z"
+      }
+    ],
+    "title": "Floating data center to show how offshore wind could power AI",
+    "url": "https://www.lowellsun.com/2026/12/18/floating-data-centers-offshore-wind/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "b812fd633aec1b84eb3cf37e3ba4a68e0419ea2ecbe3b63ccaafbc034bf01c9f",
+    "published_raw": null,
+    "publisher": "www.kvoa.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T20:32:00.000Z"
+      }
+    ],
+    "title": "Pima County approves strict new rules for building data centers",
+    "url": "https://www.kvoa.com/news/local/pima-county-approves-strict-new-rules-for-building-data-centers/article_8b23ca2f-1585-455c-8ad2-c343670bda65.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "d9aef2607d6408601fd67f42cc7aa4154436d5c54dfa1654fa7bd77cc0424aa9",
+    "published_raw": null,
+    "publisher": "www.tribuneindia.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T20:32:00.000Z"
+      }
+    ],
+    "title": "Khattar inaugurates data centre at Manesar",
+    "url": "https://www.tribuneindia.com/news/haryana/khattar-inaugurates-data-centre-at-manesar/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "a2ff8b7ea19e094d061621de7f66fb9c65c03b6bde70f562dbb649e0578c5099",
+    "published_raw": null,
+    "publisher": "www.kvoa.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T20:32:00.000Z"
+      }
+    ],
+    "title": "Marana approves deal to settle $350M land claim for data center",
+    "url": "https://www.kvoa.com/news/local/marana-approves-deal-to-settle-350m-land-claim-for-data-center/article_a06bc47f-bad4-4eab-bc46-e2c3403e27bc.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "c896b06f8f89ccf4e5cd97ef3ae47f6e0845711792a993e932b81f974571fdd4",
+    "published_raw": null,
+    "publisher": "itbrief.co.nz",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T20:32:00.000Z"
+      }
+    ],
+    "title": "Data centre operators race ahead of monitoring systems",
+    "url": "https://itbrief.co.nz/story/data-centre-operators-race-ahead-of-monitoring-systems"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "0950eccc88504e7842f500b80795db29191886269a292f5cf155b962dbf2d5da",
+    "published_raw": null,
+    "publisher": "www.thenational.scot",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T20:32:00.000Z"
+      }
+    ],
+    "title": "Anti-data centre billboards unveiled by campaigners in Glasgow",
+    "url": "https://www.thenational.scot/news/26831168.anti-data-centre-billboards-unveiled-campaigners-glasgow/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "d494a11c2fded7348723cb133fcc1b4b34107090a837926c9c9def89a5422004",
+    "published_raw": null,
+    "publisher": "www.wrdw.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T20:32:00.000Z"
+      }
+    ],
+    "title": "At last minute, McCormick County cancels meeting on data center decisions",
+    "url": "https://www.wrdw.com/2026/12/18/mccormick-county-cancels-special-meeting-key-data-center-votes/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "683f0e4bb6d65259db9da1fc53199da0886c41a223265ca1ec086408c9871994",
+    "published_raw": null,
+    "publisher": "keyt.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T20:32:00.000Z"
+      }
+    ],
+    "title": "SLO Supervisors Hold Special Meeting for Emergency Moratorium on AI Data Centers",
+    "url": "https://keyt.com/news/environment/2026/12/18/slo-supervisors-hold-special-meeting-for-emergency-moratorium-on-ai-data-centers/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "89c7ecbf80d0eed5cfbc34b5224369bbd8a79a7dee3f99350afb201a8f763d48",
+    "published_raw": null,
+    "publisher": "www.expansion.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "es",
+        "seendate": "2026-12-18T20:32:00.000Z"
+      }
+    ],
+    "title": "Barcelona frena los centros de datos y la patronal carga contra la moratoria municipal",
+    "url": "https://www.expansion.com/catalunya/2026/12/18/barcelona-frena-centros-datos-patronal-carga-moratoria-municipal.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "5664bda8e85e91bfaada8c906a3a0482b23c2ca357c15f06953a6d718630891a",
+    "published_raw": null,
+    "publisher": "www.dailycamera.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T20:46:00.000Z"
+      }
+    ],
+    "title": "Floating data center to show how offshore wind could power AI",
+    "url": "https://www.dailycamera.com/2026/12/18/floating-data-centers-offshore-wind/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "d7c58d37f6da42e82fc0a95ef60eaf6104ad10f4d74afdec7b81b35240d61c0d",
+    "published_raw": null,
+    "publisher": "truthout.org",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T20:46:00.000Z"
+      }
+    ],
+    "title": "Big Tech Wants 130 Fracked Gas Plants to Feed AI Data Centers",
+    "url": "https://truthout.org/articles/big-tech-wants-130-fracked-gas-plants-to-feed-ai-data-centers/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "74f99ce567dba7b4e417619ef3dc847d8c1ec4aa62b2d1c583a0735d5116e9ad",
+    "published_raw": null,
+    "publisher": "www.wlrn.org",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T20:46:00.000Z"
+      }
+    ],
+    "title": "Big Palm Beach County data center request denied",
+    "url": "https://www.wlrn.org/government-politics/2026-12-18/big-palm-beach-county-data-center-request-denied"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "5d25d28828749786ab201bd6de985f8825afa86a0ee677894cf6c71d4bbd6471",
+    "published_raw": null,
+    "publisher": "www.publicradiotulsa.org",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T20:47:00.000Z"
+      }
+    ],
+    "title": "Osage principal chief signs data center pause, other bills into law",
+    "url": "https://www.publicradiotulsa.org/local-regional/2026-12-18/osage-principal-chief-signs-data-center-pause-other-bills-into-law"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "3166d7401c34925aa81cb791743dd4512f557b1b22647c21061a8dc145f9c30c",
+    "published_raw": null,
+    "publisher": "www.bemidjipioneer.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T20:47:00.000Z"
+      }
+    ],
+    "title": "Monticello City Council votes to allow hyperscale data center to move forward",
+    "url": "https://www.bemidjipioneer.com/news/minnesota/monticello-city-council-votes-to-allow-hyperscale-data-center-to-move-forward"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "cd559fcf65ab787fe17ab10ac710cb7869013506b011bdf1f05711b9e0c6e61e",
+    "published_raw": null,
+    "publisher": "wrko.iheart.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T21:01:00.000Z"
+      }
+    ],
+    "title": "Data Centers Face Power Cuts To Prevent Blackouts",
+    "url": "https://wrko.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "bb8802a5ec75aed96d92dd44e0231e15bf4435be0ac2e2aa136b5e5f8e2ce903",
+    "published_raw": null,
+    "publisher": "800wvhu.iheart.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T21:01:00.000Z"
+      }
+    ],
+    "title": "Data Centers Face Power Cuts To Prevent Blackouts",
+    "url": "https://800wvhu.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "4d9d66753697a85be3f74fce887b501917fafecef9e98a2e0753ffaf7db8e3c8",
+    "published_raw": null,
+    "publisher": "790waeb.iheart.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T21:01:00.000Z"
+      }
+    ],
+    "title": "Data Centers Face Power Cuts To Prevent Blackouts",
+    "url": "https://790waeb.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "7b74b80efd20f807c68bba884b8114b6d4d2daf6df15eeed331c14b35bb87375",
+    "published_raw": null,
+    "publisher": "wiod.iheart.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T21:01:00.000Z"
+      }
+    ],
+    "title": "Data Centers Face Power Cuts To Prevent Blackouts",
+    "url": "https://wiod.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "5c4953ffb1c627777b93df8f2b029d8a181d6cfee75ea365829ef82ff3dbb29c",
+    "published_raw": null,
+    "publisher": "www.siliconvalley.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T21:01:00.000Z"
+      }
+    ],
+    "title": "Data center proposed on San Jose land once considered for entertainment hub",
+    "url": "https://www.siliconvalley.com/2026/12/17/tech-san-jose-property-data-build-ai-develop-internet-real-estate-jobs/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "60af95678b384436565f8bf2f6ad49eeb11b38ff4cdaa36cd16a14913a6a0f4b",
+    "published_raw": null,
+    "publisher": "www.dailydemocrat.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T21:01:00.000Z"
+      }
+    ],
+    "title": "Floating data center to show how offshore wind could power AI",
+    "url": "https://www.dailydemocrat.com/2026/12/18/floating-data-centers-offshore-wind/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "a2ef7c710c2c8458a8c26bfa260edc952c28ca8cc7e4e09eb0d68749378f8c37",
+    "published_raw": null,
+    "publisher": "949starcountry.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T21:02:00.000Z"
+      }
+    ],
+    "title": "Western Virginia Regional Industrial Facility Authority reaffirms the Wood Haven purchase for potential Google data center",
+    "url": "https://949starcountry.com/2026/12/18/western-virginia-regional-industrial-facility-authority-reaffirms-the-wood-haven-purchase-for-potential-google-data-center/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "3dc53d61c28c068c3ae009fa4a2e86f8aa57e86bc02e35bd4f9068dfc10210cc",
+    "published_raw": null,
+    "publisher": "www.bnnbloomberg.ca",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T21:02:00.000Z"
+      }
+    ],
+    "title": "Micron and Oracle point to strong AI data centre demand",
+    "url": "https://www.bnnbloomberg.ca/investing/market-outlook/2026/12/18/market-outlook-ai-agents-could-drive-a-new-wave-of-hardware-upgrades/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "16af2933f5a3c4a3b2936e5f5f7188143f327b6aea0a3eb340d72442e34b38b9",
+    "published_raw": null,
+    "publisher": "www.fox9.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T21:02:00.000Z"
+      }
+    ],
+    "title": "Monticello data center fight: Council votes 4-1 to move forward with project",
+    "url": "https://www.fox9.com/news/monticello-data-center-fight-council-votes-4-1-move-forward-project-dec-18-2026"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "69a2adb7dd9993453836fd818592bed5050e8c3340820b831d26d85b2516718d",
+    "published_raw": null,
+    "publisher": "www.dglobe.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T21:16:00.000Z"
+      }
+    ],
+    "title": "Monticello City Council votes to allow hyperscale data center to move forward",
+    "url": "https://www.dglobe.com/news/minnesota/monticello-city-council-votes-to-allow-hyperscale-data-center-to-move-forward"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "6b4147306750de86efc86a06e066d17af2e5fbf382f11b7e086036383d91585c",
+    "published_raw": null,
+    "publisher": "wtkg.iheart.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T21:16:00.000Z"
+      }
+    ],
+    "title": "Data Centers Face Power Cuts To Prevent Blackouts",
+    "url": "https://wtkg.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "c3cd993a6f2e4789dc89d5794e3f9e7b4771511cfbeb99946e0891344e64fe40",
+    "published_raw": null,
+    "publisher": "kxic.iheart.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T21:16:00.000Z"
+      }
+    ],
+    "title": "Data Centers Face Power Cuts To Prevent Blackouts | Sports Radio 800 KXIC",
+    "url": "https://kxic.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "fe7e841365a8efeeb3adde8cd4ed779eaed3483d937fcc582c0dd8f8ff4514ed",
+    "published_raw": null,
+    "publisher": "talk1200boston.iheart.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T21:16:00.000Z"
+      }
+    ],
+    "title": "Data Centers Face Power Cuts To Prevent Blackouts",
+    "url": "https://talk1200boston.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "1fb198167ac351627e3a83f06095cb63e9b8e957c9eafb94dbbe8ac986b7901d",
+    "published_raw": null,
+    "publisher": "www.columbian.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T21:16:00.000Z"
+      }
+    ],
+    "title": "Data center tax breaks face repeal as lawmakers cite voter anger",
+    "url": "https://www.columbian.com/news/2026/dec/18/data-center-tax-breaks-face-repeal-as-lawmakers-cite-voter-anger/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "7a7ccfc83923520cf007741fb0b8d8900daded24c6f15db1c0017e357781e68b",
+    "published_raw": null,
+    "publisher": "95wxtk.iheart.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T21:16:00.000Z"
+      }
+    ],
+    "title": "Data Centers Face Power Cuts To Prevent Blackouts",
+    "url": "https://95wxtk.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "d067f1e7e1f9af6c4cc1921350dc9a40a06a727bb593d6434330f0bfc0a66733",
+    "published_raw": null,
+    "publisher": "whnz.iheart.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T21:16:00.000Z"
+      }
+    ],
+    "title": "Data Centers Face Power Cuts To Prevent Blackouts",
+    "url": "https://whnz.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "6a23b7e691b6e1b0723e7c15a8e9e231b7f804280620c81025e06f9936dd96f0",
+    "published_raw": null,
+    "publisher": "www.akronnewsreporter.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T21:16:00.000Z"
+      }
+    ],
+    "title": "Floating data center to show how offshore wind could power AI",
+    "url": "https://www.akronnewsreporter.com/2026/12/18/floating-data-centers-offshore-wind/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "75f1c5009282cbea200f3ef02e899d5a5421b5b76f2614be7c07f9624eb12722",
+    "published_raw": null,
+    "publisher": "wham1180.iheart.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T21:16:00.000Z"
+      }
+    ],
+    "title": "Data Centers Face Power Cuts To Prevent Blackouts",
+    "url": "https://wham1180.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "f151b8d1d2e9aa4a224fc13e3567d1d6f225590c16d37d3961af2550d68d997d",
+    "published_raw": null,
+    "publisher": "wrak.iheart.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T21:16:00.000Z"
+      }
+    ],
+    "title": "Data Centers Face Power Cuts To Prevent Blackouts | News Radio 1400 WRAK",
+    "url": "https://wrak.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "abdb068bb8c73f8db8ce606893d4462d11b35b200d02faddf27defd0a87697df",
+    "published_raw": null,
+    "publisher": "whp580.iheart.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T21:16:00.000Z"
+      }
+    ],
+    "title": "Data Centers Face Power Cuts To Prevent Blackouts",
+    "url": "https://whp580.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "26e7e4d13bdd87ea867858a1b0bc1adfebccbafd90fd87f53c67bb82643dd283",
+    "published_raw": null,
+    "publisher": "www.zawya.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T21:17:00.000Z"
+      }
+    ],
+    "title": "Khazna Data Centers secures $1.3bln in funding for UAE expansion",
+    "url": "https://www.zawya.com/en/business/ai-shaping-digital-future/khazna-data-centers-secures-1.3bln-in-funding-for-uae-expansion-3034432"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "743fb08912c656d5e4f0a9bbff04e7208973f6b786ef4a6432b7c21f3138aa03",
+    "published_raw": null,
+    "publisher": "www.pineandlakes.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T21:17:00.000Z"
+      }
+    ],
+    "title": "Monticello City Council votes to allow hyperscale data center to move forward",
+    "url": "https://www.pineandlakes.com/news/minnesota/monticello-city-council-votes-to-allow-hyperscale-data-center-to-move-forward"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "6048f84e6b9b4bc690c2b9dc7be49f23d09fd025cfa95df7409bac271928b71c",
+    "published_raw": null,
+    "publisher": "www.eastbaytimes.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T21:17:00.000Z"
+      }
+    ],
+    "title": "Taves: Why is San Jose doubling down on data centers? It's desperate for dollars.",
+    "url": "https://www.eastbaytimes.com/2026/12/18/max-taves-san-jose-city-council-economy-data-centers-silicon-valley/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "1ca5cfec6adbf8f77debab3150e7e9051d61de8c5f968528f64bf616f6a0485b",
+    "published_raw": null,
+    "publisher": "1019bigwaax.iheart.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T21:17:00.000Z"
+      }
+    ],
+    "title": "Data Centers Face Power Cuts To Prevent Blackouts | News Radio 101.9 Big WAAX",
+    "url": "https://1019bigwaax.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "5c9a7c983af907ea775d459d3aacbc0b7cfcc7f117697d46b5806b3d06bcf64a",
+    "published_raw": null,
+    "publisher": "www.ocregister.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T21:17:00.000Z"
+      }
+    ],
+    "title": "Floating data center to show how offshore wind could power AI",
+    "url": "https://www.ocregister.com/2026/12/18/floating-data-centers-offshore-wind/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "2711a8ccb8d77e9560ad63493c45c9e0f7cee33e9bfed4dbe55d728ef6d3db72",
+    "published_raw": null,
+    "publisher": "960weli.iheart.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T21:31:00.000Z"
+      }
+    ],
+    "title": "Data Centers Face Power Cuts To Prevent Blackouts",
+    "url": "https://960weli.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "02d65edb8a320983ed2f31a2046d17b79d5f299e70e6bb7429f099e23852c6e4",
+    "published_raw": null,
+    "publisher": "www.wadenapj.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T21:31:00.000Z"
+      }
+    ],
+    "title": "Monticello City Council votes to allow hyperscale data center to move forward",
+    "url": "https://www.wadenapj.com/news/minnesota/monticello-city-council-votes-to-allow-hyperscale-data-center-to-move-forward"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "a1d98cc485abb67bc64bba52b9d518fc4b55fa711123b1ad7724223032ff5f9b",
+    "published_raw": null,
+    "publisher": "wrno.iheart.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T21:31:00.000Z"
+      }
+    ],
+    "title": "Data Centers Face Power Cuts To Prevent Blackouts",
+    "url": "https://wrno.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "9b2909abad7b60c6c00c1e9b89707ff265a9cac95e9b1c7ef7f204aa4be52a46",
+    "published_raw": null,
+    "publisher": "www.parkrapidsenterprise.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T21:31:00.000Z"
+      }
+    ],
+    "title": "Monticello City Council votes to allow hyperscale data center to move forward",
+    "url": "https://www.parkrapidsenterprise.com/news/minnesota/monticello-city-council-votes-to-allow-hyperscale-data-center-to-move-forward"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "fbe47ca7ae5d0a81d35c157df9a19d16a464d61f7247ad85d9df2286cccaec71",
+    "published_raw": null,
+    "publisher": "kfab.iheart.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T21:31:00.000Z"
+      }
+    ],
+    "title": "Data Centers Face Power Cuts To Prevent Blackouts",
+    "url": "https://kfab.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "6f9392c788a9e1f45371c321f98e96b46b5043ff35491dda451765e30e4f4b2f",
+    "published_raw": null,
+    "publisher": "1061fmtalk.iheart.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T21:31:00.000Z"
+      }
+    ],
+    "title": "Data Centers Face Power Cuts To Prevent Blackouts",
+    "url": "https://1061fmtalk.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "ffa0e0dac3acf1652457a4cf465eff4fed3e896f8ea0dd96c8c91385718f6204",
+    "published_raw": null,
+    "publisher": "wtag.iheart.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T21:32:00.000Z"
+      }
+    ],
+    "title": "Data Centers Face Power Cuts To Prevent Blackouts",
+    "url": "https://wtag.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "7d421f0ea3ae9360e14422d85b3b54512a22c7dbaed08cfbf4de893cce95a4b3",
+    "published_raw": null,
+    "publisher": "www.stignacenews.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T21:32:00.000Z"
+      }
+    ],
+    "title": "Proposed Kinross Data Center Brings Further Scrutiny to Rural Eastern Upper Peninsula Communities",
+    "url": "https://www.stignacenews.com/articles/proposed-kinross-data-center-brings-further-scrutiny-to-rural-eastern-upper-peninsula-communities/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "3f220d442798ac66d937ccf7861d8e207c8ed789a4db930652be2bedf5c62519",
+    "published_raw": null,
+    "publisher": "newstalk1090.iheart.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T21:32:00.000Z"
+      }
+    ],
+    "title": "Data Centers Face Power Cuts To Prevent Blackouts | News Talk 1090 WKBZ-AM",
+    "url": "https://newstalk1090.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "4376103144a2e8e160204fb22642aa081371973b219e3d2e8266bcbda32831fe",
+    "published_raw": null,
+    "publisher": "590kqnt.iheart.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T21:32:00.000Z"
+      }
+    ],
+    "title": "Data Centers Face Power Cuts To Prevent Blackouts",
+    "url": "https://590kqnt.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "68f3b10f3d55fce8fe324a0852789312d7e202b7492c70cb2417e382ed37b250",
+    "published_raw": null,
+    "publisher": "wflaorlando.iheart.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T21:46:00.000Z"
+      }
+    ],
+    "title": "Data Centers Face Power Cuts To Prevent Blackouts | Newsradio WFLA Orlando",
+    "url": "https://wflaorlando.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "4a2ad26a4c71b9afc95983f83adb34e75075c33dcb8c7259d3494e56fcad7a69",
+    "published_raw": null,
+    "publisher": "powertalk1360.iheart.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T21:46:00.000Z"
+      }
+    ],
+    "title": "Data Centers Face Power Cuts To Prevent Blackouts",
+    "url": "https://powertalk1360.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "34c2c87ddd5a017afcb27c5def6b22eda21640704208b8c547b360820ad471c0",
+    "published_raw": null,
+    "publisher": "wwnc.iheart.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T21:46:00.000Z"
+      }
+    ],
+    "title": "Data Centers Face Power Cuts To Prevent Blackouts",
+    "url": "https://wwnc.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "d38d25c2ade15c00f9cdc9a9bc32ef281403ad90eca9344521844d44052aea65",
+    "published_raw": null,
+    "publisher": "powertalk1460.iheart.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T21:47:00.000Z"
+      }
+    ],
+    "title": "Data Centers Face Power Cuts To Prevent Blackouts | PowerTalk 1460 AM & 101.1 FM",
+    "url": "https://powertalk1460.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "61163845bb0eb2f0c5ac7b7babba60e06cf4bdedb3aa83885c483dbf03b8d340",
+    "published_raw": null,
+    "publisher": "www.wamc.org",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T21:47:00.000Z"
+      }
+    ],
+    "title": "Town of Plattsburgh considers moratorium on data centers",
+    "url": "https://www.wamc.org/news/2026-12-18/town-of-plattsburgh-considers-moratorium-on-data-centers"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "730fd4246563270968f416c7947adff10a60d5f69f0c8e6efba96808804250a8",
+    "published_raw": null,
+    "publisher": "600kcol.iheart.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T21:47:00.000Z"
+      }
+    ],
+    "title": "Data Centers Face Power Cuts To Prevent Blackouts",
+    "url": "https://600kcol.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "beea072ac0e305a0fae541c94dd37108d4aa82961cd0d5034756f4eef2235a91",
+    "published_raw": null,
+    "publisher": "kfgo.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T22:01:00.000Z"
+      }
+    ],
+    "title": "North Dakota approves battery storage, wind farm, grid upgrade for data center",
+    "url": "https://kfgo.com/2026/12/18/north-dakota-approves-battery-storage-wind-farm-grid-upgrade-for-data-center/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "0e2f223fabe86328a48bedd46f7e2823a92b16868e3c0cca90e55a8b643aeb6e",
+    "published_raw": null,
+    "publisher": "www.wsbradio.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T22:01:00.000Z"
+      }
+    ],
+    "title": "Georgia Power customers could see lower bills as data centers take on more fuel costs",
+    "url": "https://www.wsbradio.com/news/local/georgia-power-customers-could-see-lower-bills-data-centers-take-more-fuel-costs/RUUGIBF75BFQVFM7R4CO2RP55E/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "aad00b6cb6eb4253039b18c8c84bb0edb77bd28e9ef92081e9a52f9dc3484505",
+    "published_raw": null,
+    "publisher": "veropatriot.iheart.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T22:01:00.000Z"
+      }
+    ],
+    "title": "Data Centers Face Power Cuts To Prevent Blackouts",
+    "url": "https://veropatriot.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "5468cb6ef35b7d174c7b7ef234184a9d90bdc51e64c5a430402e95d4bc7f5fd6",
+    "published_raw": null,
+    "publisher": "tribune.com.pk",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T22:02:00.000Z"
+      }
+    ],
+    "title": "Brazil's data centers face $15 billion in lost investments over tax incentive delays",
+    "url": "https://tribune.com.pk/story/2646255/brazils-data-centers-face-15-billion-in-lost-investments-over-tax-incentive-delays"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "3ab024172644d3d8bff0fdbce330158dcc5f0849a5864d429b913402ae6a8c64",
+    "published_raw": null,
+    "publisher": "www.dl-online.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T22:02:00.000Z"
+      }
+    ],
+    "title": "Monticello City Council votes to allow hyperscale data center to move forward",
+    "url": "https://www.dl-online.com/news/minnesota/monticello-city-council-votes-to-allow-hyperscale-data-center-to-move-forward"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "166ec86a6bb3629f4f7c70c0ef78b745e44d6ecd62e986d44a5b10c8cbff5c7e",
+    "published_raw": null,
+    "publisher": "kprcradio.iheart.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T22:02:00.000Z"
+      }
+    ],
+    "title": "Data Centers Face Power Cuts To Prevent Blackouts",
+    "url": "https://kprcradio.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "4c1de4c8d3ac3e26b1f78667e6635b8187dcf810b661fc5d05e3beddb426e749",
+    "published_raw": null,
+    "publisher": "newstalk1230.iheart.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T22:02:00.000Z"
+      }
+    ],
+    "title": "Data Centers Face Power Cuts To Prevent Blackouts",
+    "url": "https://newstalk1230.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "fa5b2b224f4459cc47737f96a4a0ba09cb36b70b874421f88f675d6e52e89afd",
+    "published_raw": null,
+    "publisher": "www.perhamfocus.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T22:16:00.000Z"
+      }
+    ],
+    "title": "Monticello City Council votes to allow hyperscale data center to move forward",
+    "url": "https://www.perhamfocus.com/news/minnesota/monticello-city-council-votes-to-allow-hyperscale-data-center-to-move-forward"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "a996df2b937fc03c73255b7884e316b06981637e3e2685253c90bab0d926cabd",
+    "published_raw": null,
+    "publisher": "kwhn.iheart.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T22:16:00.000Z"
+      }
+    ],
+    "title": "Data Centers Face Power Cuts To Prevent Blackouts",
+    "url": "https://kwhn.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "a55f1f78fb8e44ccd0ba3585a981fbc5f88b2925ac0ee39986d477fdfbc3dc43",
+    "published_raw": null,
+    "publisher": "www.duluthnewstribune.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T22:16:00.000Z"
+      }
+    ],
+    "title": "Monticello City Council votes to allow hyperscale data center to move forward",
+    "url": "https://www.duluthnewstribune.com/news/minnesota/monticello-city-council-votes-to-allow-hyperscale-data-center-to-move-forward"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "55e364dbfdc5ce4baefa4ba5ba6d86237d76fdf13d2271cc048a79da65ad4f5c",
+    "published_raw": null,
+    "publisher": "klvi.iheart.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T22:16:00.000Z"
+      }
+    ],
+    "title": "Data Centers Face Power Cuts To Prevent Blackouts",
+    "url": "https://klvi.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "970f2dea89eb550091c0bb5e600a4e568f85624e26c810f389938fb88cb39f8c",
+    "published_raw": null,
+    "publisher": "wccfradio.iheart.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T22:16:00.000Z"
+      }
+    ],
+    "title": "Data Centers Face Power Cuts To Prevent Blackouts",
+    "url": "https://wccfradio.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "902237a2522fafc50c2829f684c033892b5392d13a89c30447c3f2dd0c91de53",
+    "published_raw": null,
+    "publisher": "kfyr.iheart.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T22:16:00.000Z"
+      }
+    ],
+    "title": "Data Centers Face Power Cuts To Prevent Blackouts | KFYR 550 AM / 99.7 FM",
+    "url": "https://kfyr.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "b04bc7c6f09ba6250f7ee5d0d93fbbaa170d8ddf003c26489ac489c3146b8e72",
+    "published_raw": null,
+    "publisher": "wilm.iheart.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T22:16:00.000Z"
+      }
+    ],
+    "title": "Data Centers Face Power Cuts To Prevent Blackouts | News Radio 1450 WILM",
+    "url": "https://wilm.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "3a31924e44872427f03ed95e9beabe21d1f9859c5ed1de676da07054ae6210b6",
+    "published_raw": null,
+    "publisher": "newsradio540.iheart.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T22:16:00.000Z"
+      }
+    ],
+    "title": "Data Centers Face Power Cuts To Prevent Blackouts",
+    "url": "https://newsradio540.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "d921d4fc1b23dfdbe6dda9e7ceebcfe69bd7c3731210cf70094f420ff8b16b82",
+    "published_raw": null,
+    "publisher": "datacenter.news",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T22:16:00.000Z"
+      }
+    ],
+    "title": "Data centre operators race ahead of monitoring systems",
+    "url": "https://datacenter.news/story/data-centre-operators-race-ahead-of-monitoring-systems"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "f0e73fff3d6050fd5df212f4f3678d490bcbc41059f05575beb95e9b2a63a819",
+    "published_raw": null,
+    "publisher": "www.echopress.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T22:16:00.000Z"
+      }
+    ],
+    "title": "Monticello City Council votes to allow hyperscale data center to move forward",
+    "url": "https://www.echopress.com/news/minnesota/monticello-city-council-votes-to-allow-hyperscale-data-center-to-move-forward"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "0c3c3122086e03902101157c85266d11b50928610457f44f43e8ed68285a15ed",
+    "published_raw": null,
+    "publisher": "khvhradio.iheart.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T22:16:00.000Z"
+      }
+    ],
+    "title": "Data Centers Face Power Cuts To Prevent Blackouts",
+    "url": "https://khvhradio.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "3d19b90a855616e5a3da143dcb47538e3de885e6313839d73cb10de7381dfd2b",
+    "published_raw": null,
+    "publisher": "hallelujah955.iheart.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T22:16:00.000Z"
+      }
+    ],
+    "title": "Data Centers Face Power Cuts To Prevent Blackouts",
+    "url": "https://hallelujah955.iheart.com/content/2026-12-18-data-centers-face-power-cuts-to-prevent-blackouts/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "cd86ba996991f4abba8a5f0faeb9518f82fa3c7093d7a5cfbd4d039525eafad3",
+    "published_raw": null,
+    "publisher": "pasoroblesdailynews.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-18T22:16:00.000Z"
+      }
+    ],
+    "title": "Supervisors fail to pass temporary ban on data centers",
+    "url": "https://pasoroblesdailynews.com/supervisors-fail-to-pass-temporary-ban-on-data-centers/228975/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "2be3489fb8938b1ebb9b6b8ca7cd52874cb8d1cfcb931813f502c0ca64578ed3",
+    "published_raw": null,
+    "publisher": "g1.globo.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "pt",
+        "seendate": "2026-12-18T22:16:00.000Z"
+      }
+    ],
+    "title": "Demora na regulamentação do Redata ameaça US$ 15 bilhões em investimentos em data centers no Brasil",
+    "url": "https://g1.globo.com/tecnologia/noticia/2026/12/18/demora-na-regulamentacao-do-redata-ameaca-us-15-bilhoes-em-investimentos-em-data-centers-no-brasil.ghtml"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "4476eec6b8929c3e27f9086cf7afd853bf9bc5888fd4b74093483981cb87c55e",
+    "published_raw": "Fri, 18 Dec 2026 19:00:00 GMT",
+    "publisher": "Nevada Appeal",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "eBay plans Carson City data center; construction to start early 2027 - Nevada Appeal",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWm1TX25YcGtPRUJ5OWpnYjZSV240dVY4VWlxalF0MkZ4MGpqZjBHTm9lSnRrSGpvRW5zLWdOMkVfOFR0cVhfRDNIRUoxNWROTzZubHlXeXlQOUhZZm1rUzBudExaMUx0c3pqbU92RmVNS0x4dzlUSG1aTl9UNFB0TlhqaUIwc1RGRHRVM1NiMHhwanN5NDNzMl9fcl9ILV8yZ1FYOWJUNjllMktFSlVuOVF4Qmk"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "2bdefbc72081c66e6e510b144e87a5d334a7375400740dc4e2249ca07375f72d",
+    "published_raw": "Fri, 18 Dec 2026 21:16:17 GMT",
+    "publisher": "Oil City News",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Wyoming approves state land leases for Google and Tallgrass data center campus, closing 1,700 acres to public - Oil City News",
+    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbXd2dkVQX3JQM2FUT0JaUkIwRi1uWkNKcHJkVG9WemNpWnM1dUU2R2ZWcW8wT1F5dTRONjZqY3ctZmJMX2dQLUdGdTlLclZYWms5S2U5ZnpfMlVybkNsdTNBWFBrSm1sdVA4Yi0wVjRERktfMFZSbkJaTDc3ZS1ybVVPcTE1RmNrSmo3ZTlrUEdBV0JfSWJkTnd2eUpHZEUyTllLNkZoelA0YmtNb1hsME9Tdy1sMUJtYnRid3NjZkI5Q0t4V3JyQWtQZG5pU2kweHYyUU9FLVgtQ1prZ29yYzlDcEllMlFNNFpKSHdR"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "9c4a29b34563080a23877edf58127fa5b41183eec0aef0bab5913ab6ae47edc6",
+    "published_raw": "Sun, 13 Dec 2026 22:41:32 GMT",
+    "publisher": "Axios",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Unions warn Dems weighing 2028 campaigns: Don't ban data centers - Axios",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE83ZUlFX0wwOWZteU5wNy1rUnZQSDNucURMdnhkdXFYQlpvT005YkZlRkxlWUlsN3JpSzYyZjIxTkxlbTVnX3RDTjY4b2xlcjVINGhTU0tfd0ZudUlUX0hWTVd1U28tcW04TjFjbzlKbw"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "f9eb4fe88219c542ebbcebeae1873722ee5d27ca3c42407e692ed78fd4997ad3",
+    "published_raw": "Mon, 14 Dec 2026 11:13:07 GMT",
+    "publisher": "Dallas News",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Wait, this is a data center? Dallas building inspired by Crystal Palace is a powerhouse - Dallas News",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSnpQaDNhTlJXb1dmZW1lc2xPbl9sTUVJcHZXTWxDLU9EVTBXaG5zZVdHOTZPcTVCUk81SmZXYjZFNllsc3IxZjdfNTkyaTZVcFZnNEY4QnRXeXJwaUVJeERFcXBoQmZsZDhyUDlTWnRYVHcxWFJvWmxFaFdNaUNfSmljdktIM0JEYUJERmxjVUppT2ljb055bFVjYjlkQk12ekE"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "69a579774b827fe72704d4e1308598dbdc0b726f0166918a083b671745047047",
+    "published_raw": "Fri, 18 Dec 2026 19:42:35 GMT",
+    "publisher": "Hart Energy",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "South Korea Deepens its Bet on Texas Natural Gas With $7.6B Power Investment - Hart Energy",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOclFDdXhfN2hFOS1meHo2RjBHcFhjdHlCNjdWem5aTlV5cmZ1N2sxY3VleWI5RVhpb3hEZjBxYjROblc2WldrNDJLUnNQeDVqV3JObUtsQ3VObF93UFRpSUNRUUVxNFNVQ3RjRUtHa1dsLXFSN0ZNSWpQcWx6NUdtcWhabzhXa0xMNXRHelNPVUJnRzN5ckE"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "7b57bd02d075d2ebcd1d06bea808b663b71c65a7f521b488b3e55131000603ce",
+    "published_raw": "Fri, 18 Dec 2026 17:12:00 GMT",
+    "publisher": "TradingView",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "3 Data Center REITs to Watch for AI Demand and Funding Risks in 2027 - TradingView",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM1FaSldBa1Q4d3FaTFMzZGNPNTNkN1dHRVNaX3pmY09yUW4ya2k3N0c2amVPQ2FPcjYzS245NkV4Nm9rOVVnNTZ1YmRUNnhrZWFCdUtsX2ZRSmhiWTlhT0FTQkdyWUYwQlNBZ2traDFZM19hWjZmSmdMbnVvWEg4cnItc3hwaXNlUGtKMzluekQ3djMzYmk2QUN0dnRnUThKVzlSVnV2clQ5Wk9qYnJUYl9lRGlGTDl5d21LZnJUYkpzdw"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "0aeb44d63aacf4337592c66cb5dba1ad4dbdc10c377f343c8bc00b01565fa81f",
+    "published_raw": "Fri, 18 Dec 2026 21:31:16 GMT",
+    "publisher": "TradingView",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Hyperscale Data Gets Permit for 20-MW AI Data Center; Declares Preferred Dividends - TradingView",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQdjhreU5uWjR3eVVXQUtHdlpibnRFcEZSUkE0R0ZBYTA1QnRzd0tabGxEU2FqU3kzTWlVM3VDRXZzMWc0eDJHRm0zcnNvUEhrTWs3U1pjQ1J3cXA2dGFnYjBpLWFIbGdCOGFXUjZhNENfMkY4cmxfV0NUS0F5YS1ob004b0Q0X0dYdVU2OE8zZ05BQ045em1NYzZRSlotVDNRRkk0a1VUYVcxbGpyZ1pKYzlSTHhnbDlEWlQzbnJUdHBSUjMtRV90LVFtVS1NLURCYTZqdGZ4SnhnM1U"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "c8a4c2b6c66e4f4a32557bb1a1cce0bea5225b07a462479ba03cc511a40aa08f",
+    "published_raw": "Fri, 18 Dec 2026 20:08:01 GMT",
+    "publisher": "Yahoo Finance",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Texas Plans to Delay Data Center Reviews. IREN’s 2GW Sweetwater Hub Is “Considered Baseload” - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZS1KTkFhUDhKcGs2NjlDbzMwU1pzbzZ2Y0pfSTdDNWJiLW5sbXNZMnpZRDk2RjlqTTh4cHF0TlFuTFVwVVVQOFNaaWRUeklkR2RWTEg3UC1rMmptOHR5WDdoX3YtZXdidGQwb204ZWlJaXNPdjNiZ3RYVzlMR2ZIWGxDcHJfdmdvblFYSDJGZw"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "a571ded58eb7898ef78249ba5e25510a5944542570d01416d67c0c4493764dfa",
+    "published_raw": "Thu, 17 Dec 2026 04:23:23 GMT",
+    "publisher": "KMYU",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "West Valley City neighbors appeal approval of proposed data center - KMYU",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN0xnc3ozbzZwSFprVllOUjE4RDUxM1MxVjhGWk5UY0NuU1FBZ0o3RjkyMmllc1EwRkJaMk15clMwVEVWTk1rZ0IwbW1iM0RvTGNHeXlxZnBVUk9OWmVHblJKN3N2UUI2bzJBdDNpbExzUkZRbXc4S21vZ2lDVTVwbFVuRUZHOW5XWFdIMlhSd3FSZExKQkhmOQ"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "25dbd4f106d0d57314b231b6ef7099c499617982b867bb4b026056be0ec9c09c",
+    "published_raw": "Fri, 18 Dec 2026 19:00:31 GMT",
+    "publisher": "Williston Herald",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Planning & Zoning Commission recommends data center expansion 4-1 - Williston Herald",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaEJSZUx3NnJMMDVNV0tNMWdwQmNrN2tqbXZJMHNzaENMel9qZ19CYjZhZ1dzamVvbWduM1BuZnhVdHEwUmZHSnNfaFZVN2ZRd0NmbVEteVRVTk93eXN4QnZOd2VJNWEzNWdyajNoR2RkdlpZRHM1WUpGY0ZJWnh6VVA2TnhxVHQ5dmtsNV9DRllZMVJ2cXhaLUx2WTQydEJZbXZlUl96dGludw"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "bfc413faf4c61762a8ca705c836fbb0059789690073f9a5687a3d98a20c7a825",
+    "published_raw": "Fri, 18 Dec 2026 19:07:12 GMT",
+    "publisher": "The Reminder",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Land court pauses Servistar permit appeal for Westfield data center - The Reminder",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNjNxS1UzazE1LUlISWI4VTRkX21nY2stRDAxSi1LbE1QcTk5dW1kcURucXhEbHlPX1R3YkdldmdBVjB4OG5mTEVrRUNxbHFoelpieE52Qjh5S0R1VG9FZDM1NHpobG1oOWxVYXJRaG5JWF9OLWlJTVRJNUQ4Q09LeTFoaXNDTDBLTnFJdzVraG5TVVFFTlhFYUtHSUNHMWxxY29wU3FR"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "83fa234b150abd53d3becac3384ae2c73bf949f6580bb2c03c2a96e76d3c9a20",
+    "published_raw": "Fri, 18 Dec 2026 18:01:00 GMT",
+    "publisher": "TradingView",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Hyperscale Data's Alliance Cloud Services Receives City Approval to Complete Its Dowagiac, Michigan AI Data Center - TradingView",
+    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOaDFTU1AzaEVYY2ZtM1ltSEc3VDNYSkxuMzNlM3NfaXhBT3ZYUlhMMXNHMm5ieXp0c3JuQlI4M1FGX3pib053SkRNOE1aQXI5SmVqYmxsc21zX2lTMmkzcmphaDJxRFdTTFQxU0ZjanNGc1lIdF9ZYzBpRUlLTUYxTDR3ZTRvY3JxQzI4bXpHTUFiWldQLWhLN2Q4Unc3Wi1TX3VSWnVZZ0xEbXNTQm1pbTQ0MHJ6bEt5R1o1dGlnVHlBNmN3TTZ4Y3gzdTFpaVZ4YXJEOGYxcnkxSXhXV25oLVNvRnBYSmpUR24xTGhFcGdpN01mZWo0OUdtUnlENFF6Q2NKMA"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "34eba4cd7c258e189ea99959f9e80b132589c957fc10d230b260b5883aba741c",
+    "published_raw": "Sun, 13 Dec 2026 09:31:32 GMT",
+    "publisher": "The Herald",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "I went inside a Scottish data centre to discover what the AI boom really means - The Herald",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQc2ZRckIzRHQ2UUNKdk1SYjhNOWZvVWNBVTZHWlhoVF9XajU1Yk1GNjdRd2g1NXdOYmFXdlJSQms0Nk9XZUlNUnZlbk15QVFiTS1KZ1ZPbUhkQ0RtZ2Z2MTYtOEdrVjNRSGdCb1lXVHpZbi1oSm5GTE9hS0gxbW9rMzJKUFlXWHh5X0toZ0NTeF9sT0lhUHA3MWRZZFkyLXJDazdqZzlB"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "2e1f44b2bbcc010f612488966f76bc5dde81bc54469f50aba8fde21424ad4712",
+    "published_raw": "Fri, 18 Dec 2026 09:40:52 GMT",
+    "publisher": "Reuters",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Japan unveils data centre action plan, activists stress follow-through - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYy1KektzQjEwSklFWVlCczE1dTNySDU4VVd0cEw0czhreU41eFlkLUhYZmwtOGlOSTJjYk9pNFlTMFRZSGk2S1JWd0RlTk11dTlWVXNnZnprMUh5TFFEYjlaNjh0V1VyZHFvckFPUDZwQWFDOTgwMEpEX3g3NWowOVMxT2kyOEl6ZDB2RGYtUU1TajBlNUYtZDlYNnBtelhnbFlSV0NtV2VoQjUzNFhTVWpGTHFIUjg"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "0f9309379449d0f677f7167a257a5216e9591b0713090a8bedd8e5d5859d7266",
+    "published_raw": "Fri, 18 Dec 2026 16:00:04 GMT",
+    "publisher": "BNN Bloomberg",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Floating data centre will operate off Norway to show how offshore wind could power AI - BNN Bloomberg",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNU3cwaER0SHd1M1VSYVJXQzZyOWhzM1NfNnRocnVTcUJSbzJsMjdnVHhwX21XSld4ajdRQkJNcUFCRHpnYjFzMV9kUTNVb051Y1E2QUt4RVhUal85b1NwMEIwZlFnV0ZFeG01Z1ZSSFE1U0VFQ2pHSHFnY1REZjl0ZFM0NTAxeWRjQkNtODhWUlcxQllRWUo4enRqMjRHbFdrR1NuTngzWUZLM3UySzRjZGlnaVFha3JwbHp3S0FwdUdfeVFkQV9FTWtnT2pXc2ZlUVdlajF2OE1JaTVFT1dIaWc3dG5JeDRQVEpxR3czcw"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-18T22:45:06+00:00",
+    "id": "c3661843753b2161ffbc910bf29d4fba8ab67c4430cf61e3469d15ebf5d3df55",
+    "published_raw": "Fri, 18 Dec 2026 18:10:01 GMT",
+    "publisher": "ET EnergyWorld",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Power Grid inaugurates ₹440 crore data centre in Haryana, starts with 250 racks - ET EnergyWorld",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOQUVGODhDenV3Sy03TzRlQUJUWmtVaWszZFBBME9TRjdFdlEzTEFVWk15S1l0S0twcFNxaVN0RG5teDY5Zk1LdjR4QnA0cWZmVjBSVmthYVoxUTBLV0xSaWROREVoS3dTOUctS0lwQUNlZXg4ZmxIV2lHejRuZTk1ZXlhN25qU28yV1BlaE5PV01Mc3FLMlVYSFI1Tmw4RzlMVXNETVBZcEVRbUFiLVVaSzlmZUY1QUxNMEhPanBZZ1pTVURLcW53WGk0SF8wZFBMY3FvRjdZN201Z9IB3wFBVV95cUxQQVpPd2owaVRKS3NCX0xpR1NjYWE5VHpMX0ZfSTl3R1JZMk93eEhteC1xcUhzdlR3djNwQjN3QmZPekswSE9rcFRTNXRjUnBhOVRXcm1DSTI5dVFMaEpINVJSRlJ4Rkh3cmo4Mmd2MHI0UTc2SjFBamJjVXljMUEtM2QwSTVkWE1GaW0wcmlBNmw2OFFRM3N6RHc2ZDBUNjV1aTFlRUVxVHNrTDRPZjNqZTMxV3ZIRTR3M3BMVnZEV1RkNmpDSkJaX2JMMEoweFRzSnQ0eGF6TndtWFNWZGZB"
   }
 ]
