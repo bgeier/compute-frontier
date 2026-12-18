@@ -7,7 +7,7 @@ on one globe, gives each a dossier with sources, and refreshes itself every week
 of what moved since the last run.
 
 Status: early. The static site is ready to deploy on GitHub Pages at
-`https://bgeier.github.io/compute-frontier/` once the first data refresh has run (see
+[`https://bgeier.github.io/compute-frontier/`](https://bgeier.github.io/compute-frontier/) once the first data refresh has run (see
 [Publishing](#publishing)). The plan is in [docs/PLAN-public.md](docs/PLAN-public.md).
 
 ## What's on the map
