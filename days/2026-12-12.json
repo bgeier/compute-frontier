@@ -1645,6 +1645,10 @@
       {
         "id": "google-financing",
         "kind": "rss"
+      },
+      {
+        "id": "google-campus",
+        "kind": "rss"
       }
     ],
     "title": "Dell shares slide as Nscale financing woes put AI data center project on hold - Reuters",
