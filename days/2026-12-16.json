@@ -2522,6 +2522,10 @@
       {
         "id": "google-financing",
         "kind": "rss"
+      },
+      {
+        "id": "google-campus",
+        "kind": "rss"
       }
     ],
     "title": "Anthropic Offers Rare Interest-Cost Subsidy for Data Center Debt - Bloomberg",
