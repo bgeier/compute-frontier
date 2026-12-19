@@ -6,7 +6,7 @@
  *
  * Site names, tags and links come from public sources: render them as text, never as HTML.
  */
-import { Fragment, useEffect, useMemo, useRef, useState, type CSSProperties } from 'react';
+import { Fragment, useEffect, useMemo, useRef, useState, type CSSProperties, type KeyboardEvent as ReactKeyboardEvent } from 'react';
 import 'maplibre-gl/dist/maplibre-gl.css';
 
 // Data files sit next to the page, under the base path (ATLAS_BASE, default /compute-frontier/).
@@ -19,6 +19,8 @@ const sitePath = (id: string) => {
 };
 const DOSSIER_PREFIXES = ['epoch:', 'planned:', 'underwater:'];
 const BASE = import.meta.env.BASE_URL;
+// Fine print on the dark panels: about 6:1 contrast, above WCAG AA's 4.5:1 (#6b7280 was about 4:1; issue #77).
+const MUTED = '#8b93a1';
 const hasPage = (id: string) => DOSSIER_PREFIXES.some((x) => id.startsWith(x));
 /**
  * A site's URL. Sites with dossiers have a prerendered page (scripts/prerender.mjs, same
@@ -100,7 +102,7 @@ function FromOrbit({ id, name }: { id: string; name: string }) {
       <span style={{ ...pill, top: 6, left: 6, fontWeight: 700 }}>{y}{partial ? ' (season so far)' : ''}</span>
       <div style={{ ...pill, bottom: 6, left: 6, width: `${100 / CHIP_KM}%`, padding: '2px 0 1px', textAlign: 'center' }}>
         <div style={{ borderBottom: '2px solid #e6e9ef', borderLeft: '2px solid #e6e9ef', borderRight: '2px solid #e6e9ef', height: 4 }} />
-        <span style={{ fontSize: 10 }}>1 km</span>
+        <span style={{ fontSize: 11 }}>1 km</span>
       </div>
     </div>
     {idx.ys.length > 1 && (
@@ -111,7 +113,7 @@ function FromOrbit({ id, name }: { id: string; name: string }) {
           onChange={(ev) => { setPlaying(false); setI(+ev.target.value); }} style={{ flex: 1, accentColor: '#4fb3ff' }} />
         <span style={{ fontSize: 11, color: '#9aa4b2' }}>{idx.ys[idx.ys.length - 1]}</span>
       </div>)}
-    <div style={{ fontSize: 10, color: '#6b7280', marginTop: 6, lineHeight: 1.5 }}>
+    <div style={{ fontSize: 11, color: MUTED, marginTop: 6, lineHeight: 1.5 }}>
       Median of {e.clear_scenes} cloud-free Sentinel-2 scene{e.clear_scenes === 1 ? '' : 's'}
       {dates.length ? ` from ${dates[0]} to ${dates[dates.length - 1]}` : ''}, June to September; {CHIP_KM} km across, 10 m pixels,
       centred on Epoch's map point, one colour stretch for every year so they compare.
@@ -167,7 +169,7 @@ const STRESS_COLOR = (label?: string) => !label ? '#9aa4b2' : /extremely/i.test(
 function Surroundings({ s }: { s: any }) {
   const sur = s.surroundings || {};
   const h3 = (t: string) => <h3 style={{ fontSize: 13, fontWeight: 600, margin: '14px 0 6px' }}>{t}</h3>;
-  const note = (t: any) => <p style={{ fontSize: 10, color: '#6b7280', marginTop: 4 }}>{t}</p>;
+  const note = (t: any) => <p style={{ fontSize: 11, color: MUTED, marginTop: 4 }}>{t}</p>;
   const row = (k: string, v: any) => (<div style={{ display: 'flex', gap: 8, fontSize: 12, padding: '2px 0' }}>
     <span style={{ color: '#9aa4b2', minWidth: 110 }}>{k}</span><span>{v}</span></div>);
   const past = (s.timeline || []).filter((t: any) => t.date && t.date <= new Date().toISOString().slice(0, 10) && t.water_mgd != null);
@@ -193,7 +195,7 @@ function Surroundings({ s }: { s: any }) {
           {air.facilities.map((f: any, i: number) => (
             <div key={i} style={{ padding: '4px 0', borderBottom: '1px solid #1c2029' }}>
               <div style={{ display: 'flex', gap: 6, alignItems: 'baseline' }}>
-                {f.flag && <span style={{ fontSize: 10, padding: '0 5px', borderRadius: 3, color: '#000',
+                {f.flag && <span style={{ fontSize: 11, padding: '0 5px', borderRadius: 3, color: '#000',
                   background: f.flag === 'data center' ? '#f5b83d' : '#ff7a59' }}>{f.flag}</span>}
                 {/^\d+$/.test(f.registry_id || '')
                   ? <a href={`https://echo.epa.gov/detailed-facility-report?fid=${f.registry_id}`} target="_blank"
@@ -215,7 +217,7 @@ function Surroundings({ s }: { s: any }) {
       {s.country === 'United States' ? 'Loading, or outside the product’s coverage.' : 'Only available for the continental US.'}</p>}
     {yrs.length > 0 && (<>
       <No2Chart years={yrs} />
-      <div style={{ fontSize: 10, color: '#9aa4b2', display: 'flex', gap: 12 }}>
+      <div style={{ fontSize: 11, color: '#9aa4b2', display: 'flex', gap: 12 }}>
         <span><span style={{ color: '#ff7a59' }}>━</span> within 3 km</span>
         <span><span style={{ color: '#9aa4b2' }}>╌</span> 15–30 km ring</span>
       </div>
@@ -279,7 +281,7 @@ function FuelMix({ mix: raw }: { mix: Record<string, number> }) {
     mix[k] = (mix[k] || 0) + mw;
   }
   const total = Object.values(mix).reduce((a, b) => a + b, 0);
-  if (!total) return <span style={{ color: '#6b7280' }}>none</span>;
+  if (!total) return <span style={{ color: MUTED }}>none</span>;
   return (<span>{Object.entries(mix).filter(([, mw]) => mw >= 1).map(([f, mw], i) => (
     <span key={f}>{i > 0 && ' · '}<span style={{ color: FUEL_COLOR(f) }}>●</span> {FUEL_LABEL(f)} {fmt(mw)} MW</span>))}</span>);
 }
@@ -305,7 +307,7 @@ function PowerNearby({ p }: { p: any }) {
             {x.planned_mw ? `, ${fmt(x.planned_mw)} MW planned` : ''}</span>
           {x.dedicated
             ? <div style={{ fontSize: 11, color: '#f5b83d' }}>Possibly built for the campus: {x.reason}</div>
-            : <div style={{ fontSize: 11, color: '#6b7280' }}>Predates the campus; likely sells into the regional grid</div>}
+            : <div style={{ fontSize: 11, color: MUTED }}>Predates the campus; likely sells into the regional grid</div>}
         </li>)}
       </ul></>)}
     {p.plants_10km?.length > 0 && (<details style={{ fontSize: 12, marginTop: 4 }}>
@@ -321,7 +323,7 @@ function PowerNearby({ p }: { p: any }) {
         <thead><tr style={{ color: '#9aa4b2', textAlign: 'left' }}><th>Plant</th><th>Fuel</th><th>km</th><th>MW</th><th>Year</th></tr></thead>
         <tbody>{p.planned.map((x: any, i: number) => (<tr key={i} title={x.status}><td>{x.plant}</td><td>{FUEL_LABEL(x.fuel)}</td><td>{x.km}</td><td>{fmt(x.mw)}</td><td>{x.year}</td></tr>))}</tbody>
       </table></details>)}
-    <p style={{ fontSize: 10, color: '#6b7280', marginTop: 4 }}>
+    <p style={{ fontSize: 11, color: MUTED, marginTop: 4 }}>
       US Energy Information Administration, EIA-860M ({p.file?.replace(/_generator(\d{4})\.xlsx$/, ' $1').replace(/^./, (c: string) => c.toUpperCase())}): generators of 1 MW or more.
       Distance from the campus point. A large campus draws from the regional grid, so generation nearby is context, not its supply;
       adjacent plants mostly predate the campus. "Possibly built for the campus" is a timing and name match, not a contract. On-site turbines that aren't registered with EIA don't appear.
@@ -392,7 +394,7 @@ function Dossier({ id, feature, onClose }: { id: string; feature?: Feature; onCl
           <ul style={{ fontSize: 11, paddingLeft: 16, listStyle: 'disc', marginTop: 4 }}>
             {s.osm_parts.map((x: any) => (<li key={x.id}>
               <a href={`https://www.openstreetmap.org/${x.id.replace(/^osm:/, '')}`} target="_blank" rel="noopener noreferrer" style={{ color: '#4fb3ff' }}>{x.name}</a>
-              <span style={{ color: '#6b7280' }}>{x.operator ? ` · ${x.operator}` : ''} · {x.km} km</span></li>))}
+              <span style={{ color: MUTED }}>{x.operator ? ` · ${x.operator}` : ''} · {x.km} km</span></li>))}
           </ul>
         </details>)}
         {s.source === 'underwater' && (<>
@@ -411,14 +413,14 @@ function Dossier({ id, feature, onClose }: { id: string; feature?: Feature; onCl
         {s.part_of && row('Part of', s.part_of.replace(/^epoch:/, '') + ' (Epoch AI campus)')}
         {s.reported_users?.length > 0 && (<>
           <h3 style={{ fontSize: 13, fontWeight: 600, margin: '14px 0 2px' }}>Reported users</h3>
-          <div style={{ fontSize: 10, color: '#6b7280', marginBottom: 6 }}>Not in Epoch's data: researched by Compute Frontier from the sources linked.</div>
+          <div style={{ fontSize: 11, color: MUTED, marginBottom: 6 }}>Not in Epoch's data: researched by Compute Frontier from the sources linked.</div>
           {s.reported_users.map((r: any, i: number) => (
             <div key={i} style={{ fontSize: 12, padding: '6px 0', borderTop: '1px solid #1c212c' }}>
               <div style={{ display: 'flex', gap: 6, alignItems: 'baseline', flexWrap: 'wrap' }}>
                 <span style={{ fontWeight: 600 }}>{r.company}</span>
-                <span style={{ fontSize: 10, color: EVIDENCE_COLOR[r.evidence] || '#9aa4b2', border: '1px solid currentColor', borderRadius: 3, padding: '0 4px' }}>{r.evidence}</span>
-                {r.disputed && <span style={{ fontSize: 10, color: '#ff7a59', border: '1px solid currentColor', borderRadius: 3, padding: '0 4px' }}>denied by the operator</span>}
-                <span style={{ fontSize: 10, color: '#6b7280', marginLeft: 'auto' }}>{r.role}{r.as_of ? `, as of ${r.as_of}` : ''}</span>
+                <span style={{ fontSize: 11, color: EVIDENCE_COLOR[r.evidence] || '#9aa4b2', border: '1px solid currentColor', borderRadius: 3, padding: '0 4px' }}>{r.evidence}</span>
+                {r.disputed && <span style={{ fontSize: 11, color: '#ff7a59', border: '1px solid currentColor', borderRadius: 3, padding: '0 4px' }}>denied by the operator</span>}
+                <span style={{ fontSize: 11, color: MUTED, marginLeft: 'auto' }}>{r.role}{r.as_of ? `, as of ${r.as_of}` : ''}</span>
               </div>
               <div style={{ color: '#c3c9d4', fontSize: 11, margin: '2px 0' }}>{r.note}</div>
               <ul style={{ fontSize: 11, paddingLeft: 16, listStyle: 'disc' }}>
@@ -430,7 +432,7 @@ function Dossier({ id, feature, onClose }: { id: string; feature?: Feature; onCl
         {s.from_map && (<>
           {row('Coordinates', s.lat != null ? `${s.lat.toFixed(4)}, ${s.lon.toFixed(4)}` : '—')}
           {s.dup_of && row('Mapped twice', `same site as ${s.dup_of}`)}
-          <p style={{ fontSize: 11, color: '#6b7280', marginTop: 6 }}>
+          <p style={{ fontSize: 11, color: MUTED, marginTop: 6 }}>
             Showing the site's map details.
           </p>
         </>)}
@@ -473,7 +475,7 @@ function Dossier({ id, feature, onClose }: { id: string; feature?: Feature; onCl
               </Fragment>); })}
             </tbody>
           </table>
-          <div style={{ fontSize: 10, color: '#6b7280', marginTop: 6, lineHeight: 1.5 }}>
+          <div style={{ fontSize: 11, color: MUTED, marginTop: 6, lineHeight: 1.5 }}>
             <div><span style={{ color: '#f5b83d' }}>**</span> Inferred: Epoch's judgment from several signals (imagery, filings, posts), not a reported fact. Any links are what it rests on.</div>
             <div><span style={{ color: '#f5b83d' }}>†</span> No source linked for this entry: Epoch's own observation, usually from satellite imagery on that date.</div>
             <div>Unmarked entries state what the linked source says. <i>Italic</i> entries are projected (dated after today).</div>
@@ -661,7 +663,7 @@ function CashView({ cv }: { cv: any }) {
           })}</tbody>
         </table>
       </div>
-      <p style={{ fontSize: 10, color: '#6b7280', marginTop: 8 }}>
+      <p style={{ fontSize: 11, color: MUTED, marginTop: 8 }}>
         Forecast: Epoch AI, “<a href={ep.url} target="_blank" rel="noopener noreferrer" style={{ color: '#9aa4b2' }}>{ep.title}</a>”
         ({ep.published}, CC BY 4.0), a trend fit to filings through {ep.data_through}. Actuals: SEC EDGAR filings read by the atlas each week,
         with the same measures as Epoch: cash capex (payments for property and equipment; Amazon’s productive assets), without new finance
@@ -675,6 +677,12 @@ function CashView({ cv }: { cv: any }) {
 
 const CASH_TAB = 'Capex vs cash flow';
 const SHORT: Record<string, string> = { 'Funding strain': 'Funding', 'Siting risk': 'Siting' };
+// What each family measures, shown on its column header (issue #77).
+const FAMILY_HELP: Record<string, string> = {
+  Build: 'Build: MW added in the last 4 quarters and MW due in the next 4, at the campuses Epoch tracks',
+  'Funding strain': 'Funding strain: new debt + leases as a share of capex, debt ÷ operating cash flow, interest ÷ operating cash flow',
+  'Siting risk': 'Siting risk: water stress of the basins the campuses sit in',
+};
 
 function Scorecard({ card }: { card: any }) {
   const [open, setOpen] = useState(false);
@@ -692,25 +700,41 @@ function Scorecard({ card }: { card: any }) {
   const hasMcap = card.rows.some((r: any) => r.metrics?.market_cap_bn != null);
   return (
     <section style={{ marginTop: 10 }}>
+      <p style={{ fontSize: 12, color: INK2, margin: '0 0 6px', lineHeight: 1.5 }}>
+        Each number is a rank: <b style={{ color: INK }}>lower is better</b>, 1 = best of {n}.{' '}
+        <span style={{ color: '#3ddc84' }}>Green</span>: top third; <span style={{ color: '#ff7a59' }}>red</span>: bottom third.
+        {' '}— = not scored. Hover a column for what it measures.
+      </p>
       <div style={{ overflowX: 'auto' }}>
       <table style={{ width: '100%', fontSize: 12, borderCollapse: 'collapse' }}>
         <thead><tr style={{ color: INK2, textAlign: 'right' }}>
           <th style={{ textAlign: 'left' }}>#</th><th style={{ textAlign: 'left' }}>Scaler</th><th>Score</th>
-          {fams.map((f) => <th key={f.name} title={f.name} style={{ fontWeight: 400 }}>{SHORT[f.name] || f.name}</th>)}
-          <th style={{ fontWeight: 400 }}>Range</th><th style={{ fontWeight: 400 }} title="Families scored">Fam.</th>
+          {fams.map((f) => <th key={f.name} title={FAMILY_HELP[f.name] || f.name} style={{ fontWeight: 400 }}>{SHORT[f.name] || f.name}</th>)}
+          <th style={{ fontWeight: 400 }} title="The position when any one family is left out">Range</th>
+          <th style={{ fontWeight: 400 }} title="Families scored out of the total">Scored</th>
         </tr></thead>
         <tbody>{card.rows.map((r: any) => (
           <tr key={r.scaler} style={{ textAlign: 'right', borderTop: `1px solid ${GRID}` }}>
-            <td style={{ textAlign: 'left' }}>{r.position}</td><td style={{ textAlign: 'left', fontWeight: 600 }}>{r.scaler}</td>
+            <td style={{ textAlign: 'left' }}>{r.position}</td><td style={{ textAlign: 'left', fontWeight: 600 }}>{r.scaler}
+              {r.families_scored < fams.length && <span style={{ color: '#f5b83d', fontWeight: 400 }} title="Not every family scored: see the note under the table"> †</span>}</td>
             <td style={{ fontWeight: 700 }}>{r.overall?.toFixed(2)}</td>
-            {fams.map((f) => <td key={f.name} style={{ color: shade(r.families[f.name]) }}>{r.families[f.name]?.toFixed(1) ?? '—'}</td>)}
+            {fams.map((f) => <td key={f.name} style={{ color: shade(r.families[f.name]) }}
+              title={r.families[f.name] == null ? 'Not scored: no data for this family (usually no SEC filings)' : undefined}>{r.families[f.name]?.toFixed(1) ?? '—'}</td>)}
             <td style={{ color: INK2 }}>{r.position_range[0] === r.position_range[1] ? r.position_range[0] : `${r.position_range[0]}–${r.position_range[1]}`}</td>
             <td style={{ color: r.families_scored < fams.length ? '#f5b83d' : INK2 }}>{r.families_scored}/{fams.length}</td>
           </tr>))}
         </tbody>
       </table>
       </div>
-      <p style={{ fontSize: 10, color: '#6b7280', marginTop: 4 }}>
+      {card.rows.some((r: any) => r.families_scored < fams.length) && (
+        <p style={{ fontSize: 12, color: INK2, marginTop: 6 }}>
+          <span style={{ color: '#f5b83d' }}>†</span> {card.rows.filter((r: any) => r.families_scored < fams.length).map((r: any) => r.scaler).join(', ')}:
+          scored on fewer families, usually because there are no SEC filings (or under a year of them) to score funding on, so
+          these aren’t directly comparable with the rest.
+        </p>)}
+      <details style={{ fontSize: 11, color: MUTED, marginTop: 4 }}>
+        <summary style={{ cursor: 'pointer', color: INK2, fontSize: 12 }}>How scores work</summary>
+        <p style={{ marginTop: 4, lineHeight: 1.5 }}>
         Families: Build (MW added in the last 4 quarters, MW due in the next 4), Funding strain (new debt + leases as a share of capex,
         debt ÷ operating cash flow, interest ÷ operating cash flow). {fams.some((f) => f.name === 'Siting risk')
           ? 'This older export also scores Siting risk; the next refresh moves water stress to context only.'
@@ -722,6 +746,7 @@ function Scorecard({ card }: { card: any }) {
         their scores aren’t directly comparable with the rest. AI labs are credited with the campuses Epoch says they use (confident or
         likely), so a shared campus counts for both its owner and its user.
       </p>
+      </details>
       <button onClick={() => setOpen(!open)} style={{ fontSize: 12, color: '#4fb3ff' }}>{open ? 'Hide' : 'Show'} the metrics behind it</button>
       {open && (
         <div style={{ overflowX: 'auto' }}>
@@ -749,7 +774,7 @@ function Scorecard({ card }: { card: any }) {
                 </tr>))}
             </tbody>
           </table>
-          <p style={{ fontSize: 10, color: '#6b7280', marginTop: 4 }}>
+          <p style={{ fontSize: 11, color: MUTED, marginTop: 4 }}>
             Why these aren’t scored: {hasMcap && 'market cap moves with sentiment, so debt looks smallest exactly when risk is building. '}Epoch tracks about
             100 frontier campuses, not whole fleets, so MW per capex penalises whoever builds most outside them. NO₂ at ~1 km mixes in roads
             and industry and can’t show a campus caused a change.{hasMcap && ' Market cap: latest price (Yahoo, as Osiris uses) × diluted shares from the latest filing.'} Build and siting cover only Epoch’s campuses; money is company-wide. “No cash flow”: operating cash flow not
@@ -902,9 +927,9 @@ function ChangesPanel({ changes, delayed, open, onClose }: { changes: any; delay
           </section>);
       })}
       {runs.length > shown.length && <button onClick={() => setAll(true)} style={{ fontSize: 12, color: '#4fb3ff' }}>Show {runs.length - shown.length} older runs</button>}
-      <p style={{ fontSize: 10, color: '#6b7280', marginTop: 10 }}>
+      <p style={{ fontSize: 11, color: MUTED, marginTop: 10 }}>
         Marks: † observed by Epoch (usually satellite imagery), ** inferred by Epoch; unmarked entries cite a source.{' '}
-        {rss} · <a href={`${DATA}changes.json`} target="_blank" rel="noopener noreferrer" style={{ color: '#6b7280' }}>changes.json</a>
+        {rss} · <a href={`${DATA}changes.json`} target="_blank" rel="noopener noreferrer" style={{ color: MUTED }}>changes.json</a>
       </p>
     </aside>
   );
@@ -987,7 +1012,7 @@ function GrowthPanel({ onClose }: { onClose: () => void }) {
                 </tr>))}
               </tbody>
             </table>
-            <p style={{ fontSize: 10, color: INK2 }}>* Epoch projection. † Finance leases carried from the last annual report.</p>
+            <p style={{ fontSize: 11, color: INK2 }}>* Epoch projection. † Finance leases carried from the last annual report.</p>
           </div>)}
 
         <h3 style={{ fontSize: 13, fontWeight: 600, margin: '16px 0 6px' }}>Environment against growth, by year</h3>
@@ -1002,14 +1027,14 @@ function GrowthPanel({ onClose }: { onClose: () => void }) {
             </tr>))}
           </tbody>
         </table>
-        <p style={{ fontSize: 10, color: '#6b7280', marginTop: 4 }}>
+        <p style={{ fontSize: 11, color: MUTED, marginTop: 4 }}>
           High-stress basins: Aqueduct’s high or extremely high baseline water stress (1979–2019). It shows where the build-out is
           sited, not stress the campuses caused. NO₂ excess: each campus’s yearly NO₂ within 3 km over a 15–30 km ring, averaged over the campuses measured (continental US).
           It changes as campuses are added, so read it next to GW online, not alone.
         </p>
         </>)}
 
-        <p style={{ fontSize: 10, color: '#6b7280', marginTop: 10 }}>
+        <p style={{ fontSize: 11, color: MUTED, marginTop: 10 }}>
           Build-out: Epoch AI “AI data centers” (CC-BY 4.0), only the frontier campuses it tracks, credited to their owners (a campus with two
           owners counts for both). Money: SEC EDGAR company filings, whole company, fiscal quarters mapped to the calendar quarter they end in.
           Joint ventures and lease-backed vehicles kept off the balance sheet (such as Meta’s Hyperion financing) are not in debt;
@@ -1038,6 +1063,13 @@ export default function Atlas() {
   const [changes, setChanges] = useState<any>(null);
   const [clock, setClock] = useState(Date.now);
   const [moved, setMoved] = useState(false);   // the "What moved" panel
+  // A side panel (scorecard or What moved) and the site panel share the screen only when both fit with
+  // some map between them (issue #77); otherwise only the one opened last shows, and closing it
+  // uncovers the other.
+  const [front, setFront] = useState<'site' | 'side'>('site');
+  const [vw, setVw] = useState(() => (typeof window !== 'undefined' ? window.innerWidth : 1280));
+  const [act, setAct] = useState(-1);   // the search result picked with the arrow keys
+  const actRef = useRef<HTMLButtonElement | null>(null);
   // Water filter: off, or only sites whose basin is high/extremely high (cat >= 3) on Aqueduct's
   // baseline water stress ('ws') or overall water risk ('wr').
   const [water, setWater] = useState<'' | 'ws' | 'wr'>('');
@@ -1235,6 +1267,14 @@ export default function Atlas() {
     map.current?.flyTo({ center: f.geometry.coordinates, zoom: 13 });
     setSel(f.properties.id); setQ('');
   };
+  useEffect(() => setAct(-1), [q]);
+  useEffect(() => { actRef.current?.scrollIntoView({ block: 'nearest' }); }, [act]);
+  const onSearchKey = (e: ReactKeyboardEvent<HTMLInputElement>) => {
+    if (e.key === 'ArrowDown' && matches.length) { e.preventDefault(); setAct((a) => Math.min(a + 1, matches.length - 1)); }
+    else if (e.key === 'ArrowUp' && matches.length) { e.preventDefault(); setAct((a) => Math.max(a - 1, -1)); }
+    else if (e.key === 'Enter' && matches.length) { e.preventDefault(); fly(matches[act >= 0 ? act : 0]); }
+    else if (e.key === 'Escape') { setQ(''); }
+  };
   // A campus found from its URL: by id, or by path (a '/' in a slug becomes '_' in the URL).
   const find = (id: string) => byId.get(id) || features.find((f) => campusPath(f.properties.id) === campusPath(id));
   useEffect(() => {
@@ -1257,10 +1297,28 @@ export default function Atlas() {
     return () => window.removeEventListener('popstate', onPop);
   }, []);
   const selFeature = sel ? find(sel) : undefined;
-  const openSite = (id: string) => {
-    setSel(id); setFlyReq(id);
-    if (window.innerWidth < 900) setMoved(false);   // the panel and the dossier don't both fit
-  };
+  const openSite = (id: string) => { setSel(id); setFlyReq(id); };
+  useEffect(() => { if (sel) setFront('site'); }, [sel]);
+  useEffect(() => {
+    const onResize = () => setVw(window.innerWidth);
+    window.addEventListener('resize', onResize);
+    return () => window.removeEventListener('resize', onResize);
+  }, []);
+  const side = growth || moved;
+  const bothFit = vw >= (growth ? 600 : 480) + 420 + 160;   // side panel + site panel + some map
+  const showSite = !!sel && (!side || bothFit || front === 'site');
+  const showSide = side && (!sel || bothFit || front === 'side');
+  const closeSide = () => { setGrowth(false); setMoved(false); setFront('site'); };
+  // Escape closes the panel in front.
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== 'Escape' || (e.target as HTMLElement)?.tagName === 'INPUT') return;
+      if (showSide && (!showSite || front === 'side')) closeSide();
+      else if (showSite) setSel(null);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [showSide, showSite, front]);
   const latestRun = changes?.runs?.length ? changes.runs[changes.runs.length - 1] : null;
   const delayed = overdueRefresh(changes, clock);
   useEffect(() => {
@@ -1285,18 +1343,23 @@ export default function Atlas() {
         </div>
         <div style={{ fontSize: 11, color: '#9aa4b2', marginBottom: 8 }}>Known data centers, and how they grow</div>
         {(latestRun || delayed) && (
-          <button onClick={() => { setMoved(true); setGrowth(false); }} style={{ display: 'block', width: '100%', textAlign: 'left', fontSize: 12,
+          <button onClick={() => { setMoved(true); setGrowth(false); setFront('side'); }} style={{ display: 'block', width: '100%', textAlign: 'left', fontSize: 12,
                     marginBottom: 8, padding: '5px 8px', borderRadius: 6, background: '#151924', border: '1px solid #262b36' }}>
             <span style={{ color: '#f5b83d', fontWeight: 600 }}>What moved</span>{' '}
             {delayed && <RefreshDelay date={delayed} />}
             {latestRun && <span style={{ color: '#c3c9d4' }}>{delayed ? latestRun.date : runWhen(latestRun)}: {runSummary(latestRun)} →</span>}
           </button>)}
-        <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search name, operator, country" aria-label="Search sites"
+        <input value={q} onChange={(e) => setQ(e.target.value)} onKeyDown={onSearchKey} placeholder="Search name, operator, country" aria-label="Search sites"
+          role="combobox" aria-autocomplete="list" aria-expanded={matches.length > 0} aria-controls="search-results"
+          aria-activedescendant={act >= 0 && matches[act] ? `result-${act}` : undefined}
           style={{ width: '100%', padding: '6px 8px', borderRadius: 6, background: '#151924', border: '1px solid #262b36', fontSize: 13 }} />
         {matches.length > 0 && (
-          <div style={{ marginTop: 4, maxHeight: 240, overflowY: 'auto' }}>
-            {matches.map((f) => (
-              <button key={f.properties.id} onClick={() => fly(f)} style={{ display: 'block', width: '100%', textAlign: 'left', fontSize: 12, padding: '4px 2px' }}>
+          <div id="search-results" role="listbox" aria-label="Search results" style={{ marginTop: 4, maxHeight: 240, overflowY: 'auto' }}>
+            {matches.map((f, k) => (
+              <button key={f.properties.id} id={`result-${k}`} role="option" aria-selected={k === act} ref={k === act ? actRef : undefined}
+                onClick={() => fly(f)} onMouseEnter={() => setAct(k)}
+                style={{ display: 'block', width: '100%', textAlign: 'left', fontSize: 12, padding: '5px 6px', borderRadius: 4,
+                         background: k === act ? '#1e2533' : undefined, outline: k === act ? '1px solid #3987e5' : undefined }}>
                 <span style={{ color: SOURCES.find((s) => s.key === f.properties.source)?.color }}>●</span> {f.properties.name}
                 <span style={{ color: '#9aa4b2' }}> · {f.properties.operator || f.properties.country || ''}</span>
               </button>))}
@@ -1305,7 +1368,7 @@ export default function Atlas() {
         <div id="atlas-controls" hidden={folded}>
         <div style={{ marginTop: 10 }}>
           {sources.map((s) => (
-            <label key={s.key} style={{ display: 'flex', alignItems: 'center', gap: 6, fontSize: 12, padding: '2px 0' }}>
+            <label key={s.key} style={{ display: 'flex', alignItems: 'center', gap: 6, fontSize: 12, padding: '4px 0' }}>
               <input type="checkbox" checked={on[s.key]} onChange={() => setOn({ ...on, [s.key]: !on[s.key] })} />
               <span style={{ color: s.color }}>●</span> {s.label}
               <span style={{ marginLeft: 'auto', color: '#9aa4b2' }}>{(counts[s.key] || 0).toLocaleString()}</span>
@@ -1320,7 +1383,7 @@ export default function Atlas() {
           </label>
           {plants && (<div style={{ fontSize: 11, color: '#9aa4b2', margin: '2px 0 0 20px' }}>
             <div>{FUELS.map((f, i) => <span key={f.key}>{i > 0 && ' · '}<span style={{ color: f.color }}>●</span> {f.label}</span>)}</div>
-            <div style={{ fontSize: 10, color: '#6b7280', marginTop: 2 }}>
+            <div style={{ fontSize: 11, color: MUTED, marginTop: 2 }}>
               Size = MW; hollow = planned only. EIA-860M{plantData?.file ? `, ${plantData.file.replace(/_generator(\d{4})\.xlsx$/, ' $1')}` : ''}.
             </div></div>)}
           <label style={{ display: 'flex', alignItems: 'center', gap: 6, fontSize: 12, padding: '6px 0 0' }}>
@@ -1338,7 +1401,7 @@ export default function Atlas() {
                   strokeDasharray={st.dash ? st.dash.map((d) => d * 1.6).join(' ') : undefined} /></svg>
                 {st.label}
               </label>))}
-            <div style={{ fontSize: 10, color: '#6b7280', marginTop: 2 }}>
+            <div style={{ fontSize: 11, color: MUTED, marginTop: 2 }}>
               Lines run to company headquarters, not to where the compute is used. Epoch AI's owners and users, plus users
               Compute Frontier researched (open a campus for sources). Hover a line for its evidence.
               {linkData?.no_hq?.length > 0 && ` No headquarters set for: ${linkData.no_hq.join(', ')}.`}
@@ -1353,11 +1416,11 @@ export default function Atlas() {
               <option value="wr">only high overall water risk</option>
             </select>
           </label>
-          {water && <div style={{ fontSize: 10, color: '#6b7280', marginTop: 2 }}>
+          {water && <div style={{ fontSize: 11, color: MUTED, marginTop: 2 }}>
             High or extremely high in WRI Aqueduct 4.0 ({water === 'ws' ? 'baseline water stress, 1979–2019' : 'overall water risk: quantity, quality and regulatory risk'}).
             Where sites are, not their effect. Counts above are filtered.</div>}
         </div>
-        <button onClick={() => { setGrowth(true); setMoved(false); }} style={{ marginTop: 10, width: '100%', padding: '6px 8px', borderRadius: 6, fontSize: 12,
+        <button onClick={() => { setGrowth(true); setMoved(false); setFront('side'); }} style={{ marginTop: 10, width: '100%', padding: '6px 8px', borderRadius: 6, fontSize: 12,
                   background: '#151924', border: '1px solid #262b36', textAlign: 'left' }}>
           📈 Scaler growth vs borrowing →
         </button>
@@ -1372,15 +1435,15 @@ export default function Atlas() {
             OpenStreetMap: {status.osm_regions_cached.length} of {status.osm_regions_cached.length + status.osm_regions_missing.length} regions
             in this export
           </div>)}
-        <div style={{ fontSize: 10, color: '#6b7280', marginTop: 8 }}>
+        <div style={{ fontSize: 11, color: MUTED, marginTop: 8 }}>
           Data: Epoch AI “AI data centers” (CC-BY 4.0) · © OpenStreetMap contributors (ODbL){sources.some((x) => x.key === 'peeringdb') ? ' · PeeringDB' : ''} · WRI
           Aqueduct 4.0 (CC-BY 4.0) · EPA ECHO · EIA-860M, EIA-861 · SEC EDGAR · Wikidata (CC0) · FCC · Copernicus Sentinel-2 (modified), via Microsoft Planetary Computer · NASA HAQAST / Copernicus Sentinel-5P NO₂: Goldberg (GWU), 2024, NASA
-          GES DISC, doi:<a href="https://doi.org/10.5067/ACADNS5UBWPQ" target="_blank" rel="noopener noreferrer" style={{ color: '#6b7280' }}>10.5067/ACADNS5UBWPQ</a> ·
-          Basemap: <a href="https://openfreemap.org" target="_blank" rel="noopener noreferrer" style={{ color: '#6b7280' }}>OpenFreeMap</a>, OpenMapTiles.
+          GES DISC, doi:<a href="https://doi.org/10.5067/ACADNS5UBWPQ" target="_blank" rel="noopener noreferrer" style={{ color: MUTED }}>10.5067/ACADNS5UBWPQ</a> ·
+          Basemap: <a href="https://openfreemap.org" target="_blank" rel="noopener noreferrer" style={{ color: MUTED }}>OpenFreeMap</a>, OpenMapTiles.
           {exported && !isNaN(+exported) && <> Data exported {exported.toISOString().slice(0, 10)}.</>}
-          {' '}<a href={`${DATA}NOTICE.md`} target="_blank" rel="noopener noreferrer" style={{ color: '#6b7280' }}>Data licenses</a>.
+          {' '}<a href={`${DATA}NOTICE.md`} target="_blank" rel="noopener noreferrer" style={{ color: MUTED }}>Data licenses</a>.
         </div>
-        <div style={{ fontSize: 10, color: '#6b7280', marginTop: 6 }}>
+        <div style={{ fontSize: 11, color: MUTED, marginTop: 6 }}>
           Every claim links its source; claims we couldn't confirm say “reported”, and † / ** mark timeline entries that are
           observed or inferred rather than cited. Wrong or out of date?{' '}
           <a href="https://github.com/bgeier/compute-frontier/issues/new" target="_blank" rel="noopener noreferrer" style={{ color: '#9aa4b2' }}>Send a correction</a>
@@ -1392,9 +1455,9 @@ export default function Atlas() {
         </div>
         </div>
       </div>
-      {sel && <Dossier id={sel} feature={selFeature} onClose={() => setSel(null)} />}
-      {growth && <GrowthPanel onClose={() => setGrowth(false)} />}
-      {moved && <ChangesPanel changes={changes} delayed={delayed} open={openSite} onClose={() => setMoved(false)} />}
+      {showSite && <Dossier id={sel!} feature={selFeature} onClose={() => setSel(null)} />}
+      {showSide && growth && <GrowthPanel onClose={closeSide} />}
+      {showSide && moved && <ChangesPanel changes={changes} delayed={delayed} open={openSite} onClose={closeSide} />}
     </main>
   );
 }
