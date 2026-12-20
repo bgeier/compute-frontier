@@ -17,6 +17,18 @@
         ]
       }
     ],
+    "epoch:colossus-2": [
+      {
+        "id": "pnas-tempo-nox-2026",
+        "date": "2026-12-09",
+        "as_of": "2026-12-20",
+        "summary": "A PNAS study by MIT and Carbon Mapper used NASA TEMPO satellite data to estimate NOx from the gas turbines powering Colossus 2, at a generating site about a mile south of the campus. Emissions rose after operations began in January 2026, averaging about 870 kg/h from August 2025 to August 2026 and peaking near 1,250 kg/h in August 2026. That is about 19 times the authors' estimate for turbines with standard emissions controls. As of July 2026, 14 of 69 turbines had selective catalytic reduction. This is a satellite-derived estimate, not a stack measurement or a permit finding.",
+        "sources": [
+          {"title": "Gauld, Varon, Balasus and Cusworth, \"Quantifying AI data center nitrogen oxide (NOx) emissions from space,\" PNAS (Dec. 2026)", "url": "https://www.pnas.org/doi/10.1073/pnas.2629795123"},
+          {"title": "MIT News, \"Data centers can produce pollution that is detectable from space\" (Dec. 2026)", "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208"}
+        ]
+      }
+    ],
     "epoch:coreweave-marble-nc": [
       {
         "id": "full-coreweave-handover",
