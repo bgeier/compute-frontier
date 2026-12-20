@@ -30,6 +30,32 @@
           {"title": "Core Scientific Q1 2026 earnings call transcript (May 6)", "url": "https://www.fool.com/earnings/call-transcripts/2026/05/06/core-scientific-corz-q1-2026-earnings-transcript/"}
         ]
       }
+    ],
+    "epoch:openai-stargate-abilene": [
+      {
+        "id": "oracle-full-delivery",
+        "date": "2026-12-14",
+        "as_of": "2026-12-20",
+        "summary": "On its Q2 FY27 earnings call, Oracle said Abilene is now fully delivered, with 455,000 GB200s across 832 MW of IT load, and called the campus complete ahead of schedule. 832 MW is IT load as Oracle reports it, not the campus's roughly 1.2 GW total power. Oracle gave no per-building operating dates.",
+        "sources": [
+          {"title": "Oracle Q2 FY2027 earnings call transcript (Dec. 14)", "url": "https://s23.q4cdn.com/440135859/files/content_files/Oracle_Q2_FY2027_Transcript.pdf"},
+          {"title": "Oracle Q2 FY2027 earnings release (Dec. 14)", "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion"}
+        ]
+      }
+    ],
+    "epoch:openai-stargate-lordstown": [
+      {
+        "id": "softbank-ends-proof-of-concept",
+        "date": "2026-12-16",
+        "as_of": "2026-12-20",
+        "status": "cancelled",
+        "upstream_status": "operational",
+        "summary": "SoftBank said it is \"done pursuing a proof-of-concept data center at Lordstown\", is winding down the work with an order to its builder SkyVault, and is evaluating options for the site. SkyVault had planned a 42 MW demonstration data center, due in service in 2027. No source shows operating capacity here. SoftBank called the wind-down orderly and said removing material will take time; a separate Foxconn equipment-manufacturing effort at the plant is reportedly not covered by the order. Marked cancelled because SoftBank has ended the data center effort itself, not paused it.",
+        "sources": [
+          {"title": "WFMJ: SoftBank issues cease-and-desist on Lordstown data center project (Dec. 16)", "url": "https://www.wfmj.com/news/local-news/lordstown/softbank-issues-cease-and-desist-on-lordstown-data-center-project/article_29b506f2-53fc-4726-9f6d-f9f75c88c185.html"},
+          {"title": "Tribune Chronicle: SoftBank mum about Lordstown plant's fate (Dec. 2026)", "url": "https://www.tribtoday.com/news/local-news/2026/12/softbank-mum-about-lordstown-plants-fate/"}
+        ]
+      }
     ]
   }
 }
