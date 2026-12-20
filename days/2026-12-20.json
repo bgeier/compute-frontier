@@ -252,5 +252,399 @@
     ],
     "title": "Will Bell’s AI data centre drive up Saskatchewan power bills? - 980 CJME",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOGQ3eExuVjM3azZTX3V2UDBOeXZGSFBqaTY1YXFLZ2ZhLTJvOGhUaXN1ZFZndTl6LWU2VmhOYU1ZYnpjeDIzQlNFRjB2N2E3dE15UWFxazZ0QUF0cjZ3MEw4MXFReGotT2dka1FmOUdoRDNhclJRaE1LZUVQS1h6emVtaVAyZFVZQkZiU29FRDk1V2NvN09R"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-20T06:15:05+00:00",
+    "id": "6138653913015c99631d88e2da6c5702d875e1db9e9cd7bd5d4f5a297a7cdcc9",
+    "published_raw": null,
+    "publisher": "inlandnewstoday.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-20T01:01:00.000Z"
+      }
+    ],
+    "title": "INT: Former air force base proposed for data center",
+    "url": "https://inlandnewstoday.com/story.php?s=81559"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-20T06:15:05+00:00",
+    "id": "c858d36b1cf1558686f4680c3b2de4340e9744d6135b22e35550dcec01f4e699",
+    "published_raw": null,
+    "publisher": "bendbulletin.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-20T01:16:00.000Z"
+      }
+    ],
+    "title": "Gov's data center permit pause puts Hermiston, Amazon in pinch",
+    "url": "https://bendbulletin.com/2026/12/18/govs-data-center-permit-pause-puts-hermiston-amazon-in-pinch/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-20T06:15:05+00:00",
+    "id": "e762c1edc7a9094e0a6f173ce6557ddda4c33c0df88fb89d9c353fc2d57266eb",
+    "published_raw": null,
+    "publisher": "wtop.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-20T01:31:00.000Z"
+      }
+    ],
+    "title": "Maryland isn't charging data centers certain taxes. It could cost the state billions – WTOP News",
+    "url": "https://wtop.com/maryland/2026/12/maryland-isnt-charging-data-centers-certain-taxes-it-could-cost-the-state-billions/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-20T06:15:05+00:00",
+    "id": "b973578d7223bf68163fb627769f16d734cceec8af63c3ccbd23e5cf2ac7d680",
+    "published_raw": null,
+    "publisher": "www.cjme.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-20T01:31:00.000Z"
+      }
+    ],
+    "title": "Will Bell's AI data centre drive up Saskatchewan power bills?",
+    "url": "https://www.cjme.com/2026/12/19/will-bells-ai-data-centre-drive-up-saskatchewan-power-bills/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-20T06:15:05+00:00",
+    "id": "9b17a44af78929534f434de632ec0122cd70c7e63ec0694b1bc7fb2cec53e952",
+    "published_raw": null,
+    "publisher": "www.generation-nt.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "fr",
+        "seendate": "2026-12-20T01:31:00.000Z"
+      }
+    ],
+    "title": "Les centres de données dédiés à l'IA polluent énormément et ça se voit depuis l'espace",
+    "url": "https://www.generation-nt.com/actualites/etude-mit-pollution-datacenter-espace-colossus-2-2085813"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-20T06:15:05+00:00",
+    "id": "d6e668c2b1359a2d1f3f907156808aca04bfbb3dd5d57b76d3317fc6cb02c66f",
+    "published_raw": null,
+    "publisher": "www.techradar.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-20T01:46:00.000Z"
+      }
+    ],
+    "title": "Drone footage shows over 140 modular data center units sitting on concrete at a former Ohio factory — right in a village that banned building data centers through 2026",
+    "url": "https://www.techradar.com/pro/over-10-000-metric-tons-of-data-center-gear-have-arrived-from-china-for-a-disputed-ohio-site-even-after-its-owner-sold-the-startup-behind-the-project"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-20T06:15:05+00:00",
+    "id": "664d8db849dd31da3693776e446af49575949a02779f55bce9141f2d543b0651",
+    "published_raw": null,
+    "publisher": "pjmedia.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-20T02:01:00.000Z"
+      }
+    ],
+    "title": "The Construction Boom Looks Different Without a Data Center Contract",
+    "url": "https://pjmedia.com/david-manney/2026/12/19/the-construction-boom-looks-different-without-a-data-center-contract-n4960589"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-20T06:15:05+00:00",
+    "id": "a5266a818b131b76195b69a48702f3e993a2243d595e35136578eb67078fc05b",
+    "published_raw": null,
+    "publisher": "www.breitbart.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-20T02:31:00.000Z"
+      }
+    ],
+    "title": "DeSantis: AI Companies Won't Get Needed Compute Power Due to Hostility to Data Centers",
+    "url": "https://www.breitbart.com/clips/2026/12/19/desantis-ai-companies-wont-get-needed-compute-power-due-to-hostility-to-data-centers/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-20T06:15:05+00:00",
+    "id": "563b16b8de45c064e17c12e3df8dae6da3bd287e02d926f6cebf7c08164aef69",
+    "published_raw": null,
+    "publisher": "www.unita.tv",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "it",
+        "seendate": "2026-12-20T02:31:00.000Z"
+      }
+    ],
+    "title": "I data center dell'AI usano acqua, oltre a chip ed elettricità, per raffreddare i server",
+    "url": "https://www.unita.tv/intelligenza-artificiale/i-data-center-dell-ai-usano-acqua-oltre-a-chip-ed-elettricita-per-raffreddare-i-server/115/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-20T06:15:05+00:00",
+    "id": "0e075d920ad8293545fff25f9d469aec16458cdfaa1472253241d3a02d3f7196",
+    "published_raw": null,
+    "publisher": "queretaro.quadratin.com.mx",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "es",
+        "seendate": "2026-12-20T02:31:00.000Z"
+      }
+    ],
+    "title": "Concentra Querétaro 80% de los centros de datos del país",
+    "url": "https://queretaro.quadratin.com.mx/concentra-queretaro-80-de-los-centros-de-datos-del-pais/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-20T06:15:05+00:00",
+    "id": "50dee3a5301d10012501ca28ffbcea0c7527691313b167d19bbba016a25855d3",
+    "published_raw": null,
+    "publisher": "kosmoslarissa.gr",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "el",
+        "seendate": "2026-12-20T03:31:00.000Z"
+      }
+    ],
+    "title": "Έλον Μασκ: Σχέδιο για 1 εκατ. data centers στο Διάστημα έως το 2040 – Τα εμπόδια και το ενεργειακό κόστος",
+    "url": "https://kosmoslarissa.gr/oikonomia/thessalia-economy/elon-mask-schedio-gia-1-ekat-data-centers-sto-diastima-eos-to-2040-ta-ebodia-kai-to-energeiako-kostos/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-20T06:15:05+00:00",
+    "id": "6ba1e7b6537f30f0ed02e05f8699bd228ba0ae530b3ffb0ac174a60c2f3af422",
+    "published_raw": null,
+    "publisher": "www.businesstimes.com.sg",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-20T04:46:00.000Z"
+      }
+    ],
+    "title": "AsiaPhos pivots to AI data centres - The Business Times",
+    "url": "https://www.businesstimes.com.sg/companies-markets/asiaphos-pivots-ai-data-centres-fertiliser-trading-struggles"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-20T06:15:05+00:00",
+    "id": "5f1c560d027695309b55b253866ed189eed85b24230e03db7aca38fb4802b8ac",
+    "published_raw": null,
+    "publisher": "www.mountaineagle.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-20T04:46:00.000Z"
+      }
+    ],
+    "title": "Public forum needed to answer data center questions",
+    "url": "https://www.mountaineagle.com/opinion/public-forum-needed-to-answer-data-center-questions/article_ff99667e-ae15-5952-adfb-7c3cbb7a5ee3.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-20T06:15:05+00:00",
+    "id": "c954c0e01bd2c22df865014bde8bcb6774aee88fb693d7cf33b6081a7775f7b4",
+    "published_raw": null,
+    "publisher": "www.wilx.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-20T05:16:00.000Z"
+      }
+    ],
+    "title": "Michigan bill would give voters a say in new data centers",
+    "url": "https://www.wilx.com/2026/12/20/michigan-bill-would-give-voters-say-new-data-centers/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-20T06:15:05+00:00",
+    "id": "fc1f8be3bb174ec39d10122c7e851e953a462838830a8bb0dd557ac2737fd382",
+    "published_raw": null,
+    "publisher": "www.business-standard.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-20T05:16:00.000Z"
+      }
+    ],
+    "title": "Brazil risks losing $10 billion in data centre projects over tax delays",
+    "url": "https://www.business-standard.com/world-news/brazil-risks-losing-10-billion-in-data-centre-projects-over-tax-delays-126122000095_1.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-20T06:15:05+00:00",
+    "id": "f311f66d2c3eda36110fedfe796442530082198191201e7c74f238a1a30d4744",
+    "published_raw": null,
+    "publisher": "www.wilx.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-20T05:16:00.000Z"
+      }
+    ],
+    "title": "Landowners to submit industrial park plan alongside data center proposal in Windsor Township",
+    "url": "https://www.wilx.com/2026/12/20/landowners-submit-industrial-park-plan-alongside-data-center-proposal-windsor-township/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-20T06:15:05+00:00",
+    "id": "6d4d8395187be0dd044232797c3377e313fc9b58aaa91e88109c0b26fa1b9eaf",
+    "published_raw": null,
+    "publisher": "dantri.com.vn",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "vi",
+        "seendate": "2026-12-20T05:17:00.000Z"
+      }
+    ],
+    "title": "Hội thảo AI, Data Center và năng lượng: Hạ tầng cho tăng trưởng hai con số",
+    "url": "https://dantri.com.vn/kinh-doanh/hoi-thao-ai-data-center-va-nang-luong-ha-tang-cho-tang-truong-hai-con-so-20261220095500580.htm"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-20T06:15:05+00:00",
+    "id": "695da31847f61d80c6cf0524f646a10017f6efd53a0c23b2e50f67547f859bf4",
+    "published_raw": "Sun, 20 Dec 2026 05:56:45 GMT",
+    "publisher": "WBMA",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "QTS says Bessemer data center project will move forward after permit approval - WBMA",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOalNwYUVQbkZhNHRPSklQb1dBNjJBWEw2Y21jak0tZ0RZdUYwQ181b0Q2VTRENVJNNjY0SFBveHVKTWlMcTQ0WkZ4c3FFLUJGOENpME50RFRhUGhqUmljUDcwTS1mTUIxUnFuMGozajhtSnBNakpWRHdoc2FaSEhzR3E3TE95eFRULV85Y2ZucG5nR19qdDZ4bVpjMVpxdXNqX2xQZEljeFZWeUI1"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-20T06:15:05+00:00",
+    "id": "79ec8f52447a3a3fadbec87df54a1c3c98aa6b981b3e9183c48660f8e1cdd950",
+    "published_raw": "Fri, 18 Dec 2026 15:23:13 GMT",
+    "publisher": "Data Center Dynamics",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "ERCOT pushes Texas data center grid connection study results back to October 2027 - Data Center Dynamics",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMXRRSll5dE5naGhIczNndkwtZF8xVFNFTGFfWEFEZFZKVWtUMDQ3UWJ4eWdqRU9rZTMwMjBLT0JhSzJKZkFTcjFYZUZ3VFptNzFoVGhTOG5xMS1VR0xSSUwxYmJjYldZRnh5c0FuRU1lenFMall0UVFDLWNHcHh5eWNrbVdyd015NmVjaHdUX2RFNnFkazRNUko5SkRicnRNTmdPdlNCRUsxcHR6czFyZmNRVS1nZ0NPeGJxTjFuMmhuNjQ"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-20T06:15:05+00:00",
+    "id": "a43a02054b4fbfc9745cd797ab4a3c86efa5826c4d9203f71fcc107ad2a50ea2",
+    "published_raw": "Sat, 19 Dec 2026 13:33:07 GMT",
+    "publisher": "The Public Opinion",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Beinsure forecast: Global investment in data center infrastructure could approach $6.7 tn by 2030 - The Public Opinion",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOSHZxeVFKQlNRb1VRX05KVUNqOWZ0WHVVZ1JITFk3NjVkSkxqalVPbXQ1UnhDRXNPV2p5TkJQNVFzWnZISUg1MGx2WFpzby1uVGFuM0dHYXo1NTE1QmlJSUcyS1FWRVJYamJwRVpCYXpIYTRubDdtbGtSSVRPOUtHb3R1TlZDaHhiNTRxMFJrdk1RRndJTTBTU0tTcTZ2M2RJUGVGTUpwZ1dJRDBRam0tUEFiRlRvNUVXRV82dVJrb01XaDVxSk1ZSUFoQkljSEFhV09MeEZRRU1hNXBSNXF5c2pLU0pZXzd3VThMXw"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-20T06:15:05+00:00",
+    "id": "40cef91195052f6b0b350a54207859f1c5d78f571f563770a1188d0c2128e60f",
+    "published_raw": "Sun, 20 Dec 2026 05:00:02 GMT",
+    "publisher": "Financial Times",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "India’s data centre backlash - Financial Times",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYXBIWHVCUlNwcVNlVXlLbnhoT1N5Y1JZa2hpM3l0aFZtVVBoWF8zVUFGeEFSR1RFb3U2alNkXzJIVjBFVi1KbFhPbm10aXJncUlkREw2VHM3Y0FTOW1ENlBwOUlMR1hpS0ljWVhNNVVhU0ZfandFUVpGUUx3N1JjcHkxbVI"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-20T06:15:05+00:00",
+    "id": "b1d499908c56b0d47e7e3fdaeba09ed102a8e919dd6c889dd6c722ff5634a696",
+    "published_raw": "Fri, 18 Dec 2026 12:09:19 GMT",
+    "publisher": "TradingView",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Bain-owned data centre to end Malaysia deal with Zenlayer amid U.S. chip curbs: report - TradingView",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQeEJjZnROTXkxXzBlNjAzZDdKUFVIRldtSmtmZkxtTGlCRjRQMmFvbURFRkNieTlZclRoOWZ4bko1SkFsVDd3eXpYRlVBZUJKV1U1NldvWjB2SWZPTDlZUE14MGxqMlVhVXhMYThTbHhBTGRmTXdVdi1OY3NuN243UUFnUl9iQmtxTUIzRnphVnk5V0JlelFuWmYzWF9MN19vNWY2dGlROFFxOTdBbzk5YnB4dVdScHAydTJ4Y1BCLU5ZX20yd2VSSDNNelByWlVhRUs1dU9rQkg3SWxtb0duRQ"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-20T06:15:05+00:00",
+    "id": "f877dcfd89519e796a93b54f045dea8f2f75354adae8ec4f52bd60bb22e2107b",
+    "published_raw": "Mon, 14 Dec 2026 18:00:00 GMT",
+    "publisher": "The Australian",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Billions in AI investment bypassing Australia for Asia - The Australian",
+    "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPRDBHN0V2bDZMVXZ3ODRkUENiOHQzMmk0aHc3MnEycTg0RUdaM1JyNXF6ZmIwa1p0Y19LTVM2eUd5aGtrTTBVQmpRSVVwQnpqWnpnTmpySk83dFE2SGs1MmNubmpVa1NXb0R6Z2dmaTczYUFxSEg3MmlSZ2lLcXo5UVFqN2ZVal9iNGtINXM0TlRYNHNhWmpFbUtGLTJGRTN6akQ3Nk9xWi01a2tuVnNQZnhuelN6cmFka21lTFdTbXhzanB1Rk5DVWJIUmU5bGwwWHV0N2FFNnkyOVlsTTQ5MkFOSkl4RHdvd2xuV1JfOEswaE96NWRaZVFKWlRxc1hCcnR3akxtVjZuTUJwTmphVEFOYjhOTnBGVHNzRTRDS01Wb0ZvcEE"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-20T06:15:05+00:00",
+    "id": "317de60b4f2049a83e599c859e3db490cac5e5cda1c016214c13390770abe02d",
+    "published_raw": "Fri, 18 Dec 2026 15:24:17 GMT",
+    "publisher": "PSU Watch",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Khattar inaugurates India's largest data centre developed by Power Grid - PSU Watch",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeVNsa1pkWktwVWxuWWdRM3RLeVI5cE5xc2EyVF9RVW9EWXo5T2NNWWFfbmh2UE44ZmFtQlRrX2xlbFJiSThlcTdfSDBESGpGazZyc2ZsWEVHQjFkQmFkcFZtR3BXSDhMZjNXZndMZVBhVXYwQ0ZHWWdsWlF0QXI3dW14el95Vmk3NEhVQzltbXZFLVVhdkVxdTdPZlZXWmRZVy1LWXJ30gGzAUFVX3lxTE4tOGM2cnNfZVJzTDU1WGhTdEg0bkxtUDB0U09HdC1uRXJFVEd6VnRKMkNteWFFQnBDdlRRNVdIb2N5bUJpUnFSVWs5VXZOaGR0UE50UnpOckVuMlhQRnQ2anRubkpNb3IwME0tb2EwQ0IwaGRuUmNMVnAwV21EbHdobU95ck45eEZPVWRlcW03dHNQbUgtdkFvRW1EM3pOZlJCbHNKVE54NVdJRHVIV013cDYw"
   }
 ]

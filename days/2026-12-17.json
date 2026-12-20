@@ -12032,6 +12032,10 @@
       {
         "id": "google-financing",
         "kind": "rss"
+      },
+      {
+        "id": "google-campus",
+        "kind": "rss"
       }
     ],
     "title": "Nscale weighs sale of flagship West Virginia data center: report - TechTarget",
