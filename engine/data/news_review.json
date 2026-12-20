@@ -101,11 +101,11 @@
       "sources": []
     },
     "1ac8a606971ab794aa73b5bd99491b9ec7e5c37883d98d439b4b46e11c01248a": {
-      "outcome": "accepted",
+      "outcome": "deferred",
       "reviewed_on": "2026-12-20",
-      "reason": "New pipeline row planned:spacex-colossus-3, stage permits on 9 Dec 2026 (Cochise County P&Z special use permit, subject to appeal).",
+      "revisit_on": "2026-12-26",
+      "reason": "Colossus 3 appeal check: the appeal deadline to the Cochise County Board of Supervisors is 24 Dec 2026. If an appeal was filed, change planned:spacex-colossus-3 to stage stalled until SpaceX withdraws or the appeal is decided in its favour; if none was filed, keep it planned (stage permits).",
       "sources": [
-        "https://www.kjzz.org/text/business/2026-12-10/spacexs-colossus-3-data-center-clears-1st-cochise-county-hurdle-despite-fierce-community-pushback",
         "https://tucson.com/news/local/government-politics/article_ad097ef7-a41b-46ec-9591-6834780e93bb.html"
       ]
     },
@@ -366,7 +366,7 @@
     "51111106a74451f4f95ecbd8dda4c66039732d84cf34f7fa616c5e90902915a0": {
       "outcome": "accepted",
       "reviewed_on": "2026-12-20",
-      "reason": "epoch:openai-stargate-lordstown status override to stalled: SoftBank ended its proof-of-concept data center (softbank-ends-proof-of-concept).",
+      "reason": "epoch:openai-stargate-lordstown status override to cancelled: SoftBank ended its proof-of-concept data center (softbank-ends-proof-of-concept).",
       "sources": [
         "https://www.wfmj.com/news/local-news/lordstown/softbank-issues-cease-and-desist-on-lordstown-data-center-project/article_29b506f2-53fc-4726-9f6d-f9f75c88c185.html",
         "https://www.tribtoday.com/news/local-news/2026/12/softbank-mum-about-lordstown-plants-fate/"
@@ -621,7 +621,7 @@
     "85dc1f5471737b9c4e2fa3b2e3216bb087b301c332671026ae9ea2cb5593ac80": {
       "outcome": "accepted",
       "reviewed_on": "2026-12-20",
-      "reason": "epoch:openai-stargate-lordstown status override to stalled: SoftBank ended its proof-of-concept data center (softbank-ends-proof-of-concept).",
+      "reason": "epoch:openai-stargate-lordstown status override to cancelled: SoftBank ended its proof-of-concept data center (softbank-ends-proof-of-concept).",
       "sources": [
         "https://www.wfmj.com/news/local-news/lordstown/softbank-issues-cease-and-desist-on-lordstown-data-center-project/article_29b506f2-53fc-4726-9f6d-f9f75c88c185.html",
         "https://www.tribtoday.com/news/local-news/2026/12/softbank-mum-about-lordstown-plants-fate/"
