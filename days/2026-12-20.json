@@ -1,0 +1,256 @@
+[
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-20T00:54:47+00:00",
+    "id": "648a7dc2a41d22f16c6395eb59530be4ae52e8d30f3166876aa4e191defc144f",
+    "published_raw": null,
+    "publisher": "www.scinexx.de",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "de",
+        "seendate": "2026-12-19T22:02:00.000Z"
+      }
+    ],
+    "title": "Vor Norwegen wird ein KI-Rechenzentrum in einem schwimmenden Windrad erprobt",
+    "url": "https://www.scinexx.de/news/technik/vor-norwegen-wird-ein-ki-rechenzentrum-in-einem-schwimmenden-windrad-erprobt/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-20T00:54:47+00:00",
+    "id": "b9f697a155a174e7d8d009b7d649a5b59a51242259df51322a1d0f3f77706822",
+    "published_raw": null,
+    "publisher": "www.kasu.org",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-19T22:31:00.000Z"
+      }
+    ],
+    "title": "Data centers are booming in Brazil. A climate fight is brewing",
+    "url": "https://www.kasu.org/weather-environment-infrastructure/2026-12-18/data-centers-are-booming-in-brazil-a-climate-fight-is-brewing"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-20T00:54:47+00:00",
+    "id": "b79aa0f4904383bc3812f40248297d5250a9e7d9336fe0e23a0a931805e39526",
+    "published_raw": null,
+    "publisher": "www.texarkanagazette.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-19T22:46:00.000Z"
+      }
+    ],
+    "title": "Texas data centers to receive $6.6 billion in sales tax breaks over the next two years",
+    "url": "https://www.texarkanagazette.com/news/2026/dec/19/texas-data-centers-to-receive-66-billion-in-sales/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-20T00:54:47+00:00",
+    "id": "162f9c2141b285792c8744c71645f06b179ec2cd11d59824d64fc9301fe00b67",
+    "published_raw": null,
+    "publisher": "local21news.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-19T23:02:00.000Z"
+      }
+    ],
+    "title": "Judge grants pause on further construction of controversial data center project",
+    "url": "https://local21news.com/news/local/judge-grants-pause-on-further-construction-of-controversial-data-center-project-pax-1-cumberland-county-middlesex-township-pa-pennsylvania-court-case-lawsuit-ai-data-center"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-20T00:54:47+00:00",
+    "id": "0766df8239e4983bc2d3447007e233a4a7083125020def6a64af3de3543b585c",
+    "published_raw": null,
+    "publisher": "www.northcentralpa.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-19T23:31:00.000Z"
+      }
+    ],
+    "title": "Snyder County weighs solar, data center subdivision rules | Local",
+    "url": "https://www.northcentralpa.com/news/local/snyder-county-weighs-new-subdivision-rules-for-solar-facilities-and-data-centers/article_ffac4bce-7e8f-44f6-82e0-08acb8b71473.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-20T00:54:47+00:00",
+    "id": "bf9aac5fb7cd9f34fcf4a193366ba8ebb94ba9ee6f367b231e2695e72d057c78",
+    "published_raw": null,
+    "publisher": "smallbiztrends.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-20T00:01:00.000Z"
+      }
+    ],
+    "title": "Oracle Achieves 38% Revenue Surge and Unveils Major AI Datacenter Campus",
+    "url": "https://smallbiztrends.com/oracle-achieves-38-revenue-surge-and-unveils-major-ai-datacenter-campus/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-20T00:54:47+00:00",
+    "id": "0656d5781e56f553776ba26c6bb1400ec3914fcd3f56cdbe94a22c8d2ec5dcce",
+    "published_raw": null,
+    "publisher": "www.ecoportal.net",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "es",
+        "seendate": "2026-12-20T00:31:00.000Z"
+      }
+    ],
+    "title": "Whitehouse calcula en US$40 000 millones lo que la ley BAAJA cobra a los centros de datos",
+    "url": "https://www.ecoportal.net/energia/centros-de-datos-baaja-whiteh/"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-20T00:54:47+00:00",
+    "id": "a09e808cbd8ec13982f0b7f5140a623525d11bb0fc04c9986759350f457fd926",
+    "published_raw": "Sat, 19 Dec 2026 19:04:24 GMT",
+    "publisher": "WHP Harrisburg",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Judge grants pause on further construction of controversial data center project - WHP Harrisburg",
+    "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPV1ljSUEwbUd4M0JCQjJTRlA1OXJ6dUFmeXR1VFhaNGNsU2xmOGU3RVhxUVBvN0lHcjJNZTBKRmxnbUw3RThqVG94S1o5TnBOLUFwWS1FdU1PSU5Na0lMZ1I1aFZaM3pyQ3BEemNNWGMtZ1c0aDdwUmg1dzFzYWVmOFNIRlJmZUJyMVF3Wkthd3J2UkxnbU85dGpjMGpfZWRmeXZKaWlUVU1RVjB1cnVXREtiSXZaYy1YX1lrSUY2LUxKUU14Sk5oM3cxUk9CUjIyU29KNGFpdHhPc3psbDk2YWdfV1pHTTlhU09YNDloMnVQM2JTSVpLdE1ab1RGQnlpNEFwUFU0ZmRDMFFpTHpCbmtGQ2VVMGJvZlhYVTNqdlBSaEZldXg2RWlYdXNINWRi"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-20T00:54:47+00:00",
+    "id": "cbe047cc71975b7e7346145a83c5d6544d8d2498312d51e7ea09c96bc89aed24",
+    "published_raw": "Fri, 18 Dec 2026 11:40:00 GMT",
+    "publisher": "Data Center Frontier",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "The AI Data Center Boom Isn’t Facing a Bottleneck. It’s Facing a Convergence - Data Center Frontier",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPbWkzQ1RmV2N5TFh2VExCanNIYjBiZml0c25QbVVCOTRIOXR2MjR0ejhSUl81WF83aU1lMUIwQlNJX3RDQkZuWHVzYUw3ZFZMRTUzdHhPZGFLcHFrWmVfWWtSVjU1UGhIczJKa2RmTlFXUUtWa1NjYTVFbW1xNWFzYlgxT3VUMVNGbExOSTJHR20wQnZPdExTRlA2TllvaVlnWTZoQThGd1RnRHp6RFVldmxRQ1Zjd0UzVFJTa2s0RkV6UV93RllyeUlFbG4zYmwx"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-20T00:54:47+00:00",
+    "id": "2c31dfed5a9e7cf7c8a6fd35e5607f7b06d8624f2a7e6c6ea0542e19ab339fbd",
+    "published_raw": "Sat, 19 Dec 2026 13:42:09 GMT",
+    "publisher": "MetroWest Daily News",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Beinsure forecast: Global investment in data center infrastructure could approach $6.7 tn by 2030 - MetroWest Daily News",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQVFlXc0M2eXR5MGFaN2JPT29yOUUyUlV1Sk9pZjhVYy0tYVQ4SXNuR1FqbDRpN0Y1dUg3Qi1nNi1XS0x2NG1wdkxvaHlOMDFpN0gzMzFOSVZxdWMyNW80NWY5My13b3k5eTM4ZV9ERnZGaHNXRnBpbUpwcUdPa2l3MnNzQlJOVHcxbFhTRDBESVZ3RkZRUGdaSjRFYnF5Um45RTNocGxfQUNxTnBQQ1VocC03THp6U0RyMUxJWDJIc0R4Y3pOVHZ2YmVJZWJ6RkpGazNoNkpqQXBlY2VNTFNheEx6UWg1bHdwMlJCYm9hYw"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-20T00:54:47+00:00",
+    "id": "de2e63e851c0b6bc455635f92005608d576b4dee8cda50af579bb77b39dcae40",
+    "published_raw": "Sat, 19 Dec 2026 13:40:16 GMT",
+    "publisher": "Kitsap Sun",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Beinsure forecast: Global investment in data center infrastructure could approach $6.7 tn by 2030 - Kitsap Sun",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZngtcWg2ekhaZ09QNzJHbFBjdWJpOFJJNU9BbGJkUWxTbnV0M1owVVlzOFlNR2tUQWg5VTVEX2FMUmxDR2lrTHZlcmNCTFFJaC1kamJFbzVWVUF4d1pITnlGTWMtRzRmRDVKekY1RjFJOVo4ZDZZM3JEeVBsTldRY2c2UXpLYzE4Zlp0SVJGYUhKcHVTaUJUMWpFSTNCNVZGVVJKd25xQm9iV3lCeF94TGpFQTMxelZiazZLMTRFZTk5Y0xucExSM2VvZ1JYOUdKbnVELTV6SWV6SnM2T3p4SkpQcw"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-20T00:54:47+00:00",
+    "id": "3ba4da591342fa03eeb23b62bab79b0003b47550318536174d98e78e427b87b8",
+    "published_raw": "Fri, 18 Dec 2026 23:05:53 GMT",
+    "publisher": "Yahoo Finance",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Oracle-OpenAI Data Center Gas Pipeline Delayed for Three Months - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQTUVRMm5VS0lQaExXSGNVYkd2dUNtbEI0bUxjMXJHUVhwSVBzZTB0QXVYd0NCeXkwR0xFbHF6dWZTS3FMUjFSeGhYWHgwSEJYX3dpVjFoZWtsS3BBZEdEczVhRDlYeGdaQWZ4QWduNEVpemRkZi1kVE85NW9xQVVzeU50T2hReHJkb0RmNm0taw"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-20T00:54:47+00:00",
+    "id": "d9b450a1e09670dc7bf84f68813e37fa61787eda991ee11fc5fcf8088956868e",
+    "published_raw": "Fri, 18 Dec 2026 14:09:05 GMT",
+    "publisher": "Daytona Beach News-Journal",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Vertical Data to Highlight AI Infrastructure Platforms at DealFlow Discovery Conference - Daytona Beach News-Journal",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPd0lzUGhxNkRHejhPWkREUjVveDZxb0RIN085MEE4djJZN1JteXQxZTZNSzkzRldHREFFQVFBZFJXMTNTU081Y21tTzRNOHNjQm5GYXdBUklKQ08zVGVzVHlubzhjTWZnY25UUjNIQjdiVWl0MzctZW9Pc3NqU2N1SG1fUUtKQ2hQTmRGY2lFaWVuQXFCN1FVRWNUdTBDTk9fWXgtX19UTHhuczNuVE8xNTVuTHpPYWZnajZ1UnBZbU1oc0RtVExZWkRyQ0V2VWY4VjI3anVWNk1vWHlPb0lNYkppMzc"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-20T00:54:47+00:00",
+    "id": "08c9afe9454814a0509ba4d9644e598a8daafa3eed5d66bda874db00eb509b09",
+    "published_raw": "Thu, 17 Dec 2026 07:23:03 GMT",
+    "publisher": "Canton Repository",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Phoenix Build Brief Maps 50 Arizona Data Center Campuses and 24 Chip Plant Sites From Public Records - Canton Repository",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQdGZTTjlPc2lzbUZmaWRraWFOOU5zcXZfS3FwSHJ0MUVfUXJiMnl4MGJaQ2JmVnVrOEFER1EzT0ZDMU9FSTJTM0VBR0VSS2ROVzR5VlZTeTdib1QwWXhNNVN5aFFxSmEtUzU4WnE4SUh0Ri1nSlhkelB4VUYzejNXRDhzYzZ6aXlEdlpTUEI2RVhwLUJYTHEwMVhmc2N4LTVwd0Y4T0V0ZFdJSXk5cHdhVkxmT3I0WkNZa0VqOEx0V083Y3FueG15aDEydTBaV0tfdFh1cmZEeVUweDdoTE1kOVdSckRoQ3daNmc"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-20T00:54:47+00:00",
+    "id": "99381f0d509f94991cf13d791ca2f03cdf0431be3e3beb3254bceca01e92c975",
+    "published_raw": "Sat, 19 Dec 2026 22:06:13 GMT",
+    "publisher": "Magzter",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Floating data centre off Norway to show how offshore wind can power AI | The Straits Times - newspaper - Magzter",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSF9oWUVrY2V0TzNEcXFjUHFWcWw2a1RpM256R1FKbnQ0WDJlY2FSUmFWdmZNZWRfWGpWVG1BQTFrUHpINlkyeXBWNmpHemtzV1FqZ3lNbEZFNFJUb3JwMFF0MTQ0djdfNFVYdE5lUUtmbzJFZTNkOUZKRVlUY3lTUmN0T0dJbldnSldGdW1EOUFDaDFPbFlWdmFaTEtxRHJXNXI5RmhjTi1yQ1B5N1czR3RrNTRyQlhKVnV1RkFIOUVISjh3NjRfakFB"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-20T00:54:47+00:00",
+    "id": "fef176ff93094a3a0c2965aebbaa032244cf3c75507ba6d25220bc24741891cc",
+    "published_raw": "Sat, 19 Dec 2026 20:40:00 GMT",
+    "publisher": "980 CJME",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Will Bell’s AI data centre drive up Saskatchewan power bills? - 980 CJME",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOGQ3eExuVjM3azZTX3V2UDBOeXZGSFBqaTY1YXFLZ2ZhLTJvOGhUaXN1ZFZndTl6LWU2VmhOYU1ZYnpjeDIzQlNFRjB2N2E3dE15UWFxazZ0QUF0cjZ3MEw4MXFReGotT2dka1FmOUdoRDNhclJRaE1LZUVQS1h6emVtaVAyZFVZQkZiU29FRDk1V2NvN09R"
+  }
+]
