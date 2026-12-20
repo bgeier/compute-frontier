@@ -1,4 +1,1132 @@
 {
   "schema": 1,
-  "decisions": {}
+  "decisions": {
+    "001466324157daa9f6b24145e3da1324dfb3ead71a0ee00813a68e35aab82d7a": {
+      "outcome": "irrelevant",
+      "reviewed_on": "2026-12-20",
+      "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
+      "sources": []
+    },
+    "00bad153d170d1b70f5b2f749b954011939688ebc1cec060129c42ad8b0405df": {
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-20",
+      "reason": "New pipeline row planned:spacex-colossus-3, stage permits on 9 Dec 2026 (Cochise County P&Z special use permit, subject to appeal).",
+      "sources": [
+        "https://www.kjzz.org/text/business/2026-12-10/spacexs-colossus-3-data-center-clears-1st-cochise-county-hurdle-despite-fierce-community-pushback",
+        "https://tucson.com/news/local/government-politics/article_ad097ef7-a41b-46ec-9591-6834780e93bb.html"
+      ]
+    },
+    "017e48d2706d5e7bac9c3013ecfbe5fef6ac69297d521732ac6138aa5c2ca6d7": {
+      "outcome": "deferred",
+      "reviewed_on": "2026-12-20",
+      "reason": "Monarch financing or restart lead (Nvidia guarantee, Google equity, Ionic merger, state comments, permit risk); no verified effect on stage yet. Recheck for a financing close or restart.",
+      "sources": [],
+      "revisit_on": "2026-12-27"
+    },
+    "040fe123405c35326205dcf642ca089aa47af94645e6d39a7537a43ff4cdd749": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "04a7fa5b8f7cb1280e04634ec4cd4d8f72ecd9cdc3c8ba38509ae367fb38eeba": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "0540f5fe294fff51c8ce11a97df08aed76340ffc5a63d33075f44b39bd22c2d0": {
+      "outcome": "irrelevant",
+      "reviewed_on": "2026-12-20",
+      "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
+      "sources": []
+    },
+    "0673252e6937599a964bc8f75671e656adb6d07646be44f282293306a499a300": {
+      "outcome": "irrelevant",
+      "reviewed_on": "2026-12-20",
+      "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
+      "sources": []
+    },
+    "077d05fc88b0859b9d30d84fb71034bd97c9114d55e291ebf0807fe5872f0aac": {
+      "outcome": "irrelevant",
+      "reviewed_on": "2026-12-20",
+      "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
+      "sources": []
+    },
+    "0bf60b680181582b1eda7e56002b06b311824f88ec782233b1cc2643dce20af1": {
+      "outcome": "irrelevant",
+      "reviewed_on": "2026-12-20",
+      "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
+      "sources": []
+    },
+    "0c80a32d480080ba5281c5203741a7ca92927f47bce610b190027a884d3b4bf9": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "0d87e868e9dff74a405f8ee1595098e7ec03fc8242f3665bfe3fcdf7f8d42caf": {
+      "outcome": "irrelevant",
+      "reviewed_on": "2026-12-20",
+      "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
+      "sources": []
+    },
+    "103e1ba0ca8b2040f14c7e3a64d928e31f171cc9bb421d8237671a24cd1aa6d0": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "11db5771fb9c84c4993a085af0ef1c26a33b1f7e5d41f46801233ae91bf4b661": {
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-20",
+      "reason": "New pipeline row planned:spacex-colossus-3, stage permits on 9 Dec 2026 (Cochise County P&Z special use permit, subject to appeal).",
+      "sources": [
+        "https://www.kjzz.org/text/business/2026-12-10/spacexs-colossus-3-data-center-clears-1st-cochise-county-hurdle-despite-fierce-community-pushback",
+        "https://tucson.com/news/local/government-politics/article_ad097ef7-a41b-46ec-9591-6834780e93bb.html"
+      ]
+    },
+    "1747e5dd1ab411b1d7f1bf6d475044bf6d16a6121a7ffa85fae33eda8b56cd64": {
+      "outcome": "irrelevant",
+      "reviewed_on": "2026-12-20",
+      "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
+      "sources": []
+    },
+    "1ac8a606971ab794aa73b5bd99491b9ec7e5c37883d98d439b4b46e11c01248a": {
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-20",
+      "reason": "New pipeline row planned:spacex-colossus-3, stage permits on 9 Dec 2026 (Cochise County P&Z special use permit, subject to appeal).",
+      "sources": [
+        "https://www.kjzz.org/text/business/2026-12-10/spacexs-colossus-3-data-center-clears-1st-cochise-county-hurdle-despite-fierce-community-pushback",
+        "https://tucson.com/news/local/government-politics/article_ad097ef7-a41b-46ec-9591-6834780e93bb.html"
+      ]
+    },
+    "1af28883ef03681b78d57a981cefece9a578b4fe8ad273f33038fb684a282936": {
+      "outcome": "irrelevant",
+      "reviewed_on": "2026-12-20",
+      "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
+      "sources": []
+    },
+    "1d9e73c1613f4524e581b25ab639e615ca619f479a178a1e86c0bb412a1b0990": {
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-20",
+      "reason": "New pipeline row planned:spacex-colossus-3, stage permits on 9 Dec 2026 (Cochise County P&Z special use permit, subject to appeal).",
+      "sources": [
+        "https://www.kjzz.org/text/business/2026-12-10/spacexs-colossus-3-data-center-clears-1st-cochise-county-hurdle-despite-fierce-community-pushback",
+        "https://tucson.com/news/local/government-politics/article_ad097ef7-a41b-46ec-9591-6834780e93bb.html"
+      ]
+    },
+    "1db094271a1aafcb8c676b70cda23983d66bf02f82abfa41d2d727af712c853b": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "1ed0c4f4147a3e1cceea0dd946b803c4a56fbb062bd4a0daf3146158308722cc": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "21923e06a59c0d0121438961a6882b4ec9b63bd1bb51772233ef1351105ba760": {
+      "outcome": "deferred",
+      "reviewed_on": "2026-12-20",
+      "reason": "Monarch financing or restart lead (Nvidia guarantee, Google equity, Ionic merger, state comments, permit risk); no verified effect on stage yet. Recheck for a financing close or restart.",
+      "sources": [],
+      "revisit_on": "2026-12-27"
+    },
+    "22007df3bd76c87f4e755db09344a34ffa7e2fa193a8e2ba3c82d9ddde4ae31c": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "23d2490a287e354abc61bb3f34cfa9baea2263be90fa05f9510e57b9604ff4cf": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "26ba185f13abba8167b4c9afa5e9c6e224ac8c06ade969fb3bb8e04ce78dc9f5": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "2702136d2650b364de2887979bfdd8126033763b0d95ebaab6d4c09ce0ced2e0": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "2805136d8bf77b49238f807b2e76767c758b83d33cc1ba3737b42554a474d3aa": {
+      "outcome": "irrelevant",
+      "reviewed_on": "2026-12-20",
+      "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
+      "sources": []
+    },
+    "2a51b57cfcbe4c383cd064a2adc3dc6ee218a796edd966e2326d9606bac38603": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "2bf4faee0425c7c6675250e37378bde3a2a30b2047032593c018da4ae479874a": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "2cbd13921982b973b794eb269d8fc30665925b347b9687270043337532a37344": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "2e3b417b3100be7b4cf93ca0a0f5321204c64dc3fe093278ac63bccb519a443a": {
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-20",
+      "reason": "New pipeline row planned:spacex-colossus-3, stage permits on 9 Dec 2026 (Cochise County P&Z special use permit, subject to appeal).",
+      "sources": [
+        "https://www.kjzz.org/text/business/2026-12-10/spacexs-colossus-3-data-center-clears-1st-cochise-county-hurdle-despite-fierce-community-pushback",
+        "https://tucson.com/news/local/government-politics/article_ad097ef7-a41b-46ec-9591-6834780e93bb.html"
+      ]
+    },
+    "2e3c10439c3bf4cf2bba96f45cde5446c0d0c563c19e4a1d86408aebaed17d74": {
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-20",
+      "reason": "New pipeline row planned:spacex-colossus-3, stage permits on 9 Dec 2026 (Cochise County P&Z special use permit, subject to appeal).",
+      "sources": [
+        "https://www.kjzz.org/text/business/2026-12-10/spacexs-colossus-3-data-center-clears-1st-cochise-county-hurdle-despite-fierce-community-pushback",
+        "https://tucson.com/news/local/government-politics/article_ad097ef7-a41b-46ec-9591-6834780e93bb.html"
+      ]
+    },
+    "2e576d1b7f6d30822e369ad62a696a17fce6e3265f7e0e2a350400caea7014eb": {
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-20",
+      "reason": "planned:nscale-monarch note: FT-reported sale deliberation, recorded with Nscale's 11 Dec denial; stage stays stalled.",
+      "sources": [
+        "https://www.newsfromthestates.com/node/442100"
+      ]
+    },
+    "34d9fda5ac523507938af0a4cec79a3a22692dbe3702836d14f3fb8ad18e0276": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "36eb251beed7bbcfc5717f6df294fc714e306cf6a20e85e5896196604d46c27e": {
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-20",
+      "reason": "New pipeline row planned:spacex-colossus-3, stage permits on 9 Dec 2026 (Cochise County P&Z special use permit, subject to appeal).",
+      "sources": [
+        "https://www.kjzz.org/text/business/2026-12-10/spacexs-colossus-3-data-center-clears-1st-cochise-county-hurdle-despite-fierce-community-pushback",
+        "https://tucson.com/news/local/government-politics/article_ad097ef7-a41b-46ec-9591-6834780e93bb.html"
+      ]
+    },
+    "373ff3f1ba2fe9b3e1d085f311432cb6cc4cf0d0fa5164998a204fc6959be22c": {
+      "outcome": "irrelevant",
+      "reviewed_on": "2026-12-20",
+      "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
+      "sources": []
+    },
+    "3b2c8b5751870a180484489a55c545fa14b4077d71929805540b8e023e6af1f8": {
+      "outcome": "deferred",
+      "reviewed_on": "2026-12-20",
+      "reason": "Monarch financing or restart lead (Nvidia guarantee, Google equity, Ionic merger, state comments, permit risk); no verified effect on stage yet. Recheck for a financing close or restart.",
+      "sources": [],
+      "revisit_on": "2026-12-27"
+    },
+    "3da70cedf75f7f467c978fd5cd7a1f100c8de7fde21626baf006d7b561bbf41b": {
+      "outcome": "irrelevant",
+      "reviewed_on": "2026-12-20",
+      "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
+      "sources": []
+    },
+    "4321b06409cb7dc7b40b7d5ced725e58a719d0c9d40636b4a68bb49e8f7c81aa": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "433cc6fb5a0228b0e3aac4a121d5f29cd76a8fae7c04fa4b4972489bdea4bef7": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "44b8ed7cffd843cfb7452e190b500778c8b29bec335cecfb58c7063e54afa2e9": {
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-20",
+      "reason": "planned:nscale-monarch note: Nscale said on 11 Dec 2026 that reports of a Monarch site sale were false; stage stays stalled.",
+      "sources": [
+        "https://www.newsfromthestates.com/node/442100"
+      ]
+    },
+    "45830659c730a20bd95c7905577263f6a43fdc2846e8f5873cb507e4441fd0ed": {
+      "outcome": "irrelevant",
+      "reviewed_on": "2026-12-20",
+      "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
+      "sources": []
+    },
+    "46dc7f72ea675c2e453347c283e75df8341923e7462c72df1047d33b7a68b8f3": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "48da4cd6efaa6db167312380a755b4581882705c0e7640b3a2425ed2255b5f0b": {
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-20",
+      "reason": "New pipeline row planned:spacex-colossus-3, stage permits on 9 Dec 2026 (Cochise County P&Z special use permit, subject to appeal).",
+      "sources": [
+        "https://www.kjzz.org/text/business/2026-12-10/spacexs-colossus-3-data-center-clears-1st-cochise-county-hurdle-despite-fierce-community-pushback",
+        "https://tucson.com/news/local/government-politics/article_ad097ef7-a41b-46ec-9591-6834780e93bb.html"
+      ]
+    },
+    "4add4ac9f6b6ddd099f5a5915d25f0a52189caf78f3b72fc33287f8ba3d25984": {
+      "outcome": "irrelevant",
+      "reviewed_on": "2026-12-20",
+      "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
+      "sources": []
+    },
+    "4d6b47eacdb1b9137997cde6b7c1a96da1b770e7201c1f8d88a7cfd3e9078eee": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "4dbd96cd2d9e22a3f8e0195faa118311717326d4003b65ef9aa1a2c30e6aa554": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "4e0551e33ee26f837f75ad34b0b4fb737e2611b577bdddc35b1621edeea68fd3": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "4e06462eed73001c3c067ad306d769c5815c90791f9999cf083682d94125b671": {
+      "outcome": "deferred",
+      "reviewed_on": "2026-12-20",
+      "reason": "Monarch financing or restart lead (Nvidia guarantee, Google equity, Ionic merger, state comments, permit risk); no verified effect on stage yet. Recheck for a financing close or restart.",
+      "sources": [],
+      "revisit_on": "2026-12-27"
+    },
+    "4fe08dc914af058b87eecd8e06fd3052d4e9ece34c5ff2806c3771d24eeca468": {
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-20",
+      "reason": "epoch:openai-stargate-abilene timeline: Oracle reported full delivery (832 MW IT load) on 14 Dec 2026 (oracle-full-delivery).",
+      "sources": [
+        "https://s23.q4cdn.com/440135859/files/content_files/Oracle_Q2_FY2027_Transcript.pdf"
+      ]
+    },
+    "51111106a74451f4f95ecbd8dda4c66039732d84cf34f7fa616c5e90902915a0": {
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-20",
+      "reason": "epoch:openai-stargate-lordstown status override to stalled: SoftBank ended its proof-of-concept data center (softbank-ends-proof-of-concept).",
+      "sources": [
+        "https://www.wfmj.com/news/local-news/lordstown/softbank-issues-cease-and-desist-on-lordstown-data-center-project/article_29b506f2-53fc-4726-9f6d-f9f75c88c185.html",
+        "https://www.tribtoday.com/news/local-news/2026/12/softbank-mum-about-lordstown-plants-fate/"
+      ]
+    },
+    "53b4c64af8796a13025ef870191af27d875b90b8f307d179130f53596eed71e7": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "552c4a9d20bc63e18b001c5805fb0a7eca5c6cf52ee5404cee5473ea7ff5fef3": {
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-20",
+      "reason": "epoch:openai-stargate-abilene timeline: Oracle reported full delivery (832 MW IT load) on 14 Dec 2026 (oracle-full-delivery).",
+      "sources": [
+        "https://s23.q4cdn.com/440135859/files/content_files/Oracle_Q2_FY2027_Transcript.pdf"
+      ]
+    },
+    "576bba0888ccc835d4db4b37e7bd0f5fb09b3149153b4fd4805d547789338023": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "58ce34289ac10b66badbd7c02fdd3832e99e9f974851dfb24f42c01ffa0cc800": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "58fd4e523dd9ae4f0fcc64a64baaf0238764b4fe7b8cd7cdbd5725d66b5a80c0": {
+      "outcome": "deferred",
+      "reviewed_on": "2026-12-20",
+      "reason": "Monarch financing or restart lead (Nvidia guarantee, Google equity, Ionic merger, state comments, permit risk); no verified effect on stage yet. Recheck for a financing close or restart.",
+      "sources": [],
+      "revisit_on": "2026-12-27"
+    },
+    "5c4232ad3d2554e81419ec1143f9716119c84757d409aa0ac34cd4042e6ac78b": {
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-20",
+      "reason": "New pipeline row planned:spacex-colossus-3, stage permits on 9 Dec 2026 (Cochise County P&Z special use permit, subject to appeal).",
+      "sources": [
+        "https://www.kjzz.org/text/business/2026-12-10/spacexs-colossus-3-data-center-clears-1st-cochise-county-hurdle-despite-fierce-community-pushback",
+        "https://tucson.com/news/local/government-politics/article_ad097ef7-a41b-46ec-9591-6834780e93bb.html"
+      ]
+    },
+    "5c8661a5637fe0f4fadc05048a8637c73c0b35c4c5b3ee381719cf83f3250899": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "5d08c3c042f7f28b4dcd62d7a89ad55f9205a1f7d8ad437486f6b805b295dc52": {
+      "outcome": "irrelevant",
+      "reviewed_on": "2026-12-20",
+      "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
+      "sources": []
+    },
+    "5e8d37083ae5f9a55591df290c47d5414886af50071fad5f6749aa466a7f52b8": {
+      "outcome": "deferred",
+      "reviewed_on": "2026-12-20",
+      "reason": "Monarch financing or restart lead (Nvidia guarantee, Google equity, Ionic merger, state comments, permit risk); no verified effect on stage yet. Recheck for a financing close or restart.",
+      "sources": [],
+      "revisit_on": "2026-12-27"
+    },
+    "5f82f5d67a267cd6f5fa2192ec006b0babbcd98b6c5a40b9511d175cc57cc46d": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "6004237a7fc5f673f45bd3603952a96bdf64eff2b441fe5a79fb86c4ca5c6a42": {
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-20",
+      "reason": "New pipeline row planned:spacex-colossus-3, stage permits on 9 Dec 2026 (Cochise County P&Z special use permit, subject to appeal).",
+      "sources": [
+        "https://www.kjzz.org/text/business/2026-12-10/spacexs-colossus-3-data-center-clears-1st-cochise-county-hurdle-despite-fierce-community-pushback",
+        "https://tucson.com/news/local/government-politics/article_ad097ef7-a41b-46ec-9591-6834780e93bb.html"
+      ]
+    },
+    "6108403935906d57b403e977d09dcda125cdf1333d278b906b771712cd50363e": {
+      "outcome": "irrelevant",
+      "reviewed_on": "2026-12-20",
+      "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
+      "sources": []
+    },
+    "627c1f393bf30da403315d14809d2358ed7f879d7906db2dfebaafd13d0c96d2": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "63dc00a10758a1d63bb03d3a42c8634c1bb30a366a5ef766d6426ecd3d95ce02": {
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-20",
+      "reason": "planned:nscale-monarch note: FT-reported sale deliberation, recorded with Nscale's 11 Dec denial; stage stays stalled.",
+      "sources": [
+        "https://www.newsfromthestates.com/node/442100"
+      ]
+    },
+    "666f8f7625ae48363bea458cb5ee3b592ec8d27f7c927a731c206b208872124a": {
+      "outcome": "irrelevant",
+      "reviewed_on": "2026-12-20",
+      "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
+      "sources": []
+    },
+    "6878c53c0b5429c837c74a3656e0973d78c5af3cf7fe5bcc6c942b1580f75d15": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "68a9a37a92bb15f57188cc0cd225fb906eb319983445f124f3bd4c24d0e3f1a6": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "68f75ebf6077b660704c6953ae99cd2bd1bcb1c9f508edf50668203f5978826c": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "69bc7df4dd44dd662301e4eb2d44bd13d0466dbb6a13b29432194f30b6fd61c8": {
+      "outcome": "irrelevant",
+      "reviewed_on": "2026-12-20",
+      "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
+      "sources": []
+    },
+    "6aa9baa6a72bd8c8386926ded73e6591887eb26c8bfd81eedde70ea583ee8901": {
+      "outcome": "deferred",
+      "reviewed_on": "2026-12-20",
+      "reason": "Monarch financing or restart lead (Nvidia guarantee, Google equity, Ionic merger, state comments, permit risk); no verified effect on stage yet. Recheck for a financing close or restart.",
+      "sources": [],
+      "revisit_on": "2026-12-27"
+    },
+    "6b0d9b981f47517f8fff728e2c9d926ce4bbfaa8d70eec64eb8fa46379b1db7b": {
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-20",
+      "reason": "planned:nscale-monarch note: Nscale said on 11 Dec 2026 that reports of a Monarch site sale were false; stage stays stalled.",
+      "sources": [
+        "https://www.newsfromthestates.com/node/442100"
+      ]
+    },
+    "6e4af44d1d6f5c71223b7749ed7f499b9b86da4912ab5db196ca5b1103026f2c": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "6eb2cbbf4c3820145ee6ef3afa6d5f3b1a79ac5b76411f31df5197b9334b5c16": {
+      "outcome": "deferred",
+      "reviewed_on": "2026-12-20",
+      "reason": "Monarch financing or restart lead (Nvidia guarantee, Google equity, Ionic merger, state comments, permit risk); no verified effect on stage yet. Recheck for a financing close or restart.",
+      "sources": [],
+      "revisit_on": "2026-12-27"
+    },
+    "7259352d84633ae0b608faca29619ee7821d4d4e359f99218140f94ba740aa4d": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "74b930b396b178106aef1b03d198a7738c88c32b11c792a457a42c91bd68d2ed": {
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-20",
+      "reason": "epoch:openai-stargate-abilene timeline: Oracle reported full delivery (832 MW IT load) on 14 Dec 2026 (oracle-full-delivery).",
+      "sources": [
+        "https://s23.q4cdn.com/440135859/files/content_files/Oracle_Q2_FY2027_Transcript.pdf"
+      ]
+    },
+    "74dc0abbde3955038b9a3c483b26d6889a6c5dfe80cccb8ffbe13e244c39529d": {
+      "outcome": "irrelevant",
+      "reviewed_on": "2026-12-20",
+      "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
+      "sources": []
+    },
+    "75fabdad479edd6da68e7d27bdc83ce881fa8ebe3230ccc7a2fc0f398d94ea0c": {
+      "outcome": "irrelevant",
+      "reviewed_on": "2026-12-20",
+      "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
+      "sources": []
+    },
+    "76f4297b88d92781f97b5cb2f180501a54a735b27558c09eda3ddbdec5e92c1e": {
+      "outcome": "irrelevant",
+      "reviewed_on": "2026-12-20",
+      "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
+      "sources": []
+    },
+    "772daa58be073b18b4f592ef30f8c6a08c9b1ebd2d12942f39e1975c5862286a": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "7c43b8e1cbb25d9d1ff2ef4b73e342b44c2c5c7efdd06f157caefe211a740e16": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "81f61f0ef66581d9153d6ca93bcf4077bb28e65ad8306b3d7e14c52c789adcae": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "82215d207450d70b858837c1ae4d3a0cb1653f097a22597e1df81c23b737b104": {
+      "outcome": "irrelevant",
+      "reviewed_on": "2026-12-20",
+      "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
+      "sources": []
+    },
+    "84b5a7f9ac4abd0b12b505438b0ddda0f14405cbe232361cb9d1de04439f5ce9": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "85dc1f5471737b9c4e2fa3b2e3216bb087b301c332671026ae9ea2cb5593ac80": {
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-20",
+      "reason": "epoch:openai-stargate-lordstown status override to stalled: SoftBank ended its proof-of-concept data center (softbank-ends-proof-of-concept).",
+      "sources": [
+        "https://www.wfmj.com/news/local-news/lordstown/softbank-issues-cease-and-desist-on-lordstown-data-center-project/article_29b506f2-53fc-4726-9f6d-f9f75c88c185.html",
+        "https://www.tribtoday.com/news/local-news/2026/12/softbank-mum-about-lordstown-plants-fate/"
+      ]
+    },
+    "872ec925b9eca7f5811d1b492f336eaa3aff4fdf5df85a05a28bac936c51d4ca": {
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-20",
+      "reason": "New pipeline row planned:spacex-colossus-3, stage permits on 9 Dec 2026 (Cochise County P&Z special use permit, subject to appeal).",
+      "sources": [
+        "https://www.kjzz.org/text/business/2026-12-10/spacexs-colossus-3-data-center-clears-1st-cochise-county-hurdle-despite-fierce-community-pushback",
+        "https://tucson.com/news/local/government-politics/article_ad097ef7-a41b-46ec-9591-6834780e93bb.html"
+      ]
+    },
+    "8825e8e77c9e06b9acf422ed5f1c39086a10c09a79fe9f45a362c911ee418228": {
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-20",
+      "reason": "epoch:openai-stargate-abilene timeline: Oracle reported full delivery (832 MW IT load) on 14 Dec 2026 (oracle-full-delivery).",
+      "sources": [
+        "https://s23.q4cdn.com/440135859/files/content_files/Oracle_Q2_FY2027_Transcript.pdf"
+      ]
+    },
+    "882d8fd5820e5b7e5d8ff06e4b8bbb79b34990072ca1599e4efc64efbdacd368": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "88327fc4526272b3593a08d7d2b403ee9282ee274fe9a956fd55658f87253f41": {
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-20",
+      "reason": "planned:nscale-monarch note: Nscale said on 11 Dec 2026 that reports of a Monarch site sale were false; stage stays stalled.",
+      "sources": [
+        "https://www.newsfromthestates.com/node/442100"
+      ]
+    },
+    "8a0c26d934ad5e3bba29ab1504a3e1e7a11674a2877247c63fb64a9646a8f8dc": {
+      "outcome": "irrelevant",
+      "reviewed_on": "2026-12-20",
+      "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
+      "sources": []
+    },
+    "8aaaf3de795a98bb97633f18409579eccb3255a3fb7715a01968010717cb3e11": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "8b9706e0e199ce8ef2fa93094d3795abf79cdda9fc1e12c02ebab5182d642d02": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "8c2957c3ee8696541f1cbab8b99a40036697117c140c7c9ee9553761585865ad": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "8c65c6b1bc3b6d1240b61d6abaecd6bd5dabbf23de5e6d6e613f9a513b0b9185": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "8c7842ebfe50c3fcb62c26a9b6e319896b2a8e3a04ae0038b6b3a76d2b4f85a1": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "8c9c81c5a3073511a88140573c21b31f8451ba84e145d47f84066e69ea39eec0": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "8f91bf00d95de775a0d185b4f3819b0f04a5c94dfa1322a9377777932329be0b": {
+      "outcome": "deferred",
+      "reviewed_on": "2026-12-20",
+      "reason": "Monarch financing or restart lead (Nvidia guarantee, Google equity, Ionic merger, state comments, permit risk); no verified effect on stage yet. Recheck for a financing close or restart.",
+      "sources": [],
+      "revisit_on": "2026-12-27"
+    },
+    "908e3e647f79fa2acf9ecf5eaefc2e106432bb3b9e0daf3a8dea0c0aaa057fce": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "94a484e5681cff72efb4debb51136d16e1f657db552b65c4660ebde3a58fac63": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "96cc0c311f997b4187fc16ae8183b38d138c513e7c6e2d19afb2130a88a68058": {
+      "outcome": "irrelevant",
+      "reviewed_on": "2026-12-20",
+      "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
+      "sources": []
+    },
+    "96ddc5b64bd69bd2206af4123d0bc83ec08a8d622eed96a86cde0a73ed337143": {
+      "outcome": "deferred",
+      "reviewed_on": "2026-12-20",
+      "reason": "Monarch financing or restart lead (Nvidia guarantee, Google equity, Ionic merger, state comments, permit risk); no verified effect on stage yet. Recheck for a financing close or restart.",
+      "sources": [],
+      "revisit_on": "2026-12-27"
+    },
+    "9b159ca43a91d940b3ed071bb4d5042f83016b1c55290c83972fb4f2399892a2": {
+      "outcome": "irrelevant",
+      "reviewed_on": "2026-12-20",
+      "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
+      "sources": []
+    },
+    "a15bc6fd3f13cfc814a08dd1bd34e03e1914cfea48fd83efd2f2961c0b9c3e82": {
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-20",
+      "reason": "New pipeline row planned:spacex-colossus-3, stage permits on 9 Dec 2026 (Cochise County P&Z special use permit, subject to appeal).",
+      "sources": [
+        "https://www.kjzz.org/text/business/2026-12-10/spacexs-colossus-3-data-center-clears-1st-cochise-county-hurdle-despite-fierce-community-pushback",
+        "https://tucson.com/news/local/government-politics/article_ad097ef7-a41b-46ec-9591-6834780e93bb.html"
+      ]
+    },
+    "a3a958e161d5a5ee1520342a0d4fb2bbb69dcee16d09223ed9a70a9272c660da": {
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-20",
+      "reason": "planned:nscale-monarch note: FT-reported sale deliberation, recorded with Nscale's 11 Dec denial; stage stays stalled.",
+      "sources": [
+        "https://www.newsfromthestates.com/node/442100"
+      ]
+    },
+    "a6288884ebdcc8ee6d2a26aaa43928d9c4532ae683c3e685540bfd23163f8300": {
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-20",
+      "reason": "New pipeline row planned:spacex-colossus-3, stage permits on 9 Dec 2026 (Cochise County P&Z special use permit, subject to appeal).",
+      "sources": [
+        "https://www.kjzz.org/text/business/2026-12-10/spacexs-colossus-3-data-center-clears-1st-cochise-county-hurdle-despite-fierce-community-pushback",
+        "https://tucson.com/news/local/government-politics/article_ad097ef7-a41b-46ec-9591-6834780e93bb.html"
+      ]
+    },
+    "a7490dbd3932751b7a96f152e6dbdef63bb43825bc231bdf1ea154685b4d9152": {
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-20",
+      "reason": "New pipeline row planned:spacex-colossus-3, stage permits on 9 Dec 2026 (Cochise County P&Z special use permit, subject to appeal).",
+      "sources": [
+        "https://www.kjzz.org/text/business/2026-12-10/spacexs-colossus-3-data-center-clears-1st-cochise-county-hurdle-despite-fierce-community-pushback",
+        "https://tucson.com/news/local/government-politics/article_ad097ef7-a41b-46ec-9591-6834780e93bb.html"
+      ]
+    },
+    "a83da24742176367bbd5b4361b81671c3711c22cc2ff45cf99bda2dadffa5fbf": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "ae80e3436118850ab85fa571b77b84b758a145ba4dcdf1a14692cfd145c3b6fe": {
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-20",
+      "reason": "planned:nscale-monarch note: Nscale said on 11 Dec 2026 that reports of a Monarch site sale were false; stage stays stalled.",
+      "sources": [
+        "https://www.newsfromthestates.com/node/442100"
+      ]
+    },
+    "aeabf26412742459b9557016ad38f0f26fdaa67fc47667fa4f58d3c3aca720f8": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "b0787f3427cb17f6412128ba31c2d706ebb841e78d8b6b1b5aec5588818191be": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "b16780a38e6452950c4fac85995bfd2edee7a7773d9fc1564766c2eb089765c2": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "b199ab2727d08bb4cc373e0671c604b34649aefb322be21b572676b15d493280": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "b2a4bf05a60484ce4d1a4912348525ac934c9134aadcf887be61f19b24e07d70": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "b324466a77fef583f9ee4914adc440a06846704022c4a2b143743a3449637505": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "b4427bac2db00285c0d6ea826c8be087ddecb81b2fdeec2c4879bb24adbd9d39": {
+      "outcome": "irrelevant",
+      "reviewed_on": "2026-12-20",
+      "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
+      "sources": []
+    },
+    "b4deaa95d35532d61533c5385297c0542866df1571e05ecc91ebd6cdb1195e2f": {
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-20",
+      "reason": "New pipeline row planned:spacex-colossus-3, stage permits on 9 Dec 2026 (Cochise County P&Z special use permit, subject to appeal).",
+      "sources": [
+        "https://www.kjzz.org/text/business/2026-12-10/spacexs-colossus-3-data-center-clears-1st-cochise-county-hurdle-despite-fierce-community-pushback",
+        "https://tucson.com/news/local/government-politics/article_ad097ef7-a41b-46ec-9591-6834780e93bb.html"
+      ]
+    },
+    "b6c188c163d9114aa6dc4011279ff077a33374f58a4338703d08632897c416d6": {
+      "outcome": "irrelevant",
+      "reviewed_on": "2026-12-20",
+      "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
+      "sources": []
+    },
+    "b7bc785a6750c24b3d7a3be9bdcfc051455a2825db65e0bf2c3b80205c92da19": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "c111f9b2465644d23247abadb8dcb7cf3897793590d6498c02e78892023c693f": {
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-20",
+      "reason": "New pipeline row planned:spacex-colossus-3, stage permits on 9 Dec 2026 (Cochise County P&Z special use permit, subject to appeal).",
+      "sources": [
+        "https://www.kjzz.org/text/business/2026-12-10/spacexs-colossus-3-data-center-clears-1st-cochise-county-hurdle-despite-fierce-community-pushback",
+        "https://tucson.com/news/local/government-politics/article_ad097ef7-a41b-46ec-9591-6834780e93bb.html"
+      ]
+    },
+    "c190f2f2a709f9714f88055d3d23126d50ca5a14915e2b3a9ed140f8ee0c0c2d": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "c2c48b19d43bdbb428f52f13cbb2aed79fee65d338662ed2bbcb4a0c06392fd2": {
+      "outcome": "irrelevant",
+      "reviewed_on": "2026-12-20",
+      "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
+      "sources": []
+    },
+    "c33197cc06fe3037a90f21ca233ef0b864314112f845fef4781436e70873f45a": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "c33b26ed98c1a17732223f06c40b42eaf3e37edb0b2607ecbb5d3a79510c4879": {
+      "outcome": "deferred",
+      "reviewed_on": "2026-12-20",
+      "reason": "Monarch financing or restart lead (Nvidia guarantee, Google equity, Ionic merger, state comments, permit risk); no verified effect on stage yet. Recheck for a financing close or restart.",
+      "sources": [],
+      "revisit_on": "2026-12-27"
+    },
+    "c6e64287502ecd17005fc19d878b02186e4d574064f06b92113317cc405488b6": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "c76065f03bf5249c18dbba108b29b8a7591dd92accd7442f3b20aaef5cf61b81": {
+      "outcome": "deferred",
+      "reviewed_on": "2026-12-20",
+      "reason": "Monarch financing or restart lead (Nvidia guarantee, Google equity, Ionic merger, state comments, permit risk); no verified effect on stage yet. Recheck for a financing close or restart.",
+      "sources": [],
+      "revisit_on": "2026-12-27"
+    },
+    "c85c9de0ae1f0257ae8e86d449278c639a9dfad55b5e12e8efbad1f1b819ff13": {
+      "outcome": "deferred",
+      "reviewed_on": "2026-12-20",
+      "reason": "Monarch financing or restart lead (Nvidia guarantee, Google equity, Ionic merger, state comments, permit risk); no verified effect on stage yet. Recheck for a financing close or restart.",
+      "sources": [],
+      "revisit_on": "2026-12-27"
+    },
+    "cabac792a81b7a7a7166f2d3916914aefb375a9b460cdc5b34a333dfdf60e031": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "d1e26bac4a7c0fb9d7895bce769ca4c1597d558f81e00da62422d5f875344bb0": {
+      "outcome": "irrelevant",
+      "reviewed_on": "2026-12-20",
+      "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
+      "sources": []
+    },
+    "d37510a8b82dac145883c07a259f605b4c5438f3292c1b3e054d2a380baf8842": {
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-20",
+      "reason": "New pipeline row planned:spacex-colossus-3, stage permits on 9 Dec 2026 (Cochise County P&Z special use permit, subject to appeal).",
+      "sources": [
+        "https://www.kjzz.org/text/business/2026-12-10/spacexs-colossus-3-data-center-clears-1st-cochise-county-hurdle-despite-fierce-community-pushback",
+        "https://tucson.com/news/local/government-politics/article_ad097ef7-a41b-46ec-9591-6834780e93bb.html"
+      ]
+    },
+    "d387c38fa6ce9cbd5e878c42da35953191070f1dee50ca2261020fe379ec7957": {
+      "outcome": "irrelevant",
+      "reviewed_on": "2026-12-20",
+      "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
+      "sources": []
+    },
+    "d4a25a4f96fe83cff2799a006da96e97c950740c409db3e0c26046a24ccbb58e": {
+      "outcome": "irrelevant",
+      "reviewed_on": "2026-12-20",
+      "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
+      "sources": []
+    },
+    "dae413ba2c481eed98e620be7268fbe90d4a1ff66ac667f77d7a24e8a7df7152": {
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-20",
+      "reason": "New pipeline row planned:spacex-colossus-3, stage permits on 9 Dec 2026 (Cochise County P&Z special use permit, subject to appeal).",
+      "sources": [
+        "https://www.kjzz.org/text/business/2026-12-10/spacexs-colossus-3-data-center-clears-1st-cochise-county-hurdle-despite-fierce-community-pushback",
+        "https://tucson.com/news/local/government-politics/article_ad097ef7-a41b-46ec-9591-6834780e93bb.html"
+      ]
+    },
+    "db365030c6dd54a1257700bf057c6d83e84036a0b41634377dec0b21aef82c98": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "dbb8927ba8241d23ef64665a45b190e760c673ad1629cb6db4b41171239935a0": {
+      "outcome": "irrelevant",
+      "reviewed_on": "2026-12-20",
+      "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
+      "sources": []
+    },
+    "de373d80aeb6c9f7a60722ab416a9737c60d433f965602b05e4b60c19efcebc4": {
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-20",
+      "reason": "New pipeline row planned:spacex-colossus-3, stage permits on 9 Dec 2026 (Cochise County P&Z special use permit, subject to appeal).",
+      "sources": [
+        "https://www.kjzz.org/text/business/2026-12-10/spacexs-colossus-3-data-center-clears-1st-cochise-county-hurdle-despite-fierce-community-pushback",
+        "https://tucson.com/news/local/government-politics/article_ad097ef7-a41b-46ec-9591-6834780e93bb.html"
+      ]
+    },
+    "deb4578aecdc22a6b902edf3ce869f50459f4951157ad17e6a5d7094b567821e": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "e2d6a2ef0f5d7416c3701ddb9bb326b2664703fa54263f512499e66552da98e9": {
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-20",
+      "reason": "New pipeline row planned:spacex-colossus-3, stage permits on 9 Dec 2026 (Cochise County P&Z special use permit, subject to appeal).",
+      "sources": [
+        "https://www.kjzz.org/text/business/2026-12-10/spacexs-colossus-3-data-center-clears-1st-cochise-county-hurdle-despite-fierce-community-pushback",
+        "https://tucson.com/news/local/government-politics/article_ad097ef7-a41b-46ec-9591-6834780e93bb.html"
+      ]
+    },
+    "e2f3598e0f5a09489b06ff875cf50bd5f69a08d5436580f1fe4e7fe4924a0ec6": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "ec146d0205e56576472f453883df989bf2d08b5bb5dfe11cf24a85eccf130e14": {
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-20",
+      "reason": "epoch:openai-stargate-abilene timeline: Oracle reported full delivery (832 MW IT load) on 14 Dec 2026 (oracle-full-delivery).",
+      "sources": [
+        "https://s23.q4cdn.com/440135859/files/content_files/Oracle_Q2_FY2027_Transcript.pdf"
+      ]
+    },
+    "ecbdb6a1f6a3c3fe956e35c5c5c7ac03a39087e19ff01577c469cf7b63afaf02": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "ed2fae0419c86e0263f39e8d7cb3394568f2281367e2dabdedac7a458e5cb42d": {
+      "outcome": "irrelevant",
+      "reviewed_on": "2026-12-20",
+      "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
+      "sources": []
+    },
+    "ed4549a6b8274a7ddce0754c63139a408eefec01a8130e325d9417577b2b831e": {
+      "outcome": "irrelevant",
+      "reviewed_on": "2026-12-20",
+      "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
+      "sources": []
+    },
+    "ed472843e353c90bc87a5e29218a24ea60525b6954667fbba36ffb2d47f7c344": {
+      "outcome": "irrelevant",
+      "reviewed_on": "2026-12-20",
+      "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
+      "sources": []
+    },
+    "edb00661cf13e12af9488a31c5d3fa424244d9c69b1c19976cbc3ffe8bd8b532": {
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-20",
+      "reason": "epoch:openai-stargate-abilene timeline: Oracle reported full delivery (832 MW IT load) on 14 Dec 2026 (oracle-full-delivery).",
+      "sources": [
+        "https://s23.q4cdn.com/440135859/files/content_files/Oracle_Q2_FY2027_Transcript.pdf"
+      ]
+    },
+    "f1476ec4ebca86cd802f69e584e7c8dfa1363c2213973d7f55fdadd5bb8719b0": {
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-20",
+      "reason": "New pipeline row planned:spacex-colossus-3, stage permits on 9 Dec 2026 (Cochise County P&Z special use permit, subject to appeal).",
+      "sources": [
+        "https://www.kjzz.org/text/business/2026-12-10/spacexs-colossus-3-data-center-clears-1st-cochise-county-hurdle-despite-fierce-community-pushback",
+        "https://tucson.com/news/local/government-politics/article_ad097ef7-a41b-46ec-9591-6834780e93bb.html"
+      ]
+    },
+    "f54e58989278b25bc0a548f8ee792ad3067ded51c0466a3c99c1ecd6d71a1674": {
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-20",
+      "reason": "epoch:openai-stargate-abilene timeline: Oracle reported full delivery (832 MW IT load) on 14 Dec 2026 (oracle-full-delivery).",
+      "sources": [
+        "https://s23.q4cdn.com/440135859/files/content_files/Oracle_Q2_FY2027_Transcript.pdf"
+      ]
+    },
+    "f8b0f7e65663c026f0d2d535b224bf868d9da58c17a20eb2678aafe8f99de1e1": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "f9b439776771adaecd8327e62e16f6d19ea1ee867cdbffbc917f0e73709ac091": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    },
+    "fd4a0f5b0cb4b98d5464d0c7b9cdac3daa3a339c2153dc79d09283f7a00f5ec7": {
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-20",
+      "reason": "New pipeline row planned:spacex-colossus-3, stage permits on 9 Dec 2026 (Cochise County P&Z special use permit, subject to appeal).",
+      "sources": [
+        "https://www.kjzz.org/text/business/2026-12-10/spacexs-colossus-3-data-center-clears-1st-cochise-county-hurdle-despite-fierce-community-pushback",
+        "https://tucson.com/news/local/government-politics/article_ad097ef7-a41b-46ec-9591-6834780e93bb.html"
+      ]
+    },
+    "fe72d57509efcbe1df0d226ab37384cb210cf62d621cef35fad85566d167473e": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-20",
+      "reason": "Same event as the existing planned:nscale-monarch stalled stage (Nscale pause announced 9 Dec 2026).",
+      "sources": [
+        "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+      ]
+    }
+  }
 }

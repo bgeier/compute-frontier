@@ -193,15 +193,36 @@
       "power_mw": 1350,
       "stage": "stalled",
       "stage_date": "2026-12-09",
-      "note": "Nscale announced a staged construction wind-down and temporary pause on 9 December 2026 pending project financing; critical safety and compliance crews remain active. Financing closure and construction restart are targeted for Q1 2027, not assured. Reuters reports an approximately $45B Anthropic compute agreement and over $69B in planned investment. The 1,350 MW figure is announced Phase 1 AI computing capacity, not operating capacity or the potential 8 GW-plus gross power expansion; Nscale's earlier delivery target was early 2028. The project is not cancelled.",
+      "note": "Nscale announced a staged construction wind-down and temporary pause on 9 December 2026 pending project financing; critical safety and compliance crews remain active. Financing closure and construction restart are targeted for Q1 2027, not assured. Reuters reports an approximately $45B Anthropic compute agreement and over $69B in planned investment. The 1,350 MW figure is announced Phase 1 AI computing capacity, not operating capacity or the potential 8 GW-plus gross power expansion; Nscale's earlier delivery target was early 2028. The project is not cancelled. On 11 December, after the Financial Times reported that Nscale's board was weighing a sale of the site, Nscale said the reports were false (West Virginia Watch). The state said its first $25M forgivable-loan payment was forgiven and it would forgo the second.",
       "sources": [
         {"title": "WSAZ: Work temporarily pausing in stages at data center site (Nscale statement, 2026-12-09)", "url": "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"},
         {"title": "Reuters: Nvidia-backed Nscale halts work on Anthropic data center over funding crunch (2026-12-09, updated 2026-12-10)", "url": "https://www.investing.com/news/stock-market-news/nscale-to-temporarily-pause-work-at-west-virginia-ai-campus-over-financing-delays-5077953"},
         {"title": "Nscale: Monarch Compute Campus West Virginia", "url": "https://www.nscale.com/ai-infrastructure/monarch"},
         {"title": "WVDEP: Monarch Compute Campus Data Center #2 waters permit application, p. 1 (2026-06-17)", "url": "https://dep.wv.gov/pio/Documents/SWP-26-0002-file0001.pdf"},
-        {"title": "Nscale registration statement (SEC EDGAR, 2026-09-18)", "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526395475/ck0002110365-20260918.htm"}
+        {"title": "Nscale registration statement (SEC EDGAR, 2026-09-18)", "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526395475/ck0002110365-20260918.htm"},
+        {"title": "West Virginia Watch (via News From The States): What's going on with Nscale? (2026-12-11)", "url": "https://www.newsfromthestates.com/node/442100"}
       ],
-      "as_of": "2026-12-10"
+      "as_of": "2026-12-20"
+    },
+    {
+      "id": "planned:spacex-colossus-3",
+      "name": "SpaceX Colossus 3 (Cochise County)",
+      "developer": "SpaceX",
+      "users": [{"name": "SpaceX", "confidence": "likely"}],
+      "country": "United States",
+      "lat": 32.06, "lon": -109.89,
+      "location_note": "Approximate point near the Apache power plant in the Sulphur Springs Valley, beside U.S. 191 and the Willcox Playa, about 17 miles from Willcox; the sources read give no parcel or site coordinates.",
+      "power_mw": 6000,
+      "stage": "permits",
+      "stage_date": "2026-12-09",
+      "note": "On 9 December 2026 the Cochise County Planning and Zoning Commission voted 7-2 to approve a special use permit for SpaceX's proposed $50B Colossus 3 AI supercomputing campus: nine main buildings on about 1,351 acres (up from 747). Opponents said they would appeal to the Board of Supervisors (deadline 24 December), and the Arizona attorney general urged rejection. A development agreement, building permit, Arizona Corporation Commission approval of energy service agreements and state environmental reviews are still required; SpaceX hopes to break ground in April 2027. The 6,000 MW figure is the up-to-6 GW of generation and transmission SpaceX is negotiating with Sulphur Springs Valley Electric Cooperative and Arizona Electric Power Cooperative, not IT load or contracted supply.",
+      "sources": [
+        {"title": "KJZZ: SpaceX's Colossus 3 data center clears 1st Cochise County hurdle (2026-12-10)", "url": "https://www.kjzz.org/text/business/2026-12-10/spacexs-colossus-3-data-center-clears-1st-cochise-county-hurdle-despite-fierce-community-pushback"},
+        {"title": "KJZZ: Planned mega data center in Cochise County revealed as SpaceX's Colossus 3 (2026-11-27)", "url": "https://www.kjzz.org/business/2026-11-27/planned-mega-data-center-in-cochise-county-revealed-as-spacexs-colossus-3"},
+        {"title": "Arizona Daily Star: Opponents plan to appeal approval of SpaceX data center near Willcox (2026-12-13)", "url": "https://tucson.com/news/local/government-politics/article_ad097ef7-a41b-46ec-9591-6834780e93bb.html"},
+        {"title": "AZFamily: Cochise County commission votes 7-2 to advance $50B SpaceX data center project (2026-12-10)", "url": "https://www.azfamily.com/2026/12/11/cochise-county-commission-votes-7-2-advance-50b-spacex-data-center-project/"}
+      ],
+      "as_of": "2026-12-20"
     }
   ]
 }
