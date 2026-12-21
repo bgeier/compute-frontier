@@ -5,7 +5,43 @@
     <link>https://bgeier.github.io/compute-frontier/</link>
     <description>Weekly change log of the AI compute build-out: campuses, status, owners, scalers.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Changes 2026-12-21: 9 changes</title>
+      <link>https://bgeier.github.io/compute-frontier/</link>
+      <guid isPermaLink="false">compute-atlas-changes-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>## Compute Frontier changes, 2026-12-21
+
+### Campuses
+
+- New campus: **SpaceX Colossus 3 (Cochise County)** (SpaceX, United States, planned, 6,000 MW) ([source](https://www.kjzz.org/text/business/2026-12-10/spacexs-colossus-3-data-center-clears-1st-cochise-county-hurdle-despite-fierce-community-pushback))
+
+### Status
+
+- **OpenAI Stargate Lordstown**: operational → **cancelled**: 2026-12-16 “SoftBank said it is "done pursuing a proof-of-concept data center at Lordstown", is winding down the work with an order to its builder SkyVault, and is evaluating options for the site. SkyVault had planned a 42 MW demonstration data center…” (Compute Frontier research) ([source](https://www.wfmj.com/news/local-news/lordstown/softbank-issues-cease-and-desist-on-lordstown-data-center-project/article_29b506f2-53fc-4726-9f6d-f9f75c88c185.html))
+
+### Timeline
+
+- **OpenAI Stargate Abilene**, new entry 2026-12-14: “On its Q2 FY27 earnings call, Oracle said Abilene is now fully delivered, with 455,000 GB200s across 832 MW of IT load, and called the campus complete ahead of schedule. 832 MW is IT load as Oracle reports it, not the campus's roughly 1.2…” (Compute Frontier research) ([source](https://s23.q4cdn.com/440135859/files/content_files/Oracle_Q2_FY2027_Transcript.pdf))
+
+### Surroundings
+
+- **Crusoe Abilene Expansion**: new air permit nearby, CROWN CORK AND SEAL (2.2 km)
+- **Google Cedar Rapids**: new air permit nearby, HEAVISIDE LLC (0.9 km, data center)
+
+### Scalers
+
+- **Oracle** 2026Q4 capex is now available at $30.82B
+- **Oracle** 2026Q4 debt is now available at $134.85B
+- **Oracle** 2026Q4 leases is now available at $10.52B
+- **Oracle** 2026Q4 interest is now available at $1.53B
+
+**Totals:** 113 campuses (+1), 12.83 GW operational (+0.00), 17.49M H100e (+0.00M)
+
+Basis marks: cited (no mark), `**` inferred by Epoch, `†` observed (usually imagery).
+</description>
+    </item>
     <item>
       <title>Changes 2026-12-15: 64 changes</title>
       <link>https://bgeier.github.io/compute-frontier/</link>
