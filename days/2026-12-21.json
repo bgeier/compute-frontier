@@ -1,0 +1,360 @@
+[
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-21T01:14:18+00:00",
+    "id": "32dfb918fd32db5d5b3d1fea572a3b2201d97c83fa4bf521d95e3bb1b6d558ec",
+    "published_raw": null,
+    "publisher": "english.republika.mk",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-20T21:31:00.000Z"
+      }
+    ],
+    "title": "Miteva: we expect a major data center investment to be announced in spring",
+    "url": "https://english.republika.mk/macedonia/miteva-we-expect-a-major-data-center-investment-to-be-announced-in-spring/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-21T01:14:18+00:00",
+    "id": "1296e2af9d2b2df5a3f1d1ff650d509128053b15dd7988fab76149aa2ec3f3c7",
+    "published_raw": null,
+    "publisher": "www.challenges.fr",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "fr",
+        "seendate": "2026-12-20T21:32:00.000Z"
+      }
+    ],
+    "title": "Data centers et IA : un siècle après la « guerre des courants », comment le courant continu prépare sa revanche",
+    "url": "https://www.challenges.fr/entreprise/tech-numerique/data-centers-et-ia-un-siecle-apres-la-guerre-des-courants-comment-le-courant-continu-prepare-sa-revanche_647666"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-21T01:14:18+00:00",
+    "id": "b642bc7a314eaab92f2facda02acdafff56a425e26a6ef3a5dd107fd8b4886e4",
+    "published_raw": null,
+    "publisher": "www.northwestgeorgianews.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "da",
+        "seendate": "2026-12-20T21:32:00.000Z"
+      }
+    ],
+    "title": "Rome caucus to focus on kratom, data centers",
+    "url": "https://www.northwestgeorgianews.com/rome/news/local/rome-caucus-to-focus-on-kratom-data-centers/article_3c348df6-807d-44b5-a659-16b30c605be0.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-21T01:14:18+00:00",
+    "id": "e5e42edf3c99d0a0c2098df946eb0d77f26ca570d206be44518d425bc6bc48ae",
+    "published_raw": null,
+    "publisher": "www.techradar.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-20T21:46:00.000Z"
+      }
+    ],
+    "title": "US Senator Josh Hawley proposes nationwide moratorium on AI data centers until help can be given to American families who 'bear the burden of high utility bills'",
+    "url": "https://www.techradar.com/pro/us-senator-josh-hawley-proposes-nationwide-moratorium-on-ai-data-centers-until-help-can-be-given-to-american-families-who-bear-the-burden-of-high-utility-bills"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-21T01:14:18+00:00",
+    "id": "41bf9755de8897b302a0d6403767f5d015066a9d8a393fb739d6f16e4c2c0988",
+    "published_raw": null,
+    "publisher": "www.rionegro.com.ar",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "es",
+        "seendate": "2026-12-20T21:46:00.000Z"
+      }
+    ],
+    "title": "«Lo quieren hacer rápido»: qué se sabe en Neuquén del proyecto para un data center en Vaca Muerta",
+    "url": "https://www.rionegro.com.ar/politica/lo-quieren-hacer-rapido-que-se-sabe-en-neuquen-del-proyecto-para-un-data-center-en-vaca-muerta-4843259/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-21T01:14:18+00:00",
+    "id": "e92b22dce41f45426c3b9b603cbbabfc034dd2b3636238c7a381971213bfb7f0",
+    "published_raw": null,
+    "publisher": "www.krgv.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-20T22:31:00.000Z"
+      }
+    ],
+    "title": "Texas data centers to receive $6.6 billion in sales tax breaks over the next two years",
+    "url": "https://www.krgv.com/news/texas-data-centers-to-receive-6-6-billion-in-sales-tax-breaks-over-the-next-two-years"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-21T01:14:18+00:00",
+    "id": "2f16f41c9921bf3fad6e72d11d7e8d29266d086055b37984355eccef36651325",
+    "published_raw": null,
+    "publisher": "www.ksl.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-20T23:01:00.000Z"
+      }
+    ],
+    "title": "Utah could generate billions by taxing data center electricity use",
+    "url": "https://www.ksl.com:443/article/51652539/utah-could-generate-billions-by-taxing-data-center-electricity-use"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-21T01:14:18+00:00",
+    "id": "7788082646c0dbf62d7b53e5f5ce82962fa8d257724934cb8a056f60ecb9cf0b",
+    "published_raw": null,
+    "publisher": "www.the-messenger.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-20T23:16:00.000Z"
+      }
+    ],
+    "title": "A water crisis in the Amazon tests Brazil's reliance on hydropower as data centers expand | World",
+    "url": "https://www.the-messenger.com/news/world/article_69b9b5a3-89f2-5797-a71b-b73ceed93c86.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-21T01:14:18+00:00",
+    "id": "12d3c5c36caabb2e186f99cfa74ffdf1bfb8a01b75ee74c0aa35cefdc8c46286",
+    "published_raw": null,
+    "publisher": "thecitizen.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-20T23:16:00.000Z"
+      }
+    ],
+    "title": "A Ban Is Not a Pause: Coweta's Data Center Debate",
+    "url": "https://thecitizen.com/2026/12/11/a-ban-is-not-a-pause-cowetas-data-center-debate/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-21T01:14:18+00:00",
+    "id": "0ae44651f8020d85362107e5030405cf07bc729767eb6f283c61d1ebd12a6183",
+    "published_raw": null,
+    "publisher": "www.stock-world.de",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "de",
+        "seendate": "2026-12-20T23:31:00.000Z"
+      }
+    ],
+    "title": "Micron Aktie: Rechenzentrum-Boom trotz Rückgang?",
+    "url": "https://www.stock-world.de/micron-aktie-rechenzentrum-boom-trotz-rueckgang/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-21T01:14:18+00:00",
+    "id": "a4f597798ffcb60063d9dbd6113871372e53653234a6dc08edf9feb72f3690bc",
+    "published_raw": null,
+    "publisher": "www.wfmj.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-21T00:01:00.000Z"
+      }
+    ],
+    "title": "Vienna data center language hearing set for Monday evening",
+    "url": "https://www.wfmj.com/news/local-news/vienna-data-center-language-hearing-set-for-monday-evening/article_b20e7553-dc61-4cfb-9430-6c932bfbc379.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-21T01:14:18+00:00",
+    "id": "634c80bf5596397a03a16ab5cf2d112d69266ac455990017392c55def9bbb510",
+    "published_raw": null,
+    "publisher": "www.slashgear.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-21T00:01:00.000Z"
+      }
+    ],
+    "title": "Study Shows That If One State Bans Data Centers, Electric Bills Can Go Up Everywhere Else",
+    "url": "https://www.slashgear.com/2351703/data-center-ban-study-higher-electric-bills/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-21T01:14:18+00:00",
+    "id": "c02e5d81005800d781f1dc74b02390c94dbef3a9d9b3a9edadac2e7bc1de22e6",
+    "published_raw": null,
+    "publisher": "www.dailyexcelsior.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-21T00:16:00.000Z"
+      }
+    ],
+    "title": "Water crisis in Amazon tests Brazil's reliance on hydropower as data centres expand",
+    "url": "https://www.dailyexcelsior.com/water-crisis-in-amazon-tests-brazils-reliance-on-hydropower-as-data-centres-expand/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-21T01:14:18+00:00",
+    "id": "00840dab95aa644f00214125c79469627e05904ec31627a87bd48938fbdc1874",
+    "published_raw": null,
+    "publisher": "www.kathimerini.gr",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "el",
+        "seendate": "2026-12-21T00:31:00.000Z"
+      }
+    ],
+    "title": "Λοράν Μπατάιγ στην «Κ»: Η Ελλάδα μπορεί να εξελιχθεί σε κόμβο data centers",
+    "url": "https://www.kathimerini.gr/economy/564665557/loran-mpataig-stin-k-i-ellada-mporei-na-exelichthei-se-komvo-data-centers/"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-21T01:14:18+00:00",
+    "id": "0466c5ffbb724dc6c40e5efee9ca180f003610ad0d73943c02722cca5bbe8870",
+    "published_raw": "Thu, 17 Dec 2026 01:19:15 GMT",
+    "publisher": "KJZZ",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "St. George will vote on six-month delay on data center applications - KJZZ",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYW1EazNhUUVaalowTlBZSGViNDBKdjlCVHEtOHhoeWd6ajRvSEtwZElBb3l1b0ppYmtxUzJUZHNnaWJRUjNUdk1HTFlEU0Z6b0ZBY1czMGFpU1VvZ0dvZHJJUmRZSl9aNEdEZkU0RFNLSjVzdFRTb3I2dTkzTXVrUV9PRmplbkRfNVBJZFlrLTlmVDRoNzA4STln"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-21T01:14:18+00:00",
+    "id": "a780f8716b73c9b6ec00aa54aeba51542734c02f2d775e8ce6ff66a04fa4e828",
+    "published_raw": "Sun, 20 Dec 2026 20:19:31 GMT",
+    "publisher": "Ynetnews",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Israel's Energix taps into AI's soaring demand for electricity - Ynetnews",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1US29GaFU4ZmZVV00tenozXzMzMEFmeFFHNXNMTlcxR3RqSnEweE9WZ2JRM3hpNWdRdGVCeUNYRWVHckR0ajEyZFVMLXBXSDNFclB0Ny1Cb1BSeDhhQkcwaG1B"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-21T01:14:18+00:00",
+    "id": "391d461f48224e1a357924212bbab870f3e8bb07ee8a58d7f809cd211a81d373",
+    "published_raw": "Sun, 20 Dec 2026 19:55:50 GMT",
+    "publisher": "Coinpaper",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "AI Investing Without Nvidia Stock? New ETF Targets the AI Infrastructure Debt Market - Coinpaper",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObTJVWHNlcnAxV0dhNWRqbFRZOEpaSGF4OFNzSEg3TjVjR2JyTzdVdnZGbkdFYjBNdGlkaHFJQkVuUllydFBxRldGcVQyb1Y1bFRGU0NoNzAyRkN1U21ITk5OaVRINXcyYm9UUmFiUzNBQ3FMeEJaSVBwV0JvVEJwQVg1RGJQcHh2YnE5ZTdTNV85RDBEMTB1Vm41OWhqa2s5M2FTNXdOdmtiM2swdURLcA"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-21T01:14:18+00:00",
+    "id": "a083a75168790207117ff52ce35519323fa0f3a9ae3ffb5b8764f536e15c55d6",
+    "published_raw": "Fri, 18 Dec 2026 23:15:00 GMT",
+    "publisher": "TIKR.com",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Texas Plans to Delay Data Center Reviews. IREN’s 2GW Sweetwater Hub Is “Considered Baseload” - TIKR.com",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQ2FpY2tqVTA3WVhkcnh6N0ZOQ0ZoazRRVHNlREdIbURPdGFHS1ZWcnRZV0JFQVlidXM5Mm4wa2RfZXpUX19iYl95bEpJSlBnMVpOLWFMeWVsSUxjSXZwWVkxTS0ta0xwY0FTYmZWeG9TcjNIZVRFaGE2Q3NxVlJ5RmtVdUlLT3lrVUVnZWFHc0IxVVVDc3R2U3lrMTFNdzVFT0xySzRyaXZ6cUUtR3AyQ3dyWGI"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-21T01:14:18+00:00",
+    "id": "2a7c79b55247f966495f06fe7e66b6d3019a645ed3f515d32c460f01e16faaf2",
+    "published_raw": "Fri, 18 Dec 2026 06:51:13 GMT",
+    "publisher": "Forbes Middle East",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Khazna Secures Up To $1.3B For UAE AI Infrastructure - Forbes Middle East",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPeWhiTjExcVdsQUFNcUI3R0NVQ00tRE1PdU9ldWFuOU8zX0djd1BoYlM3S2t6UVh6OHVJUXBnZkRwX2c0bkg3SHh1QmZjbVJ5TkprUjdFUzRNOUVCcmpaV2VWcWxZb09vNnp5RF9SSmdGbTM3b194V1RLeVNvLTRjZjBFOXBEWm1ONWVpUmsxZEN1TlJ2MWFRS21OeXdWUTc1NUl0djN2XzlsS3FGV0RXNTZyc2g4cUVHaFBSXzh5dVpUanlTSkhpUllOMm1ubjJIRFk4TW50VmxIQzZwa0JCQnBQMUxSbmxLOThoXy1RY3Q"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-21T01:14:18+00:00",
+    "id": "0268030d88df62ff6fc74779f3812a7ffad0fb5065896820410936e4e39c5077",
+    "published_raw": "Thu, 17 Dec 2026 07:45:00 GMT",
+    "publisher": "Chosunbiz",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "KDB arranges 1.8 trillion won for Hyundai Motor Group AI infrastructure - Chosunbiz",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObWsyMzl5X2hVYlRNcU9tM3hzNGlWNmRkcDliUFRMUUNLb3VxT0ttUlBMTnQzb0JMbXhMME5SLURabXlzMUExVVNDMFpZa1dOQzUyNU5qaE5pb1Q3blhKZHlDTnZKV3FtaXAtRlloZTBCcllyclZ0VVR6V1RzTlFWR9IBlAFBVV95cUxQa25HOU5uaXhtXy0zZ2xiN2VDYVhHTGtVTm02UUV3UVdoQjI4cDhHRU5FSjg0R0o4T3B2bnBvZ0pjMERyYzdFY0hpTTNZR3NVQ08wQzYzQ3ZxNk1YaEpBWmlGcXdWX29iUHhuZERFV2NuUXV0OTAyZWRQeUcyLXNJZTdIUmRaNHJGZFk1TWlsckQ0blpn"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-21T01:14:18+00:00",
+    "id": "0ff8a3c053066df3f968c9689cae34f5d1c3e558772a486acad2bcbb6ea5c90b",
+    "published_raw": "Wed, 16 Dec 2026 08:00:00 GMT",
+    "publisher": "The Business Times",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Data centre delays in Malaysia could strain utilities and builders: Marc Ratings - The Business Times",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNFFUcHBjeXhrRzRxaWI3VkEzOXhXUkNrdFcwYlBfN3JlRXAtWk5LOVFzOWFnTkgtdERPMWNQYnYzSE80QmpKY1hkaHdEZmdyZWYtTzAzV0NQNkFMeEZwcmRGaHV3a1pSSUw5Y0FkTHNfRkludVlEZnJWZFlEdGxmRk9VSkFScDJoUFJNaVZQM0s5a3FSZ1BMeDFsZy1XRkVXbUxiSmtQYTR0MWpydkJVRjZVZGpxd0Exa2YtU2dBb1VYNzJPSGN2MQ"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-21T01:14:18+00:00",
+    "id": "ea8db51b31b624de9ba9e6f32bb87a56f92603903171178548ec286a14ece0c6",
+    "published_raw": "Fri, 18 Dec 2026 14:57:00 GMT",
+    "publisher": "kalkine.ca",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "CIENA (CIEN): Ai Data-Centre Networking Demand Supports Optical Infrastructure Theme — What Investors Are Watching Next - kalkine.ca",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPLUdHLVZBek42M3JtdkRtLTRtTVpId2lZcG5EX09vUDYtZTBxYmRRbjE4UXo0dEZSNUVzSUs0TC1jaDZyZ2JkQWlPU3AyUVd1S21OU1hmUzBVMk5Cc21pSkh3T3dhVHJ5cFdxcXFOUDFIU3lETEJFN3FKdzExLTVmeGM2NFdKMXJMTDBLc0NIQk9ucEhya3oxSHJfNkw0VklrNm5rYVFsTWU1dzJWWjdQSFRuQ3Y0V29uWGRCd29LZTZSRF9pSXlZcE56b04xX1MxbXhVcE16TWt1WGNDTjZNMmJxazNxQQ"
+  }
+]
