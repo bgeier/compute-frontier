@@ -158,6 +158,10 @@
       {
         "id": "google-financing",
         "kind": "rss"
+      },
+      {
+        "id": "google-campus",
+        "kind": "rss"
       }
     ],
     "title": "Beinsure forecast: Global investment in data center infrastructure could approach $6.7 tn by 2030 - MetroWest Daily News",
