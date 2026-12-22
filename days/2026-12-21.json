@@ -873,6 +873,10 @@
       {
         "id": "google-campus",
         "kind": "rss"
+      },
+      {
+        "id": "google-financing",
+        "kind": "rss"
       }
     ],
     "title": "Lawsuit challenges denial of data center permits - The Daily Reporter",
