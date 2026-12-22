@@ -8475,6 +8475,10 @@
       {
         "id": "google-campus",
         "kind": "rss"
+      },
+      {
+        "id": "google-financing",
+        "kind": "rss"
       }
     ],
     "title": "$45 Billion Data Center Collapses in on Itself During High Winds - Futurism",
@@ -8748,6 +8752,10 @@
     "sources": [
       {
         "id": "google-financing",
+        "kind": "rss"
+      },
+      {
+        "id": "google-campus",
         "kind": "rss"
       }
     ],
