@@ -1,0 +1,67 @@
+{
+  "canary-media": {
+    "entries": 100,
+    "kind": "rss",
+    "matched": 8,
+    "new": 0,
+    "ok": true
+  },
+  "dcd": {
+    "entries": 20,
+    "kind": "rss",
+    "matched": 20,
+    "new": 0,
+    "ok": true
+  },
+  "dck": {
+    "entries": 50,
+    "kind": "rss",
+    "matched": 50,
+    "new": 1,
+    "ok": true
+  },
+  "gdelt-headlines": {
+    "coverage": "available",
+    "documents": 55788,
+    "downloaded_bytes": 7693891,
+    "entries": 64,
+    "expired_retry_minutes": 0,
+    "kind": "gdelt-headlines",
+    "matched": 64,
+    "new": 60,
+    "next_minute": "2026-12-23T01:06:00+00:00",
+    "ok": true,
+    "outcomes": {
+      "published": 35,
+      "unpublished": 236
+    },
+    "requested": 271,
+    "retry_minutes": []
+  },
+  "google-campus": {
+    "error": "HTTP Error 429: Too Many Requests",
+    "kind": "rss",
+    "ok": false
+  },
+  "google-financing": {
+    "entries": 100,
+    "kind": "rss",
+    "matched": 100,
+    "new": 17,
+    "ok": true
+  },
+  "google-global": {
+    "entries": 100,
+    "kind": "rss",
+    "matched": 100,
+    "new": 5,
+    "ok": true
+  },
+  "utility-dive": {
+    "entries": 10,
+    "kind": "rss",
+    "matched": 1,
+    "new": 0,
+    "ok": true
+  }
+}
