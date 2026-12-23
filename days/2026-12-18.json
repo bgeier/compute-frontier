@@ -7163,6 +7163,10 @@
       {
         "id": "google-campus",
         "kind": "rss"
+      },
+      {
+        "id": "google-financing",
+        "kind": "rss"
       }
     ],
     "title": "DCF Signal: The Price of Scale | December 14–18, 2026 - Data Center Frontier",
