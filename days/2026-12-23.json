@@ -4577,6 +4577,12 @@
       {
         "id": "utility-dive",
         "kind": "rss"
+      },
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-23T22:02:00.000Z"
       }
     ],
     "title": "PPL, Camus Energy partner on flexible interconnection for data centers",

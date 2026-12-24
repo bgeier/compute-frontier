@@ -1,0 +1,761 @@
+[
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "59c743313b962bf939eaec3c2e301b5b86bd6591f49a0db3f2ec9e453b396df7",
+    "published_raw": null,
+    "publisher": "www.deperu.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "es",
+        "seendate": "2026-12-23T21:46:00.000Z"
+      }
+    ],
+    "title": "Video: LURÍN SIN AGUA: Pero con Data Centers para la IA LaEncerrona por Marco Sifuentes",
+    "url": "https://www.deperu.com/tv/4MvvD2-Glq0.lurin-sin-agua-pero-con-data-centers-para-la-ia-laencerrona.UCP0AJJeNkFBYzegTTVbKhPg.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "686cf190147c243df203e6900a58742240cd272855fb4a02799cc04badcdb6f0",
+    "published_raw": null,
+    "publisher": "www.madboxpc.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "es",
+        "seendate": "2026-12-23T21:47:00.000Z"
+      }
+    ],
+    "title": "AMD y Panmnesia impulsan la expansión de memoria CXL en centros de datos de IA",
+    "url": "https://www.madboxpc.com/amd-panmnesia-cxl-expansion-memoria-data-center-ia/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "1c5af3835a31de9f372d82721408e09b460c80d8ed772c4b153d3e50d2be85d8",
+    "published_raw": null,
+    "publisher": "www.news9.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-23T22:16:00.000Z"
+      }
+    ],
+    "title": "Which Oklahoma cities and counties have data center moratoriums?",
+    "url": "https://www.news9.com/data-centers-in-oklahoma/oklahoma-data-center-moratorium-tracker"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "08faa037613e69a63527267af3df10b1e70ad2860815243d369eaf7446334fa7",
+    "published_raw": null,
+    "publisher": "abc7amarillo.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-23T22:16:00.000Z"
+      }
+    ],
+    "title": "Pampa residents concerned about tumbleweeds brought on by data center",
+    "url": "https://abc7amarillo.com/news/local/pampa-residents-concerned-about-tumbleweeds-brought-on-by-data-center-us-department-of-agriculture-terry-hall-intersect-google-tejas-feeders-craig-cobb-cotton"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "38f31a5cf68d54b5a4f27180ac6887ef8304d8974e86ca9e9c0452bc4158d351",
+    "published_raw": null,
+    "publisher": "www.digitaltrends.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-23T22:31:00.000Z"
+      }
+    ],
+    "title": "Who Gets Rich When the Data Center Moves In?",
+    "url": "https://www.digitaltrends.com/cool-tech/who-gets-rich-when-the-data-center-moves-in/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "7d0cfa65ae01b75b6dc4b0113e9bf329e22ab3079225703a069e55869fa77429",
+    "published_raw": null,
+    "publisher": "kw3.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-23T22:31:00.000Z"
+      }
+    ],
+    "title": "Chelan County Seeks Public Comment On Data Center Zoning",
+    "url": "https://kw3.com/ixp/1134/p/data-center-public-comment/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "aeb1cabf5ec9957e592043b08cbf2492bd279a7c54c66e2db9e407f68f71b34e",
+    "published_raw": null,
+    "publisher": "www.clickorlando.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-23T22:31:00.000Z"
+      }
+    ],
+    "title": "HostDime CEO addresses arrest, Eatonville data center delays after release from jail",
+    "url": "https://www.clickorlando.com/news/local/2026/12/23/hostdime-ceo-addresses-arrest-eatonville-data-center-delays-after-release-from-jail/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "9eeb2f000cb2524eb9d8cc00865d749038f509e0c607136fe8da270cde4444bd",
+    "published_raw": null,
+    "publisher": "www.daily-tribune.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-23T23:02:00.000Z"
+      }
+    ],
+    "title": "Developers eye $8 billion data center",
+    "url": "https://www.daily-tribune.com/chatsworth_times/news/developers-eye-8-billion-data-center/article_7b12c681-8405-5530-b44d-81c245c7376e.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "569339c12787025e3c9521cef4be6794404418424b0d002587446fd70f4cc65c",
+    "published_raw": null,
+    "publisher": "wsbt.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-23T23:16:00.000Z"
+      }
+    ],
+    "title": "Breaking: New proposed data center for St. Joseph County",
+    "url": "https://wsbt.com/news/local/plans-for-greene-township-data-center-revealed-greene-township-project-wrigley-surrounded-by-farm-627-acres-facebook-st-joseph-county-leaders-commissioners-council-zoning-rezoning-plan-comission"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "3bc31f590ced601f5df6b40b63b93457b413de67d7c53d0c3fe227823b7edd2f",
+    "published_raw": null,
+    "publisher": "www.govtech.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-23T23:16:00.000Z"
+      }
+    ],
+    "title": "Priceville, Ala., Mulls New Data Center Regulations",
+    "url": "https://www.govtech.com/policy/priceville-ala-mulls-new-data-center-regulations"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "b505af2ea32cef5c7cc31d11b2a75343a416e4f024be490a5c0d45547c05b624",
+    "published_raw": null,
+    "publisher": "www.wmuk.org",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-23T23:16:00.000Z"
+      }
+    ],
+    "title": "Dowagiac approves a building permit to expand a downtown data center",
+    "url": "https://www.wmuk.org/wmuk-news/2026-12-23/dowagiac-approves-a-building-permit-to-expand-a-downtown-data-center"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "437324b1057eeccef2d59eb5900b8d711aa85d4c64823b5026cdd1130bcdceab",
+    "published_raw": null,
+    "publisher": "theprovince.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-23T23:31:00.000Z"
+      }
+    ],
+    "title": "Opinion: British Columbians are entitled to understand risks and benefits of data centres",
+    "url": "https://theprovince.com/opinion/opinion-british-columbians-are-entitled-to-understand-risks-and-benefits-of-data-centres/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "49af739aea13982fe7a141c9e29ef10a735eb9eff536cc4408d37f7556a5fb2d",
+    "published_raw": null,
+    "publisher": "www.sempionenews.it",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "it",
+        "seendate": "2026-12-23T23:31:00.000Z"
+      }
+    ],
+    "title": "Dai Data Center alle liste d'attesa. A Legnano la commissione Salute e Ambiente mette tutti d'accordo",
+    "url": "https://www.sempionenews.it/istituzioni/dai-data-center-alle-liste-dattesa-a-legnano-la-commissione-salute-e-ambiente-mette-tutti-daccordo/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "0645220e452150619681b988903198229cc8cc0b09e1ed9b1e8d73ba0b50a2c5",
+    "published_raw": null,
+    "publisher": "www.abc57.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-24T00:02:00.000Z"
+      }
+    ],
+    "title": "$13 billion data center project proposed in St. Joseph County",
+    "url": "https://www.abc57.com/news/4TmyuL3cqGDsGXsk"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "55881e35fde6aa48383f7151464582ffd91e06ff6b700209e9598ac2e8f6092e",
+    "published_raw": null,
+    "publisher": "japantoday.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-24T00:17:00.000Z"
+      }
+    ],
+    "title": "Tech and data centers' insatiable need for critical minerals mining is fueling river pollution around the world",
+    "url": "https://japantoday.com/category/features/environment/tech-and-data-centers%E2%80%99-insatiable-need-for-critical-minerals-mining-is-fueling-river-pollution-around-the-world"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "9f9202dac7109b49b3d1ef2c2c3295b82200f2e5af02675d54caa2789f4f3561",
+    "published_raw": null,
+    "publisher": "www.wect.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-24T00:31:00.000Z"
+      }
+    ],
+    "title": "Data center pause, sewer expansion on Columbus County Commissioners' special meeting agenda",
+    "url": "https://www.wect.com/2026/12/23/data-center-pause-sewer-expansion-columbus-county-special-meeting-agenda/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "eea44fca5e96dc6d9dcdbc427dc0c3ba03ba9cd437ee832af412e907d772c484",
+    "published_raw": null,
+    "publisher": "abc13.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-24T00:31:00.000Z"
+      }
+    ],
+    "title": "Texas data center growth sparks questions about electricity demand",
+    "url": "https://abc13.com/post/texas-data-center-growth-sparks-questions-electricity-demand/20191842/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "ddaf81362d885dfd990b742eeb27b95cefcf7fc646667c4a693a63c67d63751b",
+    "published_raw": null,
+    "publisher": "www.publicradiotulsa.org",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-24T00:32:00.000Z"
+      }
+    ],
+    "title": "Yukon faces lawsuit after data center moratorium",
+    "url": "https://www.publicradiotulsa.org/local-regional/2026-12-23/yukon-faces-lawsuit-after-data-center-moratorium"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "1f66bf5a99a40915cea23259e83481d3343fb55d8467951bfa347396e2e0163e",
+    "published_raw": null,
+    "publisher": "wchstv.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-24T00:32:00.000Z"
+      }
+    ],
+    "title": "Google invests in projects in Putnam County ahead of data center construction",
+    "url": "https://wchstv.com/news/local/google-invests-in-projects-in-putnam-county-ahead-of-data-center-construction"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "c4c7e33e89bdf51af86592838eb74e0b4f9ac6b6d72cb08d3cbe0e58778a563e",
+    "published_raw": null,
+    "publisher": "www.kpcnews.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-24T01:17:00.000Z"
+      }
+    ],
+    "title": "Noble County declares one-year moratorium on data center development",
+    "url": "https://www.kpcnews.com/newssun/article_f34082bd-549c-4cbd-a1b7-4464c977df27.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "c62450f46105b098e5652159a7bd9a852ce87c13973ba8f0aa248745d76083ee",
+    "published_raw": null,
+    "publisher": "economictimes.indiatimes.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-24T01:17:00.000Z"
+      }
+    ],
+    "title": "Data centre capacity tops 1,800 MW, uses just under 1% power",
+    "url": "https://economictimes.indiatimes.com/tech/technology/data-centre-capacity-tops-1800-mw-uses-just-under-1-power/articleshow/136993382.cms"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "5e4c8bafd4d79fcbd54fd8ffeb98dc31b03ab06a19af58d3f8b7b7f935127d80",
+    "published_raw": null,
+    "publisher": "www.insideindianabusiness.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-24T01:32:00.000Z"
+      }
+    ],
+    "title": "New $13B data center proposed for St. Joseph County – Inside INdiana Business",
+    "url": "https://www.insideindianabusiness.com/articles/new-13b-data-center-proposed-for-st-joseph-county"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "303b33c371d15ef413794fe6bed1940038b31e7fd5d715758ff45cd111af24f9",
+    "published_raw": null,
+    "publisher": "wattsupwiththat.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-24T01:46:00.000Z"
+      }
+    ],
+    "title": "Where Should You Build Your Next Factory or Data Center?",
+    "url": "https://wattsupwiththat.com/2026/12/23/where-should-you-build-your-next-factory-or-data-center/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "4eee698269065a109a804c49c54bb2f158735f31b6ee757014ff1b76c66f72c7",
+    "published_raw": null,
+    "publisher": "www.thespec.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-24T02:02:00.000Z"
+      }
+    ],
+    "title": "Is data centre coming to former Stelco lands? New flyer explains plan",
+    "url": "https://www.thespec.com/business/hamilton-steelport-former-stelco-ai-data-centre/article_4074a65c-52e0-54fa-b492-d4432e67011c.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "16e73e1481dbe5c97aba27c246e3d3326f9746b32a81d32d11403097e47a4449",
+    "published_raw": null,
+    "publisher": "asianews.network",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-24T02:02:00.000Z"
+      }
+    ],
+    "title": "US chip blacklist widens to second-tier firms, testing Asia's data centre hubs – Asia News Network",
+    "url": "https://asianews.network/us-chip-blacklist-widens-to-second-tier-firms-testing-asias-data-centre-hubs/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "e758cf37aa9caa41195268968bfab06ff1f623a307eb5650b8622d833b04b4d6",
+    "published_raw": null,
+    "publisher": "petrotimes.vn",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "vi",
+        "seendate": "2026-12-24T02:16:00.000Z"
+      }
+    ],
+    "title": "Gắn phát triển AI, Data Center đồng bộ với hạ tầng năng lượng",
+    "url": "https://petrotimes.vn/gan-phat-trien-ai-data-center-dong-bo-voi-ha-tang-nang-luong-749776.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "fad797d6c53b8754bc86f38f7286997345ba063c49d05236015aba211136f3af",
+    "published_raw": null,
+    "publisher": "www.aol.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-24T02:17:00.000Z"
+      }
+    ],
+    "title": "He Leases His Ranch Near Cheyenne for 70 Years at 64 as Data Center Builders Bid Up Pasture, Then Sells the Herd. One Line on His Tax Return Decides Whether Social Security Keeps Paying",
+    "url": "https://www.aol.com/articles/leases-ranch-near-cheyenne-70-020251000.html"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "3d8eb6e4dfe1a1f2347137c862913bbbcbea996bae1e8adbdbb8e5863e46aa7d",
+    "published_raw": "Wed, 23 Dec 2026 22:00:26 GMT",
+    "publisher": "Facebook",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Construction on the data center campus had been paused for about a month due to improper permitting. See link below ⬇️\n\n📸 Provided by Van Buren Township - Facebook",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNVVE2YkFhTVQ1OV9XaklLcUF0eExINWd5ejREblBXSS1TOENlNnEtWE1UY2lFbm5ZWFpCNURDV1VfOTc1WGRpNkREOGRPU0Z5ZmxFVUNtQnBralFvTlJVMl80V2JfS0ZvZ3MxXzhOWm0zZU1PR19OOG5TRjN5bmM3dlFOcldfcm9rWjcyb19Ic195UjhyaDFRc1VVQkxYYjhYeGlwOVQzbFV6bFRsRzUwZ0tET0YxNXdKYXVBaVJvdUc3WkJ0aWY5b2ZnN0ZPcmoxeW53T1B2WUhnMFlHanc"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "6255b5410e7d0fe726ae4445022e83a8b0da42ba6b04061a94ab246b720e7d02",
+    "published_raw": "Sun, 20 Dec 2026 23:28:00 GMT",
+    "publisher": "WCVB",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Residents launch door-to-door campaign against proposed data center - WCVB",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTXdJY2NGODNRSlB5OTlKZWR0cU9ES1NmT180TlZ2aEY1d1lPRXdrOUZiWEkwMzdFQTltT0lBWVFuMDBCdU9uOFd6dHEwY1IyLUtwc0U5cUdXZldMemhIWHd0MkdZSENfTVlVN1VfZWd1QTJlQW11bGpIYTc3d0xaNlRnNA"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "14020c774750072c2942edf386a767eadffd41a23e9b43bde8ef586bca805dc9",
+    "published_raw": "Thu, 24 Dec 2026 00:18:15 GMT",
+    "publisher": "WCHS",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Google invests in projects in Putnam County ahead of data center construction - WCHS",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQTBkX1duTm8zbUlSUUI4UG9zYXlRRnVoR1p2cXpZRjBMQ0hYRi1vTnU5R0JwUjdaMDRVWllVQUUxSV9hU2xPV3dNVnN6b0YwS3NENm5BSVZpaXJCaGJHUE50R2d4UlNqTk02Ry1WbF9OSGstQXdOalBSTVltY09obDdfRFdIUmExMjctV2tXRHZrb0UwSEFfUjJvaDVPVnlqTmwyd1plS3VYRU0"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "1a9429d82c33f92a7b641531c78396d20526f0425c57b0c0976497acd1bb7e33",
+    "published_raw": "Wed, 23 Dec 2026 20:24:00 GMT",
+    "publisher": "The Business Journals",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Former coal mining site to host $6B data center campus - The Business Journals",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ05iN3UyWE42SlFoTHJWay02dGp5djdFYWE0SzM5cUdjaWx5eFlwbjYtdEc5OEYxREhOTTRDWmlqeWZlaUp5dENoU185V3FTdGUwb044MFp1VERJVFRCVDEzS2tBbmxZcWV4OWlkMjJKUmY5Rms5UzR1UkNpMWJuUnFQcThZdG5pN00wNE1odm9qNkdXWmcwdzh3"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "810dc597753d26ddd601d01db66f996bb08ce9a5803567779e5a2a0e3d589cbc",
+    "published_raw": "Wed, 23 Dec 2026 12:06:47 GMT",
+    "publisher": "Nevada Current",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "‘Racing to get these things built’: Data center gas plant clears hurdle, continues to draw pushback - Nevada Current",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOUDBQdW5BSHd2azZuQzZuUUZJNnVfWVlLdDJoX1FhRkNVNjFyLWxzWW5RMzlJSkJ4S0JoQ3liSmQxM3pWOFBrTlplVm8wV0JzcmhjUWJVc3NESjZIZUE3c18wV1Y5Qk1xdThMZnZTOVlzOHkyQ3hfVGVUeGM2N1BuTXpvMHZRQW1rTl94RVNNWjVJLVRmU2MtUzFyN2tIMkJSM3FjNFhqa3ZuUnBzZDlUdUFlY1VoeHQ1c1hzb0lkTlpZdzliNm1fcWJSeDRuZw"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "439ddf9252902954d3ffa2293c8abbb00f29f73a326840a8a6a7827d7fe5bdbe",
+    "published_raw": "Tue, 22 Dec 2026 17:15:00 GMT",
+    "publisher": "The Rome News-Tribune",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Bottoms stands by promise to pause data center construction - The Rome News-Tribune",
+    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQVE5LUTlrQkZvbUd5bHJMYzJSMC01V3JBODBVcXVBanZoRnE4UzBzZ2RtcjRfQWdiN3kxQlBWY0JzWnBNUkxzTldnMTFtZzhWU1RWYnU1TGoxeGhFb1BaMzBqRkhXV1dmNW9rS2U1MnlXZS1TZUNKOFdHQl9kSzROcERvakZsNlFnZXFUSUdaVVpTWnIyNW1nV0QxQ1laeVU3bTRnS1NKQk15WUp6ZmVoM09pOWtIRjkzTWxMcXR3eVN3V2lIaDVMMS1IOFpxaU44OGx5OER0Ykh4cUptUk51WjFMb1gwQ05RYi1IdTNhR2FsazNzNUxPOUF1b1lVNVdN"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "7c19c452e6aa03d8d89452af78a900811b5d8ca356ec19fb1aadcfb6870255e7",
+    "published_raw": "Thu, 24 Dec 2026 00:02:28 GMT",
+    "publisher": "WHP Harrisburg",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Data center developers ask Cumberland County judge to lift construction pause - WHP Harrisburg",
+    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxORW5xeHZZMEw0OFo5RDBWMlFzaVBDSG1HeEZIbTJnQ3hiWWtISWFqWFhpYjIycEhmaDFuRHdhNGUweHRoR1hyVW5EWEs3dnE4QW10Rlp2S3QxLXhaN09PeFc2enZxLUd4dUhPeXF6TEtGZXZzc1J4VWNTQXhHRzJnaFFYS2xoS1NBM3J4OXlYRmJUTDZudEJtZnBKRWltZWhOSjlMTGF1NGZ3eWxJeS1qTDlmRkRlbXVhZ1hYLTh6cUFXU18zSlVCX3dCU3U4V041ZjZKY0pzcWxHVmVpVi03anlPU1ZQVzA4UUp5YlJ4OGhwQTlxQVBLQjZiUUltMktWU0xNZTB1UWJkWHZTMk96Qw"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "bb1b128f47534fa541355fa95fed3e7c06fb8a495771b48bc43daf3b93a52b45",
+    "published_raw": "Thu, 24 Dec 2026 02:05:00 GMT",
+    "publisher": "WISH-TV",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "A third multibillion-dollar data center campus proposed in St. Joseph County - WISH-TV",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcEJmR3M5WnVGVklhZWF1dEJuTk1rcTZIZEIxN25GRHhDWGlnT0FMTzJnNURuTUc1dWp3THdicXJvNl9DWWRXUjl1ZUVMSEx5V3dlYWk4YUtRNkhyOXFjUW1rM0xOeUp1bFRGdjBEMV81aEh6Vl92NzFvSTZyNXE5Sm1oS1dfMU9kcW5yR3p6YlBsUll0dms5eEFRRmVYYVhxTjZNV1VDR1laOTNaMnBTXzJNNA"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "77b802cc6aa4ccb90504781cd289fd0c53bee662c788911c71557da4f23d4887",
+    "published_raw": "Wed, 23 Dec 2026 21:50:00 GMT",
+    "publisher": "WMUK",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Dowagiac approves a building permit to expand a downtown data center - WMUK",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT1c4R19PZ1hhYVpuNEI4RUxWMlQxY3I0bjRaNmZCYmVsVmVsbW1Tb0xzUDNRNHcySUpCM2o1ZFhuc2tzUW9yV3BzWklQLVhJcU92dWtMT3hTb1ZBeHVuWFNUbGhyRUxSaW5EUDNfanlqa0NaaVJMX1lIc2JsSWQzV1psekxwMW5LSDhTTTJxd2xWMVdOcW5GMy00OXhDWHF2c1FXcDVONVFCb3BXbXA0"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "aecee673fa48572c144670beff4679caae754a5b219aeadcc30cce9b99e9d85c",
+    "published_raw": "Thu, 24 Dec 2026 02:25:10 GMT",
+    "publisher": "Blockspace Media",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "TeraWulf CFO breaks down Justified data center financing, plans for Muskie - Blockspace Media",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPV3dsckFNZDlwMWlfdUdLVzJKdC1FUGptR0x6RmdzZUNjOW1Ndzk5dnAwNU9HNXhlLXhzcy02aTlyV0dQSHlVREk0VC12Y0FVNXpzNDBuRDcwSE80SUtxaWtfVHgwNWJqd0ZaOXdWY1k2VUM4V3NfUmI4S3lrdDJ1ZFlOUEo1eVZ5NzA5QnY2OFZMSEx6a2pJUy05ZUtKU0xKZGFHOHVDNkU"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "dcf9ea39088d6d0b3c2fcf509e7e451f9dcd9259f3a19d78478cb090847500b5",
+    "published_raw": "Wed, 23 Dec 2026 22:26:51 GMT",
+    "publisher": "Seeking Alpha",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "American Electric Power’s Data Center Boom Comes With A Financing Bill (NASDAQ:AEP) - Seeking Alpha",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbXhpRkJKa0F0Z0cwNTZxS1BRVDFfMVg4bDN3YnVKSzNscm1HWU8xc3VSNVdnRzN3RHdCY2t5NVZ6SUo4NnppbWFzeVF4OUtNQk5oc1MwM2RUZDJHRFlNOUxYMko3TVUtVUR4Y0Z0NVlpdlNJTHFrSThaUUV2WHc3QXJ6VjBJenRLRGEzQXdkVUJ4WHV4M2ZqUno0T3JSUVBzSFBOTEVENmlORzd3N0Fj"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "3670c2ce81c11c4e88bc3ffb66ddc9abd612200c65088652e9675be11bff895b",
+    "published_raw": "Wed, 23 Dec 2026 21:14:36 GMT",
+    "publisher": "Yahoo Finance",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "TeraWulf CFO on Justified Data Center Financing and New Era Energy’s $5.2B AI Lease - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZ3RkeEdKdkdpQU01T19YbGVlZFRRTUhwRHd3RWE1ZV9HdFBTOUFqWXY0Y0hnTjZzdXBmQXpidV9mMGVkQWJmTHhlY3pDbmRuN1VRclR5X3c4eW1FZlBBZHp0eW0xblZkR1FaWS1XUjhHd2hDYm1CeHVNVU9XdS1VbUZ5b2o4amFO"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "8ff301ac4449b54e6d55806fa2fd8209a42392b6ff18922a92235dcd16f79599",
+    "published_raw": "Sat, 19 Dec 2026 13:30:10 GMT",
+    "publisher": "Florida Today",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Beinsure forecast: Global investment in data center infrastructure could approach $6.7 tn by 2030 - Florida Today",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQV9nUV8wZjdMU2VpTWZobDhxZzktdDV2Mm5DY2E3cXFDbmtZd1R1QllBdF9rbFFKLVd0UzlZSHIzUzk2Nzk2dkRpRGVLME5icWJKMjg4VEoyRmhTWEdpNXpTeG5xeFRCaUNDMDh2dzNEVnc5S2kwdjlWb3hUdlJLY3BwU2xQSXpEcmdpLVpucHF2ZUk0VkhNZkdFYkFYMEI4aGJRV1UxaTBrWW9lZU1ZeFFaZTFQczFkbHpDeVBGeXF5c2l1UVpDb3ZmaXBVYXBXeTlvWU9Fc2lDUjBQa193U2Y2WkFUd2s"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "902a3eba13b49e71a07dd2b78b0372b427030467187da6521819a9d97eb668ac",
+    "published_raw": "Sat, 19 Dec 2026 01:05:00 GMT",
+    "publisher": "BigGo Finance",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Green Chile Pipeline Delayed Again, Clouding Oracle-OpenAI New Mexico Data Center Timeline - BigGo Finance",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PT3RWS3ZtWlpwSjFWWHFmMkZSejFRdWRWNUUxRGFhWjZMWkJtNUhWbTFNZm01aTNNUWptRjF3ZEg1NEF2U2Z5UFcwMFhhNllBdVJPZXNuc1Q3QVZzRUdGY2ZhanNNU3JRSWRfaGJrWDZzRmZhVEE"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "87d0ebca30c1ff070048c1c1bfeb79968e819c074debd8b306dc862c94a1a3fc",
+    "published_raw": "Wed, 23 Dec 2026 17:40:53 GMT",
+    "publisher": "Al Jazeera",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Argentina approves tax breaks to attract AI data centre investment - Al Jazeera",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVExxLXVIVGE5clNGZTFQcnExM2daUHJSVUpQS0Etdl9RUjdjSEhWb3pKbUViNy1feEtuUnFNMk9xcTNnUnNlbVFuWjUzU2JkMUljaUlyWXNWNVdtTEwzcDY3OXFPb09fN2k3RUdPVUtyVVBUVzg1c2VXdk5NT2NybmxVUkVOYjV6MV9Jd28wWnBwVzdZOTFfN2FHdzZKRnhGRlR6SVVGREFjMVpyT3lRMg"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "7b3061774710d0ef0cc3bf47b4b4bb60983a6371ef974c58c1ea55303d32265e",
+    "published_raw": "Wed, 23 Dec 2026 23:39:00 GMT",
+    "publisher": "W.Media",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Sharon AI’s spin-off targets 80MW AI data centre at former Albury paper mill - W.Media",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQzRiZnRUV012dktIelpSandzaElSU1k3T3RVRVlJaTlUX2VFRmE1X1BsZl9FcXpVMmNyUG5WazB2TmR5MHBYY2dBNkNlRzJVeHVNaGM2dlhqSW1ZZTc1VUJ5TWxyT3JYMWgwQnNvWjFER2dZc0JfWG52bkNhcW1vUFVBZFRKQWd3U3RqTEhITEI4U2U4RUpr"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "b280b4910b5624f9d1c3bd44d8d3c2d24b43a0194d170b8a6c4ab7215ddbf3c2",
+    "published_raw": "Thu, 24 Dec 2026 01:38:49 GMT",
+    "publisher": "The Kathmandu Post",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Opinion | The glaring policy gaps behind Nepal’s data centre hype - The Kathmandu Post",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVldSZUZjd0RMWnFhcFZpOWliT2loNFd3anZENnhCRG9PcFpiMlI5SDdFUllPbnFaVEFRbWlnWDg3ek8zMjM3VFk0N2xwNjUxSUxTODFRUVRMeXBxWTRwX2pmdExpZXhudFoydFl2RUQ1VVpoMHhGc0J1aDdPUkdSeUVqeHdmS0lOc0s4M3lQeU5UVXgzTm41YkFsbmxkdW9IRkE"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "ef1a65645111b1ab8227e73d08abc4a98d25678e8fc5955dad0cd376d781686d",
+    "published_raw": "Thu, 24 Dec 2026 00:30:00 GMT",
+    "publisher": "The Economic Times",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Data centre capacity tops 1,800 MW, uses just under 1% power - The Economic Times",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTERveTdYNlpfcTZuaXdLYlVES1ZWZm5UOTRsZmlDOURJMnFnNGNHRzZ2VXpMUElhU2pUUVlFbjA2SGo3NjdMelNtVzZuaTIzUERfVEl6QVY2enJVMmVvQURQa3BlOFU4SmUyYXk0MFNLWTMtdmFEYzFybmN6aFFHSUU5Z0lOeUFCSnBUR29hY2w4NG05MW1YU2dYNXk1UDhwYVNVcHRVQW1ENnQ1ams1Z0tSUzlET0NFT2h4VHY4bFl2WlRtRFHSAcsBQVVfeXFMTVJ3ZWcwZm4tR0RzUFI4TUd3Q0ladXJMREJvNjRkVzQ2czRRaHpudmxNVWpUTmhsQVNIUHJzVzQyMWwwSzhfdkV5ZUtBOTlObVl6bFlxWkZHRnB0ci1Bd25MdWtKUEY3alBESWZOdEEyRVFSMkpXQkFKTkRheW5Qa1Utc05kTk5kZm03UFlkVVBJVVNUdllWUGhCcVBORVNSTUljWTZtZ1JNSjZXakhGTHNKSUZyUFd0b090SDd2STd0c0JwWmdkMjNDczA"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "c232789eef81b0dac992c451f2eab64a30a8728cbbc344c52898247a15bdd933",
+    "published_raw": "Wed, 23 Dec 2026 22:01:28 GMT",
+    "publisher": "Construction Review",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Sovereign Green Compute: 1.2GW AI Data Centre Campus Planned Near Geraldton, Australia - Construction Review",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMDdHYmpWd25xdlVWTkNCXzg4N3RyOVIxOWN2UFJqSDNkODRwODVRaldVRUI0N1FvcFBqU1NLMWhwMUxBQ185NzhSNF9MSDhzNmwwZE5sd0czZ2pzVnFPY2dRSk04SnNMV3NRRjJ1VVdTSjhRQVFQa1BZWFB4V0RMaWd5MlBDOUJ0VFJuTmI1ZjZkb0sxdWstZ2ZtZFlzMlJiTWU3NVBEYVJfMnBrcHM3QnhDVTZXLTZJd2dxMHI5cw"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-24T02:35:13+00:00",
+    "id": "b1e17476dff2bc92abcd07e7576c9efc81fbc42435fe4c84cc3e5b539efa051d",
+    "published_raw": "Thu, 24 Dec 2026 01:22:59 GMT",
+    "publisher": "NDTV Profit",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Budget 2027: AI And Data Centre Stocks That Could Benefit, According To Analysts - NDTV Profit",
+    "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQeUxWUS01U256SXYxVmxKemdSOUg5Qml0MFpxOTZRSWtOSGhsYmdKOVBTS1ZzMWF0WGZsVU9PSldmamxQVGJNN215cVBTQlVqY2lDQVhDdXhsaEZXQlNYejNETzVpbld1TGZ1RmNJVlA2bXp3cjBzQ21IUUt3OHhJcy1UbTEtWUdzM1Y5Y09xeGZBdE1BdE9kYXNJMEh1QUJqaXZhMlhEWmI3QVZMZVBEVHlvUUpTOWtQQ1JjMzRYa3FpUG5Sc1VtZGllb0FneS1rQUN3ZGpicWZ6VWlZY3NyZnBmY0dqci1oWXIxSlVzVGU2bW8zT2JESHo4UXo4QXplRDZhaXgxYmxqMU1jRjBzckY5amjSAZwCQVVfeXFMUHhrZ1pNaWc2cUZwa19EMlhyV21BRzdkbVBySmtfcTZfUlduVWk5TE05cGZ5cWsxUFY0eU15MXVHci1QSER6SEdmeHlnc0d4UDhDNzJtUW5iUEt1QVZOX2V3Q1JXNEd4SkV1SG9lWEJlXzBTenBndk1TR2dBWU5LUVZob1dfYVNHZnFVWFphWlppaURqT1haVmNfSXJZOF8tZEtiMWdMdVRIZmVDbnJQSEhDdnNiVmkyU1ZfeUJfcEIzc240Z1k4RlFJb2RKXzVsLTBxWFoxZEZWenAycWl2TndUTDduZDNLWEZYMkoxM3RoRUM4WU9JNERWMWxGeHFyN1VjOHlHTzV4Y29TSHRGeTRsaG1zNzk4QWNVTXg"
+  }
+]
