@@ -11,7 +11,7 @@ that are publicly readable. We cite only pages we have read, so a claim without 
 ## Ground rules for changes
 
 1. **Every claim has a source.** Hand-kept data (`engine/data/planned.json`,
-   `engine/data/reported_users.json`) lists the pages each entry comes from. Unconfirmed claims say
+   `engine/data/reported_users.json`, `engine/data/power_source.json`) lists the pages each entry comes from. Unconfirmed claims say
    "reported", and disputed ones are flagged.
 2. **Only data we may republish goes on the public site.** Check the source's license or terms before
    adding it, and gate anything that isn't cleared behind `PUBLIC` (see `engine/export.py`).

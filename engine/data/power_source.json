@@ -1,0 +1,242 @@
+{
+  "_about": "How each data center gets its power, researched by hand (issue: power source per site). One entry per site id, with parts [{kind, stage, evidence, note, sources}]. kind: grid (power from the local utility over the grid) | utility_gas (new gas plants a utility is building for this campus, approved by its regulator) | onsite_gas (the campus's own gas generation, on site or a dedicated plant behind the meter: turbines, engines or gas fuel cells, including temporary or mobile turbines) | onsite_other (other dedicated generation: nuclear, solar, batteries). stage: operating | approved | proposed (as of the source's date). evidence: confirmed (a regulator, permit, utility or the operator or developer says so) | reported (press only, unconfirmed). Every part cites only pages actually read; the note paraphrases them. A site that isn't listed, or a kind that isn't listed for a site, is unknown, not 'none'. Grid supply is listed only where a source says so, so a site with only an on-site part may still draw grid power. Sources stay as original URLs; no article bodies.",
+  "sites": {
+    "epoch:meta-hyperion": {
+      "parts": [
+        {
+          "kind": "utility_gas",
+          "stage": "approved",
+          "evidence": "confirmed",
+          "note": "Entergy Louisiana is building gas plants for a single customer in north Louisiana under its Laidley project, approved by the Louisiana PSC in August 2025: Franklin Farms 1 and 2 combined-cycle units next to the campus (due December 2028) and Waterford 5 (due December 2029). On 16 December 2026 the PSC voted 4-1 to approve seven more gas plants for the campus, 10 in all.",
+          "sources": [
+            {"title": "Entergy Louisiana: Laidley Generation and Transmission Project quarterly monitoring report, LPSC Docket U-37425 (2026-08-14)", "url": "https://lpscpubvalence.lpsc.louisiana.gov/portal/PSC/ViewFile?fileId=kPSEORuFQfU%3D"},
+            {"title": "WWNO: Louisiana PSC approves 7 new gas plants to power Meta's Hyperion data center in 4-1 vote (2026-12-16)", "url": "https://www.wwno.org/economy/2026-12-16/louisiana-psc-approves-7-new-gas-plants-to-power-metas-hyperion-data-center-in-4-1-vote"}
+          ]
+        }
+      ],
+      "as_of": "2026-12-24"
+    },
+    "epoch:meta-prometheus": {
+      "parts": [
+        {
+          "kind": "onsite_gas",
+          "stage": "approved",
+          "evidence": "confirmed",
+          "note": "Williams' Socrates North and South: two 200 MW behind-the-meter gas plants (turbines and engines) in New Albany, targeted for Q3 2026. The Ohio Power Siting Board approved Socrates South in June 2025; DCD reports it serves the campus that Meta affiliate Sidecat is building.",
+          "sources": [
+            {"title": "Williams: Socrates North and South fact sheet (2025-08)", "url": "https://www.williams.com/wp-content/uploads/sites/8/2025/08/1355-Socrates-North-Fact-Sheet_v6.pdf"},
+            {"title": "DCD: Ohio regulators approve construction of 200MW gas power plant to serve Meta data center in New Albany (2025-06-10)", "url": "https://www.datacenterdynamics.com/en/news/ohio-regulators-approve-construction-of-200mw-gas-power-plant-to-serve-meta-data-center-in-new-albany-ohio/"}
+          ]
+        }
+      ],
+      "as_of": "2026-12-24"
+    },
+    "epoch:meta-bowling-green": {
+      "parts": [
+        {
+          "kind": "onsite_gas",
+          "stage": "approved",
+          "evidence": "confirmed",
+          "note": "Williams' Apollo Power Generation Facility: a 350 MW gas plant with about 120 MW of batteries next to the campus, behind the meter, serving only the data center and not connected to the public grid. The Ohio Power Siting Board approved it without hearings in February 2026.",
+          "sources": [
+            {"title": "BG Independent News: Power plant for Meta data center in Wood County fast tracked, approved with no public hearings (2026-02-03)", "url": "https://bgindependentmedia.org/power-plant-for-meta-data-center-in-wood-county-fast-tracked-approved-with-no-public-hearings/"},
+            {"title": "Williams: Apollo Power Generation Project", "url": "https://www.williams.com/expansion-project/apollo-power-generation-project/"}
+          ]
+        }
+      ],
+      "as_of": "2026-12-24"
+    },
+    "epoch:colossus-1": {
+      "parts": [
+        {
+          "kind": "grid",
+          "stage": "operating",
+          "evidence": "reported",
+          "note": "The TVA board approved 150 MW for xAI's Memphis supercomputer, supplied through Memphis Light, Gas & Water, in November 2024. A further 150 MW for xAI approved in February 2026 doesn't name the site.",
+          "sources": [
+            {"title": "WKMS: TVA approves power agreement for Elon Musk's supercomputer in Memphis (2024-11-07)", "url": "https://www.wkms.org/energy/2024-11-07/at-board-meeting-in-murray-tva-approves-power-agreement-for-elon-musks-supercomputer-in-memphis-tenn"},
+            {"title": "WSMV: TVA approves power increase for xAI (2026-02-12)", "url": "https://www.wsmv.com/2026/02/12/tva-approves-power-increase-xai/"}
+          ]
+        },
+        {
+          "kind": "onsite_gas",
+          "stage": "operating",
+          "evidence": "confirmed",
+          "note": "The Shelby County Health Department permitted 15 Solar SMT-130 gas turbines (up to 247 MW) on 2 July 2025. Before the permit, the Southern Environmental Law Center counted up to 35 turbines on site. The Memphis Chamber describes the permitted turbines as backup to the batteries.",
+          "sources": [
+            {"title": "TechCrunch: xAI gets permits for 15 natural gas generators at Memphis data center (2025-07-03)", "url": "https://techcrunch.com/2025/07/03/xai-gets-permits-for-15-natural-gas-generators-at-memphis-data-center"},
+            {"title": "Greater Memphis Chamber: statement on the Shelby County Health Department's approval of xAI's backup power (2025-07-02)", "url": "https://memphischamber.com/blog/press-release/greater-memphis-chamber-commends-shelby-county-health-departments-approval-of-xais-environmentally-advanced-backup-power-system/"}
+          ]
+        }
+      ],
+      "as_of": "2026-12-24"
+    },
+    "epoch:colossus-2": {
+      "parts": [
+        {
+          "kind": "onsite_gas",
+          "stage": "operating",
+          "evidence": "confirmed",
+          "note": "A dedicated gas plant across the state line in Southaven, Mississippi (MZX Tech, an xAI and now SpaceX subsidiary). It has run temporary turbines without a permit under a temporary-mobile exemption since August 2025 (27 by March 2026). Mississippi's permit board approved 41 permanent turbines on 10 March 2026 and upheld that permit in November 2026.",
+          "sources": [
+            {"title": "Mississippi Today: xAI permit approved in Southaven (2026-03-10)", "url": "https://mississippitoday.org/2026/03/10/xai-permit-approved-southaven/"},
+            {"title": "Mississippi Free Press: Mississippi regulators uphold permit authorizing permanent turbines at SpaceX Southaven plant (2026-11)", "url": "https://www.mississippifreepress.org/mississippi-regulators-uphold-permit-authorizing-permanent-turbines-at-spacex-southaven-plant/"}
+          ]
+        }
+      ],
+      "as_of": "2026-12-24"
+    },
+    "epoch:openai-stargate-abilene": {
+      "parts": [
+        {
+          "kind": "onsite_gas",
+          "stage": "operating",
+          "evidence": "reported",
+          "note": "About 360 MW of on-site gas: 10 turbines built and running under permits by rule and standard permits from 2024, with 41 more proposed under a pending major air permit.",
+          "sources": [
+            {"title": "Texas Tribune: Planned Texas data centers could emit more greenhouse gases than many countries (2026-07-09)", "url": "https://www.texastribune.org/2026/07/09/texas-data-centers-ai-power-plants-pollution-state-permits/"}
+          ]
+        }
+      ],
+      "as_of": "2026-12-24"
+    },
+    "epoch:openai-stargate-shackelford": {
+      "parts": [
+        {
+          "kind": "onsite_gas",
+          "stage": "approved",
+          "evidence": "reported",
+          "note": "VoltaGrid's ABI-1 plant in Shackelford County, a behind-the-meter microgrid for Vantage's Frontier campus, run apart from ERCOT. TCEQ's 19 November 2026 authorization reportedly expands it to 620 gas engines and 2,582 MW, up from 210 engines and 709 MW. The TCEQ document itself hasn't been read.",
+          "sources": [
+            {"title": "Construction Review Online: Texas permits VoltaGrid's 2.58-GW gas plant to power Vantage's $25B AI campus (2026-11-26)", "url": "https://constructionreviewonline.com/texas-permits-voltagrids-2-58-gw-gas-plant-to-power-vantages-25b-ai-campus/"}
+          ]
+        }
+      ],
+      "as_of": "2026-12-24"
+    },
+    "epoch:openai-stargate-new-mexico": {
+      "parts": [
+        {
+          "kind": "onsite_gas",
+          "stage": "proposed",
+          "evidence": "confirmed",
+          "note": "Project Jupiter is to run on a Bloom Energy fuel cell microgrid of up to about 2.45 GW, fed with natural gas, replacing the earlier plan for gas turbines and diesel generators. The revised air permit caps operation at 1,600 MW and was still pending before the New Mexico Environment Department after a 7 December 2026 hearing date was set.",
+          "sources": [
+            {"title": "Oracle: Oracle, BorderPlex and Bloom Energy to power Project Jupiter with fuel cell technology (2026-04-27)", "url": "https://www.oracle.com/news/announcement/oracle-borderplex-and-bloom-energy-to-power-project-jupiter-with-fuel-cell-technology-2026-04-27/"},
+            {"title": "Oracle: comments urging approval of updated air permit application for Project Jupiter (2026-07-02)", "url": "https://www.oracle.com/news/announcement/blog/oracle-comments-urging-approval-of-updated-air-permit-application-for-project-jupiter-2026-07-02/"},
+            {"title": "Albuquerque Journal: Hearing officer rejects bid to toss revised Project Jupiter air permit (2026-10-27)", "url": "https://www.abqjournal.com/business/hearing-officer-rejects-bid-to-toss-revised-project-jupiter-air-permit/3150570"}
+          ]
+        }
+      ],
+      "as_of": "2026-12-24"
+    },
+    "epoch:openai-stargate-michigan": {
+      "parts": [
+        {
+          "kind": "grid",
+          "stage": "approved",
+          "evidence": "confirmed",
+          "note": "The Michigan PSC conditionally approved DTE Electric's special contracts to supply the 1,383 MW Saline Township data center (Oracle's Green Chile Ventures) on 18 December 2025 (case U-21990). The customer would also fund 1,383 MW of DTE-owned energy storage.",
+          "sources": [
+            {"title": "Michigan PSC: MPSC approves DTE Electric energy contracts for data center (2025-12-18)", "url": "https://www.michigan.gov/mpsc/commission/news-releases/2025/12/18/mpsc-approves-dte-electric-energy-contracts-for-data-center"}
+          ]
+        }
+      ],
+      "as_of": "2026-12-24"
+    },
+    "epoch:openai-stargate-wisconsin": {
+      "parts": [
+        {
+          "kind": "grid",
+          "stage": "approved",
+          "evidence": "confirmed",
+          "note": "Vantage says power is provided by We Energies, with 70% from solar, wind and batteries and the rest matched with renewable purchases.",
+          "sources": [
+            {"title": "Vantage Data Centers: Port Washington, Wisconsin campus", "url": "https://vantage-dc.com/data-center-locations/north-america/port-washington-wisconsin"}
+          ]
+        }
+      ],
+      "as_of": "2026-12-24"
+    },
+    "epoch:microsoft-fairwater-wisconsin": {
+      "parts": [
+        {
+          "kind": "grid",
+          "stage": "operating",
+          "evidence": "confirmed",
+          "note": "Supplied by We Energies over the grid, with Microsoft paying for the substation and lines and contracting 1.2 GW of new solar and batteries from December 2028. On-site diesel or gas generators are backup only.",
+          "sources": [
+            {"title": "Microsoft: Mount Pleasant datacenter information boards (2026-06)", "url": "https://local.microsoft.com/wp-content/uploads/2026/06/Boards-Mount-Pleasant-6.2.pdf"}
+          ]
+        }
+      ],
+      "as_of": "2026-12-24"
+    },
+    "planned:meta-el-paso": {
+      "parts": [
+        {
+          "kind": "utility_gas",
+          "stage": "approved",
+          "evidence": "reported",
+          "note": "The Public Utility Commission of Texas approved El Paso Electric's 366 MW McCloud gas plant on 3 December 2026, due in 2027, with Meta's venture bearing the cost. It is to run islanded from the grid for up to five years while transmission is built.",
+          "sources": [
+            {"title": "Utility Dive: Texas PUC approves El Paso Electric's $500M gas plant to serve Meta data center (2026-12)", "url": "https://www.utilitydive.com/news/texas-puc-approves-el-paso-electrics-500m-gas-plant-to-serve-meta-data-ce/876401/"}
+          ]
+        }
+      ],
+      "as_of": "2026-12-24"
+    },
+    "planned:homer-city": {
+      "parts": [
+        {
+          "kind": "onsite_gas",
+          "stage": "approved",
+          "evidence": "confirmed",
+          "note": "Pennsylvania DEP describes the former coal plant site becoming a gas-powered data center campus with the largest gas plant in the country; final air plan approval 32-00457A was issued 18 November 2025 (appealed, see the campus note).",
+          "sources": [
+            {"title": "Pennsylvania DEP: Homer City Generation Site Redevelopment (updated 2026-12-17)", "url": "https://www.pa.gov/agencies/dep/about-dep/regional-office-locations/northwest-regional-office/northwest-community-information/homer-city-generation-redevelopment.html"}
+          ]
+        }
+      ],
+      "as_of": "2026-12-24"
+    },
+    "planned:fermi-project-matador": {
+      "parts": [
+        {
+          "kind": "onsite_gas",
+          "stage": "approved",
+          "evidence": "reported",
+          "note": "A large fleet of gas turbines; Fermi had won permits for its gas power and started construction.",
+          "sources": [
+            {"title": "E&E News: CEO's exit casts doubt on massive Texas data center plan (2026-04-20)", "url": "https://www.eenews.net/articles/ceos-exit-casts-doubt-on-massive-texas-data-center-plan/"}
+          ]
+        },
+        {
+          "kind": "onsite_other",
+          "stage": "proposed",
+          "evidence": "reported",
+          "note": "Solar and batteries, and four large nuclear reactors proposed (first promised for 2032, which analysts doubt).",
+          "sources": [
+            {"title": "E&E News: CEO's exit casts doubt on massive Texas data center plan (2026-04-20)", "url": "https://www.eenews.net/articles/ceos-exit-casts-doubt-on-massive-texas-data-center-plan/"}
+          ]
+        }
+      ],
+      "as_of": "2026-12-24"
+    },
+    "planned:nscale-monarch": {
+      "parts": [
+        {
+          "kind": "onsite_gas",
+          "stage": "approved",
+          "evidence": "confirmed",
+          "note": "Nscale says the campus makes all its own power on site, independent of the public grid, as its own islanded utility. Caterpillar is to deliver 2 GW of G3516 gas generator sets with batteries from September 2026 to August 2027 (construction paused in December 2026).",
+          "sources": [
+            {"title": "Nscale: Monarch Compute Campus, West Virginia", "url": "https://www.nscale.com/ai-infrastructure/monarch"},
+            {"title": "DCD: Caterpillar to supply 2GW of natural gas turbines for Monarch Compute Campus in Mason County, West Virginia (2026-01-30)", "url": "https://www.datacenterdynamics.com/en/news/caterpillar-to-supply-2gw-of-natural-gas-turbines-for-monarch-compute-campus-in-mason-county-west-virginia/"}
+          ]
+        }
+      ],
+      "as_of": "2026-12-24"
+    }
+  }
+}

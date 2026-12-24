@@ -332,6 +332,57 @@ function PowerNearby({ p }: { p: any }) {
 }
 
 /** Sources without a dossier file (OSM, PeeringDB): what the map knows, and a link to the source. */
+// How a site gets its power (engine/power_source.py): hand research, each part with its own sources.
+const POWER_KINDS: { key: string; label: string; color: string; help: string }[] = [
+  { key: 'onsite_gas', label: 'Own gas generation', color: '#ff7a59',
+    help: 'The campus’s own gas turbines, engines or gas fuel cells, on site or a dedicated plant behind the meter, temporary turbines included' },
+  { key: 'utility_gas', label: 'New utility gas plants', color: '#f5b83d',
+    help: 'Gas plants a utility is building for this campus, approved by its regulator' },
+  { key: 'onsite_other', label: 'Other own generation', color: '#a78bfa', help: 'Dedicated nuclear, solar or batteries' },
+  { key: 'grid', label: 'Grid', color: '#4fb3ff', help: 'Power from the local utility over the grid' },
+];
+// Ring color on the map: the first kind in POWER_KINDS order that a site has.
+const POWER_RING_COLOR: any = ['case', ...POWER_KINDS.flatMap((k) => [['in', k.key, ['get', 'pw']], k.color]), '#9aa4b2'];
+const POWER_LABEL = (k: string) => POWER_KINDS.find((x) => x.key === k)?.label || k;
+// Map filter values: '' all sites, 'gas' any gas built for the campus, a kind, or 'any' researched.
+const POWER_FILTERS: { key: string; label: string; kinds: string[] }[] = [
+  { key: 'gas', label: 'gas built for the campus (own or utility)', kinds: ['onsite_gas', 'utility_gas'] },
+  { key: 'onsite_gas', label: 'own gas generation (behind the meter)', kinds: ['onsite_gas'] },
+  { key: 'utility_gas', label: 'new utility gas plants', kinds: ['utility_gas'] },
+  { key: 'grid', label: 'grid supply confirmed', kinds: ['grid'] },
+  { key: 'any', label: 'any researched power source', kinds: POWER_KINDS.map((k) => k.key) },
+];
+const powerMatch = (pw: string | undefined, f: string) => !f || (POWER_FILTERS.find((x) => x.key === f)?.kinds || [])
+  .some((k) => (pw || '').split(',').includes(k));
+
+function PowerSource({ ps }: { ps: any }) {
+  const h3 = { fontSize: 13, fontWeight: 600, margin: '14px 0 2px' } as const;
+  if (!ps) return (<><h3 style={h3}>Power source</h3>
+    <p style={{ fontSize: 12, color: '#9aa4b2' }}>Not researched yet: no source we've read says how this site is powered.
+      See Power nearby for plants around it.</p></>);
+  return (<>
+    <h3 style={h3}>Power source</h3>
+    <div style={{ fontSize: 11, color: MUTED, marginBottom: 6 }}>
+      Compute Frontier research{ps.as_of ? `, as of ${ps.as_of}` : ''}. Only what the linked sources say; anything not listed is unknown.
+    </div>
+    {ps.parts.map((p: any, i: number) => {
+      const k = POWER_KINDS.find((x) => x.key === p.kind);
+      return (<div key={i} style={{ fontSize: 12, padding: '6px 0', borderTop: '1px solid #1c212c' }}>
+        <div style={{ display: 'flex', gap: 6, alignItems: 'baseline', flexWrap: 'wrap' }}>
+          <span style={{ color: k?.color }}>●</span>
+          <span style={{ fontWeight: 600 }} title={k?.help}>{POWER_LABEL(p.kind)}</span>
+          <span style={{ fontSize: 11, color: EVIDENCE_COLOR[p.evidence] || '#9aa4b2', border: '1px solid currentColor', borderRadius: 3, padding: '0 4px' }}>{p.evidence}</span>
+          <span style={{ fontSize: 11, color: MUTED, marginLeft: 'auto' }}>{p.stage}</span>
+        </div>
+        <div style={{ color: '#c3c9d4', fontSize: 11, margin: '2px 0' }}>{p.note}</div>
+        <ul style={{ fontSize: 11, paddingLeft: 16, listStyle: 'disc' }}>
+          {(p.sources || []).map((x: any, j: number) => /^https?:\/\//.test(x.url) &&
+            <li key={j}><a href={x.url} target="_blank" rel="noopener noreferrer nofollow" style={{ color: '#4fb3ff' }}>{x.title}</a></li>)}
+        </ul>
+      </div>); })}
+  </>);
+}
+
 function fromMap(f: Feature): any {
   const p = f.properties;
   const [lon, lat] = f.geometry.coordinates;
@@ -372,6 +423,7 @@ function Dossier({ id, feature, onClose }: { id: string; feature?: Feature; onCl
         </div>
         {row(s.source === 'epoch' ? 'Owner' : 'Operator', s.source === 'epoch' && s.owners?.length ? names(s.owners) : s.operator || '—')}
         {s.users && row('Users', names(s.users))}
+        {'power_source' in s && row('Power source', s.power_source ? s.power_source.kinds.map(POWER_LABEL).join(' + ') : 'not researched yet')}
         {row('Country', s.country || '—')}
         {row('Address', s.address || '—')}
         {s.source === 'epoch' && row('Location', s.geocode_quality === 'epoch' ? "Epoch AI's map"
@@ -436,6 +488,7 @@ function Dossier({ id, feature, onClose }: { id: string; feature?: Feature; onCl
             Showing the site's map details.
           </p>
         </>)}
+        {'power_source' in s && <PowerSource ps={s.power_source} />}
         {s.source === 'epoch' && <FromOrbit id={id} name={s.name} />}
         {s.status_override && <p style={{ fontSize: 11, color: '#9aa4b2' }}>
           Compute Frontier research, {s.status_override.date}: {s.status_override.status}{' '}
@@ -1073,6 +1126,8 @@ export default function Atlas() {
   // Water filter: off, or only sites whose basin is high/extremely high (cat >= 3) on Aqueduct's
   // baseline water stress ('ws') or overall water risk ('wr').
   const [water, setWater] = useState<'' | 'ws' | 'wr'>('');
+  // Power source filter (POWER_FILTERS); only researched sites carry `pw`, so others drop out when it's on.
+  const [powerF, setPowerF] = useState('');
   // Optional overlay: lines from each AI campus to its owners' and users' headquarters.
   const [links, setLinks] = useState(false);
   const [linkData, setLinkData] = useState<any>(null);
@@ -1154,6 +1209,13 @@ export default function Atlas() {
           paint: { 'circle-radius': ['interpolate', ['linear'], ['zoom'], 2, 4, 10, 7],
                    'circle-color': ['case', ['==', ['get', 'status'], 'operational'], '#5eead4', 'rgba(0,0,0,0)'],
                    'circle-stroke-color': '#5eead4', 'circle-stroke-width': 1.5 } });
+        // Ring around researched sites, colored by how they're powered; shown only while the Power filter is on.
+        m.addLayer({ id: 'power-ring', type: 'circle', source: 'dc', layout: { visibility: 'none' }, filter: ['has', 'pw'],
+          paint: {
+            'circle-radius': ['+', ['interpolate', ['linear'], ['sqrt', ['coalesce', ['get', 'power_mw'], 20]], 0, 4, 45, 18], 4],
+            'circle-color': 'rgba(0,0,0,0)', 'circle-stroke-width': 2.5,
+            'circle-stroke-color': POWER_RING_COLOR,
+          } });
         for (const { key: id } of SOURCES) {
           m.on('click', id, (e: any) => { e.preventDefault(); setSel(e.features[0].properties.id); });
           m.on('mouseenter', id, () => (m.getCanvas().style.cursor = 'pointer'));
@@ -1212,10 +1274,23 @@ export default function Atlas() {
       if (!m.getLayer(k)) continue;
       const f: any[] = ['all', ['==', ['get', 'source'], k]];
       if (water) f.push(['>=', ['coalesce', ['get', water], -9], 3]);
+      if (powerF) {
+        const pw = ['concat', ',', ['coalesce', ['get', 'pw'], ''], ','];
+        f.push(['any', ...(POWER_FILTERS.find((x) => x.key === powerF)?.kinds || []).map((k) => ['in', `,${k},`, pw])]);
+      }
       if (!showParts) f.push(['!', ['has', 'part_of']], ['!', ['has', 'dup_of']]);
       m.setFilter(k, f);
     }
-  }, [water, showParts, ready]);
+    if (m.getLayer('power-ring')) {
+      m.setLayoutProperty('power-ring', 'visibility', powerF ? 'visible' : 'none');
+      const kinds = POWER_FILTERS.find((x) => x.key === powerF)?.kinds || [];
+      const pw = ['concat', ',', ['coalesce', ['get', 'pw'], ''], ','];
+      const f: any[] = ['all', ['has', 'pw'], ['any', ...kinds.map((k) => ['in', `,${k},`, pw])]];
+      if (water) f.push(['>=', ['coalesce', ['get', water], -9], 3]);
+      if (!showParts) f.push(['!', ['has', 'part_of']], ['!', ['has', 'dup_of']]);
+      m.setFilter('power-ring', f);
+    }
+  }, [water, powerF, showParts, ready]);
   useEffect(() => {
     if (plants && !plantData) getJSON('power.json').then(setPlantData).catch(() => {});
     const m = map.current; if (!m) return;
@@ -1247,11 +1322,12 @@ export default function Atlas() {
     const c: Record<string, number> = {};
     for (const f of features) {
       if (water && !((f.properties[water] ?? -9) >= 3)) continue;
+      if (!powerMatch(f.properties.pw, powerF)) continue;
       if (!showParts && (f.properties.part_of || f.properties.dup_of)) continue;
       c[f.properties.source] = (c[f.properties.source] || 0) + 1;
     }
     return c;
-  }, [features, water, showParts]);
+  }, [features, water, powerF, showParts]);
   const matches = useMemo(() => {
     const s = q.trim().toLowerCase();
     if (s.length < 2) return [];
@@ -1419,6 +1495,18 @@ export default function Atlas() {
           {water && <div style={{ fontSize: 11, color: MUTED, marginTop: 2 }}>
             High or extremely high in WRI Aqueduct 4.0 ({water === 'ws' ? 'baseline water stress, 1979–2019' : 'overall water risk: quantity, quality and regulatory risk'}).
             Where sites are, not their effect. Counts above are filtered.</div>}
+          <label style={{ display: 'flex', alignItems: 'center', gap: 6, fontSize: 12, padding: '6px 0 0' }}>
+            Power
+            <select value={powerF} onChange={(e) => setPowerF(e.target.value)} aria-label="Filter by power source"
+              style={{ flex: 1, background: '#151924', border: '1px solid #262b36', borderRadius: 4, fontSize: 12, padding: '2px 4px' }}>
+              <option value="">all sites</option>
+              {POWER_FILTERS.map((x) => <option key={x.key} value={x.key}>only {x.label}</option>)}
+            </select>
+          </label>
+          {powerF && <div style={{ fontSize: 11, color: MUTED, marginTop: 2 }}>
+            <div>{POWER_KINDS.map((k, i) => <span key={k.key} title={k.help}>{i > 0 && ' · '}<span style={{ color: k.color }}>●</span> {k.label}</span>)}</div>
+            Ring color: the first that applies. Hand-researched sites only, each claim with its source (open a site for them).
+            Unresearched sites are hidden, not ruled out. Counts above are filtered.</div>}
         </div>
         <button onClick={() => { setGrowth(true); setMoved(false); setFront('side'); }} style={{ marginTop: 10, width: '100%', padding: '6px 8px', borderRadius: 6, fontSize: 12,
                   background: '#151924', border: '1px solid #262b36', textAlign: 'left' }}>
