@@ -2846,6 +2846,10 @@
       {
         "id": "google-financing",
         "kind": "rss"
+      },
+      {
+        "id": "google-campus",
+        "kind": "rss"
       }
     ],
     "title": "Structural Collapse At $45B Data Center Deepens Troubles For Neocloud Nscale - Bisnow",
