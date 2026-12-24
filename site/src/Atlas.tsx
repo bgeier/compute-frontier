@@ -341,6 +341,8 @@ const POWER_KINDS: { key: string; label: string; color: string; help: string }[]
   { key: 'onsite_other', label: 'Other own generation', color: '#a78bfa', help: 'Dedicated nuclear, solar or batteries' },
   { key: 'grid', label: 'Grid', color: '#4fb3ff', help: 'Power from the local utility over the grid' },
 ];
+// Ring color on the map: the first kind in POWER_KINDS order that a site has.
+const POWER_RING_COLOR: any = ['case', ...POWER_KINDS.flatMap((k) => [['in', k.key, ['get', 'pw']], k.color]), '#9aa4b2'];
 const POWER_LABEL = (k: string) => POWER_KINDS.find((x) => x.key === k)?.label || k;
 // Map filter values: '' all sites, 'gas' any gas built for the campus, a kind, or 'any' researched.
 const POWER_FILTERS: { key: string; label: string; kinds: string[] }[] = [
@@ -1212,7 +1214,7 @@ export default function Atlas() {
           paint: {
             'circle-radius': ['+', ['interpolate', ['linear'], ['sqrt', ['coalesce', ['get', 'power_mw'], 20]], 0, 4, 45, 18], 4],
             'circle-color': 'rgba(0,0,0,0)', 'circle-stroke-width': 2.5,
-            'circle-stroke-color': ['case', ...POWER_KINDS.flatMap((k) => [['in', k.key, ['get', 'pw']], k.color]), '#9aa4b2'],
+            'circle-stroke-color': POWER_RING_COLOR,
           } });
         for (const { key: id } of SOURCES) {
           m.on('click', id, (e: any) => { e.preventDefault(); setSel(e.features[0].properties.id); });
