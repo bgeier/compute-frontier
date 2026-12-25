@@ -1,0 +1,932 @@
+[
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "d11b64490d71e6241e3366ea7969b3053991f2fb0c977ca6bc2e9b88aff5ba61",
+    "published_raw": null,
+    "publisher": "kesq.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-24T21:46:00.000Z"
+      }
+    ],
+    "title": "What communities expect before the data center breaks ground",
+    "url": "https://kesq.com/stacker-ai/2026/12/24/what-communities-expect-before-the-data-center-breaks-ground/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "67db501e010b35643846dafdd4a05470d8f1cb224bcb7d9454041465cefdea27",
+    "published_raw": null,
+    "publisher": "gcn.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-24T21:46:00.000Z"
+      }
+    ],
+    "title": "A Chilean region flips on this month with three isolated zones built across a $4 billion investment, and it becomes the cloud giant's third full data center hub in Latin America",
+    "url": "https://gcn.com/chilean-region-flips-month-three-isolated/24228/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "502bcfa02a073c2c76155ea16ba477cb33396dd6d88c685e3a8df88946bb369c",
+    "published_raw": null,
+    "publisher": "www.dailygazette.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-24T22:01:00.000Z"
+      }
+    ],
+    "title": "Hochul signs extension of data center moratorium through 2027",
+    "url": "https://www.dailygazette.com/ade/cjfund/political/hochul-data-center-state-moratorium-2027-albany-legislation/article_1472940e-9940-4434-8bb9-02d369006c9c.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "84f9c4eaa9d6813cbe6e2d66d49d43a9ac0b24990599668cfc74c71a47057316",
+    "published_raw": null,
+    "publisher": "www.wctrib.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-24T22:01:00.000Z"
+      }
+    ],
+    "title": "Entities linked to Google are buying up land for proposed data center in SE Minnesota",
+    "url": "https://www.wctrib.com/business/entities-linked-to-google-are-buying-up-land-for-proposed-data-center-in-se-minnesota"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "be16f2f16d10ad6b4b74784ab0c39146f8709997e42d7e8cf746a76a1dceb3b2",
+    "published_raw": null,
+    "publisher": "carbuzz.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-24T22:16:00.000Z"
+      }
+    ],
+    "title": "AI Data Centers Could Make Your Next New Car Even More Expensive",
+    "url": "https://carbuzz.com/data-centers-make-new-cars-more-expensive/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "98bbc4faa7bd098a2dee22e7828f40cc49f94fd91abc9e84e94ea2b8abef7b40",
+    "published_raw": null,
+    "publisher": "www.brainerddispatch.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-24T22:16:00.000Z"
+      }
+    ],
+    "title": "Entities linked to Google are buying up land for proposed data center in SE Minnesota",
+    "url": "https://www.brainerddispatch.com/business/entities-linked-to-google-are-buying-up-land-for-proposed-data-center-in-se-minnesota"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "154e34ccad68e2b36d6f45fc3f4e045e6cdff17bbd17129433a942f23e07bb11",
+    "published_raw": null,
+    "publisher": "www.inewsgr.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "el",
+        "seendate": "2026-12-24T22:16:00.000Z"
+      }
+    ],
+    "title": "Νέα Υόρκη: νόμος παγώνει τα μεγάλα data centers ως το τέλος του 2027",
+    "url": "https://www.inewsgr.com/500/nea-yorki-nomos-pagonei-ta-megala-data-centers-os-to-telos-tou-2027.htm"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "735932cb62caf155c4ae01981c67d311a163bedb54e9d93356203e95d5474791",
+    "published_raw": null,
+    "publisher": "kulturegeek.fr",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "fr",
+        "seendate": "2026-12-24T22:16:00.000Z"
+      }
+    ],
+    "title": "Orange signe pour les data centers en France avec Morrison",
+    "url": "https://kulturegeek.fr/news-366780/orange-signe-data-centers-france-morrison"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "66d194f6438452484de3fe7584c5753e4efaf9f04e1b2f6f0a6ff55c7a0d78bd",
+    "published_raw": null,
+    "publisher": "jcmagazine.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "es",
+        "seendate": "2026-12-24T22:16:00.000Z"
+      }
+    ],
+    "title": "¿Cómo se enfrían los data centers sin consumir agua? – JC Magazine",
+    "url": "https://jcmagazine.com/como-se-enfrian-los-data-centers-sin-consumir-agua/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "a2351f0aabeb7e084ac64055cce8487d99919507033081e777a932b892439433",
+    "published_raw": null,
+    "publisher": "www.echopress.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-24T22:31:00.000Z"
+      }
+    ],
+    "title": "Entities linked to Google are buying up land for proposed data center in SE Minnesota",
+    "url": "https://www.echopress.com/business/entities-linked-to-google-are-buying-up-land-for-proposed-data-center-in-se-minnesota"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "af396cbc151061760f4f669ef26b07a4269dfbfa41fb36ee4847845306b0b04a",
+    "published_raw": null,
+    "publisher": "gizmodo.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-24T22:31:00.000Z"
+      }
+    ],
+    "title": "Hochul Signs One of Nation's Most Stringent Data Center Regulations Into Law",
+    "url": "https://gizmodo.com/hochul-signs-one-of-nations-most-stringent-data-center-regulations-into-law-2000856660"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "08cc43ccd62de4965e8bd96e280fd727784592ff0089be037c05765b685a3296",
+    "published_raw": null,
+    "publisher": "www.bemidjipioneer.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-24T22:32:00.000Z"
+      }
+    ],
+    "title": "Entities linked to Google are buying up land for proposed data center in SE Minnesota",
+    "url": "https://www.bemidjipioneer.com/business/entities-linked-to-google-are-buying-up-land-for-proposed-data-center-in-se-minnesota"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "81bbfde8a4a8803c93c810f40fe24e8328a89369acb31972527f0022b6a9e5a4",
+    "published_raw": null,
+    "publisher": "www2.ljworld.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-24T22:46:00.000Z"
+      }
+    ],
+    "title": "De Soto city leaders to consider next steps for citizen petition seeking data center ban | News, Sports, Jobs - Lawrence Journal-World: news, information, headlines and events in Lawrence, Kansas",
+    "url": "https://www2.ljworld.com/news/general-news/2026/dec/24/de-soto-city-leaders-to-consider-next-steps-for-citizen-petition-seeking-data-center-ban/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "ad994f8c402656ff41a38f049d7ba9e39cab3c93342f7888edd01e7a0989b3de",
+    "published_raw": null,
+    "publisher": "www.wbng.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-24T22:47:00.000Z"
+      }
+    ],
+    "title": "Hochul signs compromise bill regulating massive AI data centers through 2027",
+    "url": "https://www.wbng.com/2026/12/24/hochul-signs-compromise-bill-regulating-massive-ai-data-centers-through-2027/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "07b8dded0892df3328de93d327350a43ba4c944c4715fb2240c0bcfdf6d318cf",
+    "published_raw": null,
+    "publisher": "www.techtimes.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-24T23:01:00.000Z"
+      }
+    ],
+    "title": "Data Center Power Cuts to Spare Homes Unapproved as PJM Grid Auction Falls 16 GW Short",
+    "url": "https://www.techtimes.com/articles/332972/20261224/data-center-power-cuts-spare-homes-unapproved-pjm-grid-auction-falls-16-gw-short.htm"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "8b04c3d0d97fb0f956650dff95707b3ba0361b8ae1e28d826cfabfafb9c928c5",
+    "published_raw": null,
+    "publisher": "www.pineandlakes.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-24T23:16:00.000Z"
+      }
+    ],
+    "title": "Entities linked to Google are buying up land for proposed data center in SE Minnesota",
+    "url": "https://www.pineandlakes.com/business/entities-linked-to-google-are-buying-up-land-for-proposed-data-center-in-se-minnesota"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "cef89d8f434797fbb2a6949cbed28992fcfe4979aee043ad003cb61903cc628e",
+    "published_raw": null,
+    "publisher": "japantoday.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-24T23:16:00.000Z"
+      }
+    ],
+    "title": "A water crisis in the Amazon tests Brazil's reliance on hydropower as data centers expand",
+    "url": "https://japantoday.com/category/features/environment/a-water-crisis-in-the-amazon-tests-brazil%E2%80%99s-reliance-on-hydropower-as-data-centers-expand"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "39e9af71d104e3a79e499cbfbf28e8bb0359179879326fa9e03cc0852fa0d692",
+    "published_raw": null,
+    "publisher": "www.deccanchronicle.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-24T23:16:00.000Z"
+      }
+    ],
+    "title": "AP Cabinet Clears Rs 1.03 Lakh Crore Data Centre Projects, AI Policy",
+    "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/ap-cabinet-clears-rs-103-lakh-crore-data-centre-projects-ai-policy-2017216"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "bcccc79c2f237cce6364b434778a04ce488244e8d722a2e7a852b5089392d31c",
+    "published_raw": null,
+    "publisher": "www.parkrapidsenterprise.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-24T23:31:00.000Z"
+      }
+    ],
+    "title": "Entities linked to Google are buying up land for proposed data center in SE Minnesota",
+    "url": "https://www.parkrapidsenterprise.com/business/entities-linked-to-google-are-buying-up-land-for-proposed-data-center-in-se-minnesota"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "a786bd23cabd738f9f29424a936bab9734514e42913e0c62ea0a8d51b3628551",
+    "published_raw": null,
+    "publisher": "www.dl-online.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-24T23:31:00.000Z"
+      }
+    ],
+    "title": "Entities linked to Google are buying up land for proposed data center in SE Minnesota",
+    "url": "https://www.dl-online.com/business/entities-linked-to-google-are-buying-up-land-for-proposed-data-center-in-se-minnesota"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "0e28336085743cc242239cea04de8a46d14fbeef2d5b00452c7d48e2b97e15d0",
+    "published_raw": null,
+    "publisher": "www.knoe.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-24T23:31:00.000Z"
+      }
+    ],
+    "title": "As data centers polarize some communities, one Louisiana parish is seeing big changes because of one project",
+    "url": "https://www.knoe.com/2026/12/24/data-centers-polarize-some-communities-one-louisiana-parish-is-seeing-big-changes-because-one-project/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "e72f3e70686e7161fb8ceb8df6dcd7fc3449df37336b8cd551c876eea58e796f",
+    "published_raw": null,
+    "publisher": "www.wahpetondailynews.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-24T23:47:00.000Z"
+      }
+    ],
+    "title": "Entities linked to Google are buying up land for proposed data center in SE Minnesota",
+    "url": "https://www.wahpetondailynews.com/business/entities-linked-to-google-are-buying-up-land-for-proposed-data-center-in-se-minnesota"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "f3635d73312f42c5c8e7dd29e6f99bf349ee89777ce1606a5e928ddf3e5d865c",
+    "published_raw": null,
+    "publisher": "english.news.cn",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-24T23:47:00.000Z"
+      }
+    ],
+    "title": "U.S. New York state extends restrictions on large-scale data center construction-Xinhua",
+    "url": "https://english.news.cn/20261225/bf65752d117f466aa32ba6f9cc3c6646/c.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "26530deb33c5e6a0d486cce8d4063d9a779901cf9ad88289fbf78b095e036e01",
+    "published_raw": null,
+    "publisher": "english.news.cn",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-24T23:47:00.000Z"
+      }
+    ],
+    "title": "U.S. New York state extends restrictions on large-scale data center construction-Xinhua",
+    "url": "https://english.news.cn/northamerica/20261225/d7dc1f2d006d45ec9f7eeeb017726aa2/c.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "9a6ff30edc1a17beac93ec51a41a4c84e4ff0d18a9bcd99d77e389843a0b8581",
+    "published_raw": null,
+    "publisher": "www.perhamfocus.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-25T00:01:00.000Z"
+      }
+    ],
+    "title": "Entities linked to Google are buying up land for proposed data center in SE Minnesota",
+    "url": "https://www.perhamfocus.com/business/entities-linked-to-google-are-buying-up-land-for-proposed-data-center-in-se-minnesota"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "5ff11aca353498070a6e1a31c2869cf186b8d938aa91c06fccb3ee6e4ebe19ce",
+    "published_raw": null,
+    "publisher": "www.theverge.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-25T00:01:00.000Z"
+      }
+    ],
+    "title": "New York becomes the first state to enact a data center moratorium",
+    "url": "https://www.theverge.com/policy/965110/new-york-ai-data-center-moratorium"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "c874a15d604c7cb3c22041379498f46a10f97fdd4573793d44106cbd7e0ae677",
+    "published_raw": null,
+    "publisher": "www.grandforksherald.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-25T00:16:00.000Z"
+      }
+    ],
+    "title": "Entities linked to Google are buying up land for proposed data center in SE Minnesota",
+    "url": "https://www.grandforksherald.com/business/entities-linked-to-google-are-buying-up-land-for-proposed-data-center-in-se-minnesota"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "038ce99b30f2355253edec83a6baa494b90968bfa2449df836afb79f3e7ecc8c",
+    "published_raw": null,
+    "publisher": "www.greaterbelize.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-25T00:31:00.000Z"
+      }
+    ],
+    "title": "Power-hungry Data Centers; Can Belize Afford the AI Boom?",
+    "url": "https://www.greaterbelize.com/power-hungry-data-centers-can-belize-afford-the-ai-boom/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "9c2ef56fa4e27b086b081fa3467e2062c29ea683436a9e7307b555dd6059f3f0",
+    "published_raw": null,
+    "publisher": "www.dailygazette.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-25T00:31:00.000Z"
+      }
+    ],
+    "title": "Hochul signs extension of data center moratorium through 2027",
+    "url": "https://www.dailygazette.com/spotlightnews/cjfund/political/hochul-data-center-state-moratorium-2027-albany-legislation/article_1472940e-9940-4434-8bb9-02d369006c9c.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "583b9eb445e6ef03a51779c1785080b48523ae4a4ce21830ee15a0efc28afbda",
+    "published_raw": null,
+    "publisher": "www.duluthnewstribune.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-25T01:01:00.000Z"
+      }
+    ],
+    "title": "Entities linked to Google are buying up land for proposed data center in SE Minnesota",
+    "url": "https://www.duluthnewstribune.com/business/entities-linked-to-google-are-buying-up-land-for-proposed-data-center-in-se-minnesota"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "b2e191f6e82c8d1e979cd8101b1922e548608e17269560b052a506310829fbcf",
+    "published_raw": null,
+    "publisher": "www.bignewsnetwork.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-25T01:01:00.000Z"
+      }
+    ],
+    "title": "U.S. New York state extends restrictions on large-scale data center construction",
+    "url": "http://www.bignewsnetwork.com/news/279523734/us-new-york-state-extends-restrictions-on-large-scale-data-center-construction"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "d4a854d29f4135782cbf1f0c8c1f8f903d7b04b7e4ecfe971226a99d01eee436",
+    "published_raw": null,
+    "publisher": "theintercept.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-25T01:16:00.000Z"
+      }
+    ],
+    "title": "Hochul Quietly Backing Away From Promise to Ban Data Centers",
+    "url": "https://theintercept.com/2026/12/23/kathy-hochul-data-center-moratorium-new-york/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "e9ac51d3125665bcc0b2660bd93cf9693b510926e732ebc13e26cec3f07c4388",
+    "published_raw": null,
+    "publisher": "www.wadenapj.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-25T01:16:00.000Z"
+      }
+    ],
+    "title": "Entities linked to Google are buying up land for proposed data center in SE Minnesota",
+    "url": "https://www.wadenapj.com/business/entities-linked-to-google-are-buying-up-land-for-proposed-data-center-in-se-minnesota"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "3866617819468c04f49229845c239a610f204fb74a29d28a6cab2d788234c5db",
+    "published_raw": null,
+    "publisher": "laist.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-25T01:31:00.000Z"
+      }
+    ],
+    "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
+    "url": "https://laist.com/news/climate-environment/spacex-launches-1-million-ai-data-centers-change-night-sky"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "3fc144db52a902e807e6d88a6f28996e1b95f04682688040343bea8eb9297d5e",
+    "published_raw": null,
+    "publisher": "www.rtoinsider.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-25T01:31:00.000Z"
+      }
+    ],
+    "title": "New Law Revises, Extends N.Y. Data Center Moratorium",
+    "url": "https://www.rtoinsider.com/154060-new-law-revises-extends-n-y-data-center-moratorium/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "fd5856aaf6602a593d944e2ac45fecc581283eef94262e22deeca4c5fe959c95",
+    "published_raw": null,
+    "publisher": "news3lv.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-25T01:46:00.000Z"
+      }
+    ],
+    "title": "Betting on Vegas: Gov.-elect Aaron Ford on power bills, data centers and affordability",
+    "url": "https://news3lv.com/news/local/betting-on-vegas-gov-elect-aaron-ford-on-power-bills-data-centers-and-affordability"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "23a4f88db43f256158fb47a02fe2fd89e7fec2123c838bdc84becf1ac0d9c5d9",
+    "published_raw": null,
+    "publisher": "tucson.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-25T01:46:00.000Z"
+      }
+    ],
+    "title": "Approval of $50B Arizona SpaceX data center challenged",
+    "url": "https://tucson.com/news/local/government-politics/article_a58d91f8-6883-43d7-a26c-94437f8a21ca.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "806c9925aec25dae05e3176c1b9b2a81f722655a705e1109c1284550e46f4378",
+    "published_raw": null,
+    "publisher": "northcountrynow.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-25T01:46:00.000Z"
+      }
+    ],
+    "title": "Gov. Hochul signs bill to extend data center moratorium, new regulations in place to protect local communities",
+    "url": "http://northcountrynow.com/stories/gov-hochul-signs-bill-to-extend-data-center-moratorium-new-regulations-in-place-to-protect-local,406305"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "30ccd3b8bbbbaab3ee4043e90babc9c21d9913dea632150a6bd81f073faa1855",
+    "published_raw": null,
+    "publisher": "www.wdbj7.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-25T01:46:00.000Z"
+      }
+    ],
+    "title": "Rep. Cline wants regional pause on data centers",
+    "url": "https://www.wdbj7.com/2026/12/24/rep-cline-wants-regional-pause-data-centers/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "cfb39f9490cf4b8a434c560097d81b715fe8439ba53ff1f460e7d1882235dcfd",
+    "published_raw": null,
+    "publisher": "www.perthnow.com.au",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-25T02:01:00.000Z"
+      }
+    ],
+    "title": "Suburban data centre fight fuels engagement in politics",
+    "url": "https://www.perthnow.com.au/news/technology/suburban-data-centre-fight-fuels-engagement-in-politics-c-23339879"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "1bb283883582519da5c581c4983605c6660143209dc897888317807c573aa9f2",
+    "published_raw": null,
+    "publisher": "www.correiobraziliense.com.br",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "pt",
+        "seendate": "2026-12-25T02:02:00.000Z"
+      }
+    ],
+    "title": "Data centers no Brasil: como conciliar avanço tecnológico, segurança energética e sustentabilidade?",
+    "url": "https://www.correiobraziliense.com.br/opiniao/2026/12/7559137-data-centers-no-brasil-como-conciliar-avanco-tecnologico-seguranca-energetica-e-sustentabilidade.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "28c1518cc036a1df00d071ae88d6e37a2bd174c5c525146b7f86922be34074a6",
+    "published_raw": null,
+    "publisher": "en.ce.cn",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-25T02:16:00.000Z"
+      }
+    ],
+    "title": "U.S. New York state extends restrictions on large-scale data center construction--China Economic Net",
+    "url": "http://en.ce.cn/main/latest/202612/t20261225_3342057.shtml"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "ea91022c65377386a599bc3f31de7a5e41637f1d4fbdd65aca9b4543c342670c",
+    "published_raw": null,
+    "publisher": "itbusinessnet.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-25T02:16:00.000Z"
+      }
+    ],
+    "title": "OTECH LAUNCHES NEW DATA CENTER AS OMANTEL GROUP ACCELERATES DIGITAL INFRASTRUCTURE INVESTMENTS – IT Business Net",
+    "url": "https://itbusinessnet.com/2026/12/otech-launches-new-data-center-as-omantel-group-accelerates-digital-infrastructure-investments/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "2fee8e70116203080961f94277c28f53401d3e3fcb7af0a428da53e1c90a90ae",
+    "published_raw": null,
+    "publisher": "www.techradar.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-25T02:16:00.000Z"
+      }
+    ],
+    "title": "US AI data centers are lining up 130 new gas power plants — enough to match Canada's entire 2024 greenhouse gas emissions",
+    "url": "https://www.techradar.com/pro/more-ai-data-center-pollution-concerns-report-warns-130-american-gas-plants-could-rival-entire-2024-emissions-from-canada"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "bbd4ce3776585f4d5c0d4e77d44eb1fc4e28bbf3f514ce62b3ce4bbda80fed54",
+    "published_raw": null,
+    "publisher": "c-level.folha.uol.com.br",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "pt",
+        "seendate": "2026-12-25T02:16:00.000Z"
+      }
+    ],
+    "title": "Data centers geram protestos de vizinhança em área urbana - 24/12/2026 - IA",
+    "url": "https://c-level.folha.uol.com.br/ia/2026/12/concentrados-em-areas-urbanas-principais-data-centers-do-pais-enfrentam-resistencia-local.shtml"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "0ce626f3bdf9642b6976571cd20c098b74952554bacc22ac05d275822e63a37b",
+    "published_raw": "Wed, 23 Dec 2026 22:00:26 GMT",
+    "publisher": "Facebook",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Construction on the data center campus had been paused for about a month due to improper permitting. See link below ⬇️\n\n📸 Provided by Van Buren Township - Facebook",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcGF4OWxSM0Y3VEJLWGtUVzh4MFJCaWpLcDRGR3phSTJhZmtNUFZRZTVCN2JfRGhwdnJDbnFIRWlxUDl6ZmN5R3pNc196dVdEYnBEOC1FdjNTeTZCT3V1MDNlOWFXaWpnUXFKdUJVRHFsNVJXN1J4QnFBWk9WbmI0Z2lTZV9oZ0lScnhiUlZIRFNLU2V3M0l1bTR0bGtVdXdtMzV5VFJfbENZUEM5OWY4bDhaa3VjYl9rRXBxRFNlOVl0cS1OX00wYWVsNVpVTDRJaTk4em1IdXJTUEtQV0RN"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "aab0d4ffff236d40d7fbfdbfef4af714328e102259cde4bad01fe20d047e6b4a",
+    "published_raw": "Thu, 24 Dec 2026 17:09:00 GMT",
+    "publisher": "WGAL",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Judge lifts construction pause on PAX-1 data center pending January hearing - WGAL",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOaGxIdUZ0UWZNSXU5aHFCOEtnWDJGRTdQY2xCTU5tTFhKck5fb0RGaG0zTjZRMVBuc05FZWFkaWFaMmRPdGZUdnJobS1na0E1aWU1ZW1BZ2pMUmxWaFZ1SUxzazBBVjRoOTlzZXQ0cHJYRGEtMGFjZ2h2QUk0MGZGaDJIVUZ1cUVVYnZhXzI5c0dGdXdBelRqWTVnLVBPdw"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "60335f546625f7f2e34ae769c8dee5392fb7a2387c397040b158dc2b390bdce0",
+    "published_raw": "Thu, 24 Dec 2026 06:20:42 GMT",
+    "publisher": "Spectrum News",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Google data center cleared to resume construction - Spectrum News",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZldWb3lPcHhIS2NqdFh0NUhCNVpYdFB6Y05YNE9DYVBTQnhWR3JrOEoxamtCZFNMbXJwVnZyc0dld29tRndnWl9FS2ZZbVBlcktPazhVck11bGNJUGZlLTBwLUV3enZwZmlYSDgyLWRXWjMwR0IwR2RMdmNUQXFfelhmN1Z1cVB4RDg1NkVR"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "50387d81df54509e43df6d1a87ed8e37453c249fbcf36d3d2be45f26fa81efcc",
+    "published_raw": "Thu, 24 Dec 2026 18:20:28 GMT",
+    "publisher": "JaxToday",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Huge data centers face tough road ahead in Jacksonville - JaxToday",
+    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9KMmNMa204U0RtVmNqMDJRN1Z3dkxXdmFqalRDa2t6ZVBRQ2FfZW1YYjkxSzF0T1F3eTJiaENnd1JNdm1mQXBRWFNDX3JCWWhpUnpiRFpNWU8ydG9EcVFPRVpieWFQTkNaeDlhbzlaMjZlSVF1"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "c4e9c4732c4a2b67fdccd318c4c7e5a120c432bfb8fceec9259b74e8cfa4f502",
+    "published_raw": "Tue, 22 Dec 2026 18:38:00 GMT",
+    "publisher": "The Business Journals",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "More details emerge about SoftBank's plans near old Alcoa plant - The Business Journals",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNT1o5a2YyNl9CdlZ4ckNKTDBlbVJ5c1pvY3ZWOWxyalY1dXdsVVlaRzZ0dG9vR1NTczRBa2RwZ3Q3cmd6X2xvUTk1RVMyMFc4VEFVTTNDME91WmpMSnBab0hIR0cwNXpyMHlxQTd6WHVqZ0VESU9jbi10TXRuNm8tTHV2YUNZSEpHSjNtY1Nsb3hvRTJPQ29XeFVmd2d4NjdrSThLclNNaXJFdw"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "8473d35959a2dbc5be5baf8397220f3678c4f3749bc0d12ddbee1768fbdbf25f",
+    "published_raw": "Wed, 23 Dec 2026 16:24:05 GMT",
+    "publisher": "Utility Dive",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "PPL, Camus Energy partner on flexible interconnection for data centers - Utility Dive",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdGlmTDU1bDZieHFZdVJmZ2tOTjNvdzlBX05uRU52X213RHZDUm5TckFtQU81RVgyWm04UEhRNGVzWGgyVjVqVC1JV3owQ3JVWGVsVkxxRkpQUWpieFFKLVRyU2xMdG1HMTZ6QUR2eTdJdGVfeWFYdXlGaWJlSzBLRmFwS2xxX3VJdzR3WEttcWFjUXpKTXR3Q1FHbGF5N3d4S2dCWEtjbmdhLThucnE4"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "a18662019e768334a960fdbff8dca3d2e628429b68cdaef41d1371bb9441b7bb",
+    "published_raw": "Fri, 25 Dec 2026 00:04:42 GMT",
+    "publisher": "ION Analytics",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Data center boom gives way to flight to quality in 2027 - ION Analytics",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ1JhbTNLbXhET3lMWWUyT0lCdmZWdDJOa0F3WllhRkVUZUFoSC1nTXFNakhzdF9YYnoxa1RWZ2Jvb2liRW9Sb3NDT0NRTE1wOWUwS1Fhc3FFX1NkLV9TU1lCLWFJZW9RTTdERG42Y29OZF82SkVkQ1ZWZTdKTnFiaG1IZlBNNUJpTEZkZmhwQ3lnLUVwNXBOWDB3OTJUX0tvQ3Jj"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "d9168774b310b5712b60ca20ea284d43485595843d7dbd66cbebd58ec1567e54",
+    "published_raw": "Tue, 22 Dec 2026 17:09:48 GMT",
+    "publisher": "Yahoo Finance",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Is Cisco Systems (CSCO) Facing A Slower AI Data Center Buildout? - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRWYtVlduUEZPRkpyT0JhODQ4MWdlOU4wMGMtTnBWMnN6ZXpfMG9UbVZxWnQtRS1zTy1NblpMSW1FRXRvejVzTXhmWkVNcFlOQzRnOVNEZGNYTmhKQjdaT2ZIaWo5UnE2VXhaR3A5MExIQl9VX2RtY19EczNFRlhWVWVvNVotV3NYazd3M3kwN2swRVIxU2JsckRyMDk"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "8e78ddad4fb3d3a1cc655d119eb9aa94dbade37e6930deed395689d60dd459c4",
+    "published_raw": "Thu, 24 Dec 2026 09:59:34 GMT",
+    "publisher": "TIKR.com",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Bank of America’s CEO Targets “$250 Billion” of Data Center and Power Financing. Its Growth Now Rides on AI - TIKR.com",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQRE9mcGlCSi1mZUY2UmdwT082cGtoLVVETDA4WXd6TEl4d3BubktieWxJSmtsc2tiZWJFSGFsVnBJRzlGSlAyOFdUd0N1dy1EX2NzbF85Nk9qLXNCeXRaQ0toTHkyQ29QcWxkUC11V3VNdXZQWVJzejctTVFaRG1vdG9jYWdLemJBTVRWOE0tajItTFlaQUhDZXktYUJuQ3MyTkxEUC1aeFdLS2tSajJ4eDZrQ1BwWTNVYmhRM2VGVzdjakx3VDdF"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "c4eba29467d98845ff3c6535d6b60b1ac0dfb4ec9cec77f0b16fb8a227931ee1",
+    "published_raw": "Thu, 24 Dec 2026 22:10:39 GMT",
+    "publisher": "Nuclear Engineering International",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "X-energy targets data centre power - Nuclear Engineering International",
+    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ZOEtGc0lBTlJ6b3FiR1pjV21wXzRlZUN1M3I1ZUdoY2xUX2R2SWVZeS1UT29KbHdvM20yQk55cktLeXluUkIteFRCeW5QOVU2TTk0V3lhem11bDhzd2RXSVVfckpfNERrUnh1ei14aEw0dlhpRkdr"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-25T02:32:05+00:00",
+    "id": "57b868bc42bf67962035f6de0c6cc20fc521843c6471d36d982290d3194066f3",
+    "published_raw": "Thu, 24 Dec 2026 22:04:00 GMT",
+    "publisher": "Forbes Australia",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Data centres aren’t going anywhere in 2027 - Forbes Australia",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZzRzQWFEMmZUQ2pXYmdpYjNIQWZuT0FlOW1ZTW9RSjR0QVVwM2JtM0VBU1YxM0xyMTY3Q0RBOHZrUkE2ckYwVTRLT2FjTkJYUzJWSU1fRWNfd2JtSUV1cGZfQjNNeWJtS3MxUXVQLUNMbVdEdHVkcG5WMFU5RTlwc3V6Ylo1VmNQT3dhaQ"
+  }
+]
