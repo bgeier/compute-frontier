@@ -928,5 +928,568 @@
     ],
     "title": "Data centres aren’t going anywhere in 2027 - Forbes Australia",
     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZzRzQWFEMmZUQ2pXYmdpYjNIQWZuT0FlOW1ZTW9RSjR0QVVwM2JtM0VBU1YxM0xyMTY3Q0RBOHZrUkE2ckYwVTRLT2FjTkJYUzJWSU1fRWNfd2JtSUV1cGZfQjNNeWJtS3MxUXVQLUNMbVdEdHVkcG5WMFU5RTlwc3V6Ylo1VmNQT3dhaQ"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T10:24:00+00:00",
+    "id": "0a29f521bb0ee8e878b96882491bf2fd921d2e849a349a17194c2370c4c349dc",
+    "published_raw": null,
+    "publisher": "www.kplctv.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-25T04:46:00.000Z"
+      }
+    ],
+    "title": "As data centers polarize some communities, one Louisiana parish is seeing big changes because of one project",
+    "url": "https://www.kplctv.com/2026/12/24/data-centers-polarize-some-communities-one-louisiana-parish-is-seeing-big-changes-because-one-project/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T10:24:00+00:00",
+    "id": "e38fe5bb753bf714f86b13f37488493684a5b8e29aa64b83d22d55745d44285e",
+    "published_raw": null,
+    "publisher": "alaskapublic.org",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-25T05:46:00.000Z"
+      }
+    ],
+    "title": "Petersburg Borough Assembly adopts data center moratorium",
+    "url": "https://alaskapublic.org/2026-12-24/petersburg-borough-assembly-adopts-temporary-data-center-moratorium"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T10:24:00+00:00",
+    "id": "246678c50f2e862af4b27108f4c76465df6e3d88ed391c2d504a2700742a487a",
+    "published_raw": null,
+    "publisher": "businesspl.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "pl",
+        "seendate": "2026-12-25T05:47:00.000Z"
+      }
+    ],
+    "title": "Konferencja „Data Center\"",
+    "url": "https://businesspl.com:443/index.php/informacje-prasowe/19523-konferencja-data-center"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T10:24:00+00:00",
+    "id": "52327dd867f602e2cc92b5666696009bc02ae9c3fac2f3a4ff66c55cf9f7560d",
+    "published_raw": null,
+    "publisher": "www.hometownsource.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-25T06:31:00.000Z"
+      }
+    ],
+    "title": "Behind Monticello's data center decision: Why four council members voted 'yes'",
+    "url": "https://www.hometownsource.com/monticello_times/behind-monticellos-data-center-decision-why-four-council-members-voted-yes/article_81315297-28aa-4bc8-9cb7-da907e010b05.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T10:24:00+00:00",
+    "id": "930a81587bc04a6e37f30ed7c8a32b67641a746abf38d4280ceea6af0aceb1f1",
+    "published_raw": null,
+    "publisher": "www.bergamonews.it",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "it",
+        "seendate": "2026-12-25T06:46:00.000Z"
+      }
+    ],
+    "title": "Data center al Triangolone di Zanica, scatta la Vas: \"Non si possono escludere effetti ambientali significativi\"",
+    "url": "https://www.bergamonews.it/2026/12/25/data-center-al-triangolone-di-zanica-scatta-la-vas-non-si-possono-escludere-effetti-ambientali-significativi/946918"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T10:24:00+00:00",
+    "id": "7a09b355c24187127d0995681b9328d8d3fe6705b9c14f7a33687f7d8da31c44",
+    "published_raw": null,
+    "publisher": "www.calcuttanews.net",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-25T07:31:00.000Z"
+      }
+    ],
+    "title": "Data centres, nuclear projects drive nearly half of India's capex pipeline, raise concentration risks: UBI",
+    "url": "http://www.calcuttanews.net/news/279524333/data-centres-nuclear-projects-drive-nearly-half-of-india-capex-pipeline-raise-concentration-risks-ubi"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T10:24:00+00:00",
+    "id": "4e3d21b0f6f02403b02c10e6d9f17b0ebc3e388468e1de19d7bb4766e119a667",
+    "published_raw": null,
+    "publisher": "www.fox13news.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-25T08:01:00.000Z"
+      }
+    ],
+    "title": "Florida data centers: Gov.-elect Byron Donalds sets conditions for construction",
+    "url": "https://www.fox13news.com/news/florida-data-centers-gov-elect-byron-donalds-sets-conditions-construction"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T10:24:00+00:00",
+    "id": "41b49aab44f0824fae0a3fc69e55a3cdba46f8bea5d8f863162765c881d2418d",
+    "published_raw": null,
+    "publisher": "dantri.com.vn",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "vi",
+        "seendate": "2026-12-25T08:16:00.000Z"
+      }
+    ],
+    "title": "Việt Nam có 42 data center, các đại gia VNPT, FPT, Viettel... vào đường đua",
+    "url": "https://dantri.com.vn/kinh-doanh/viet-nam-co-42-data-center-cac-dai-gia-vnpt-fpt-viettel-vao-duong-dua-20261225144416755.htm"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T10:24:00+00:00",
+    "id": "410eeef99d258f515a9ad2d910f7e698e77fd827e1e7ce90aa9f73d1f413cd7c",
+    "published_raw": null,
+    "publisher": "www.livemint.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-25T08:31:00.000Z"
+      }
+    ],
+    "title": "TCS, TPG step up data centre bet with fresh  ₹850 crore investment",
+    "url": "https://www.livemint.com/companies/news/tcs-tpg-step-up-ai-data-centre-investment-india-it-services-company-hcl-tech-11798173168872.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T10:24:00+00:00",
+    "id": "34d6690dfc1920becd12bd21747f325f3ff79a7d3219814a51da01a65a5ca381",
+    "published_raw": null,
+    "publisher": "www.drweb.de",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "de",
+        "seendate": "2026-12-25T09:16:00.000Z"
+      }
+    ],
+    "title": "Orrön plant in Cappeln ein KI-Rechenzentrum mit 400 Megawatt",
+    "url": "https://www.drweb.de/cappeln-ki-rechenzentrum-orroen-400-megawatt/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T10:24:00+00:00",
+    "id": "752c6a003cd485bf87f91eb0ee2a518db198627b885f88ebd89bfb87cf7cf685",
+    "published_raw": null,
+    "publisher": "www.thehindubusinessline.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-25T09:32:00.000Z"
+      }
+    ],
+    "title": "Data centres, nuclear projects drive nearly half of India's capex pipeline, raise concentration risks: UBI",
+    "url": "https://www.thehindubusinessline.com/economy/data-centres-nuclear-projects-drive-nearly-half-of-indias-capex-pipeline-raise-concentration-risks-ubi/article71855791.ece"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T10:24:00+00:00",
+    "id": "b8d8e4425cbce8dd3d5fff8c13cdd835e3f8431b3c536b2c84aac39a01b60f5c",
+    "published_raw": null,
+    "publisher": "www.khq.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-25T09:46:00.000Z"
+      }
+    ],
+    "title": "Olympia bills would add data center fees, limit mileage-based road tax spending, create space commission",
+    "url": "https://www.khq.com/news/olympia-bills-would-add-data-center-fees-limit-mileage-based-road-tax-spending-create-space/article_d2d1d5b5-056f-4cc6-a090-dd7d66b546ed.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T10:24:00+00:00",
+    "id": "3df1c0130e0ce0ebe2429c3f634128d4a8cd8b2b12155c7fc7215e04c6e53495",
+    "published_raw": null,
+    "publisher": "www.kvoa.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-25T09:47:00.000Z"
+      }
+    ],
+    "title": "SpaceX data center in Cochise Co. faces 4 appeals",
+    "url": "https://www.kvoa.com/news/cochisecounty/spacex-data-center-in-cochise-co-faces-4-appeals/article_72c60368-43df-40c0-8b54-049374398cb5.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T10:24:00+00:00",
+    "id": "f28f16e2b57cdea8f3d9dc156aae2b12ec9cc05e545c03bc77e54cc90ad9d9da",
+    "published_raw": null,
+    "publisher": "imasters.com.br",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "pt",
+        "seendate": "2026-12-25T10:01:00.000Z"
+      }
+    ],
+    "title": "Refrigeração líquida em data centers de IA: guia híbrido 2026",
+    "url": "https://imasters.com.br/noticia/refrigeracao-liquida-em-data-centers-de-ia-por-que-2026-consagra-o-modelo"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T10:24:00+00:00",
+    "id": "b770a079f42f2f9a52e4b27b44c41495119bbee5cda79ffc155e9ba03a8086ad",
+    "published_raw": null,
+    "publisher": "www.wcax.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-25T02:31:00.000Z"
+      }
+    ],
+    "title": "Hochul signs compromise bill regulating massive AI data centers through 2027",
+    "url": "https://www.wcax.com/2026/12/24/hochul-signs-compromise-bill-regulating-massive-ai-data-centers-through-2027/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T10:24:00+00:00",
+    "id": "a933e7b8b57fe505545681363f448147837dc8bcce338f92f769a1e26d35594a",
+    "published_raw": null,
+    "publisher": "www.moneycontrol.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-25T03:31:00.000Z"
+      }
+    ],
+    "title": "Masayoshi Son's $500 billion data center bet tested by unit IPO pause",
+    "url": "https://www.moneycontrol.com/news/business/masayoshi-son-s-500-billion-data-center-bet-tested-by-unit-ipo-pause-14111246.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T10:24:00+00:00",
+    "id": "e301324dc015a8ecda587a7c7515ce0db01eb417d5530bde57c7a1de3ee9a868",
+    "published_raw": null,
+    "publisher": "www.dailygazette.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-25T03:31:00.000Z"
+      }
+    ],
+    "title": "Hochul signs extension of data center moratorium through 2027",
+    "url": "https://www.dailygazette.com/leader_herald/cjfund/political/hochul-data-center-state-moratorium-2027-albany-legislation/article_1472940e-9940-4434-8bb9-02d369006c9c.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T10:24:00+00:00",
+    "id": "fd9b896b65987f3c0afb4edc5ca133a784865513c98dc87ed575bad4700634cd",
+    "published_raw": null,
+    "publisher": "www.thenews.com.pk",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-25T03:46:00.000Z"
+      }
+    ],
+    "title": "New York cracks down on data centres with stricter energy requirements",
+    "url": "https://www.thenews.com.pk/latest/1428966-new-york-cracks-down-on-data-centres-with-stricter-energy-requirements"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-25T10:24:00+00:00",
+    "id": "5fd9f03d643e9becd642eaa117c83f200360f1a6313e169be3dd77bebd1b63fc",
+    "published_raw": null,
+    "publisher": "www.wndu.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-25T04:01:00.000Z"
+      }
+    ],
+    "title": "St. Joseph County farmer feels betrayed as $13 billion data center is proposed next to her land",
+    "url": "https://www.wndu.com/2026/12/24/st-joseph-county-farmer-feels-betrayed-13-billion-data-center-is-proposed-next-her-land/"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-25T10:24:00+00:00",
+    "id": "1cb212db8863c6c863a1bbcc8392ee4c806e1e98228303d7862e32d7e1f0e099",
+    "published_raw": "Fri, 18 Dec 2026 23:54:41 GMT",
+    "publisher": "Maryland Matters",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Maryland isn’t charging data centers certain taxes. It could cost the state billions. - Maryland Matters",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOajR3VktBUllqZ2llamx4UTlaX094OE9zbjJYYWY0anZTV3BQTVhxNVI4VG5HdFpFYUM2V1NES0dYOXR3ZzVTYVdETUdjN29ETHdQbkVHX2RpR0xFaE80Mjk0Ty1oNjZSN1lhaVYwRlB5RWZMT0JCcGJUMHAxUllrYVZHcUFNa19ITUduS05fdy01NFI1YUNpVm5FWXhMZzdGOWdHUUNOQlBnVEJWNDVhajk2Sjc2OTJYMWtjOEtsbw"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-25T10:24:00+00:00",
+    "id": "2d333b014340a9361cb092b432a5fb641bbd7969a383806a102430e85bd436f8",
+    "published_raw": "Wed, 23 Dec 2026 23:31:00 GMT",
+    "publisher": "WNDU",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "$13 billion data center campus proposed in St. Joseph County - WNDU",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQX2lRUHdrT2NuVW9YYlJmektsdHVDN2ZrMWNEZGRHM291R19uSFA5V2RycTExUjBNRVFJWVVDcHBSYmJoWW1aeEQ2cWpTUW1JaktVYmpCTXN6ZjhqYlZFWDBTdjc3TFFJTVdOTkhMTXZQUlRhYThQcTdqbXY0ZkFRU2VBVXUxSG0wOUxYZ3JwR0VzRklfZTVPNzZB"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-25T10:24:00+00:00",
+    "id": "6739f06c7430d5184213681d286ee1504bf195cad05f5cdad9c1226c2765c5e0",
+    "published_raw": "Wed, 23 Dec 2026 15:44:57 GMT",
+    "publisher": "Construction Review",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Jay Data Center Project: $550M Construction Revival Faces New Maine Regulatory Requirements - Construction Review",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQnEzb3FIeVBldjctdGNmVkF5b1RwbWJ0WjE1UXl6RE8xRXI2OVo3cjBUUG92VlRyRGp2cXhyeGhPWnVBQjdTdXkwSHUtTHhLRlQyY2QtaG1jU3hVa0dSUzVwWWZ3dHNKQklPM2tpODNBemI3Z2lCZ0p5eFBvN0l1aXVfS0xEaVpHMnhmZHl0azJlZGdjQ0RMTm5KM1g3a2FyQkZwTkRzT0NjUUY4VWUtUGV0dE93Z1RSMkNMWlltQm5qWllLSnc"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-25T10:24:00+00:00",
+    "id": "555204610a99bdf181fcbe2db68b9584e3ebbdddb011fbb4fbcb2d1a46e657f1",
+    "published_raw": "Fri, 25 Dec 2026 09:18:37 GMT",
+    "publisher": "Real Investment Advice",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "AI Data Center Risk: Demand Isn’t The Problem, Financing Is. - Real Investment Advice",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZWppVTNpbUNEckpzN3NzWU15QXdrTmZsa2tERUhQeW8xQnhnMHRSWVZWN2hpN014Ukw0Rk9zMW9iRG11c2NDNTREMmdwVUwyZ2J3bHBVejBVQ3JpSVI4MEFXOXU5TmI5dHc0el9DcFRma2NiS1RfN2xISjFhamhSZU82S2I5c1MwVmh2Rzd0RWo3bmpCUllyQnBKUm9BM3J5NzFzcVFpQmg"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-25T10:24:00+00:00",
+    "id": "06ad9ce52b2697257f7ac71cac6de00288bdd4322cde81df57f8d87dd3fc8a72",
+    "published_raw": "Fri, 25 Dec 2026 04:02:49 GMT",
+    "publisher": "Investing.com",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Softbank puts AI data center IPO plans on hold amid funding questions- Bloomberg - Investing.com",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcWMweDYtQndtZWZFVHQ5OVJOcWIxaVBrYmdNUkx5MEVZUEdvcWt5eUlHdjNxcGZTS2VISHh6OFRHbk1IOVRISnFXSDhVMDAtekUxaUxvQURqb25lNnFHR1ExUGpRQkJkalZIVlQ2VzlLc01NVGg5QzFfcktmR3hoR0dvc0UtY2tKR3N0ellqV0lXQmZJSVEyNVU0UER3RlkzcDNtczVWOEFFRFZZM3FuSTBKX3F0bzhjdDhqaWZyQUV5VnFvOFVITXVnczJZRkNaVkE"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-25T10:24:00+00:00",
+    "id": "0a8853d1214220c7ab08ce9b600fce601c1d771158a48740a5daf5bc5385419c",
+    "published_raw": "Wed, 23 Dec 2026 12:00:00 GMT",
+    "publisher": "WyomingNews.com",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Debate over funding for stormwater infrastructure continues, data center developers to lease state-owned land - WyomingNews.com",
+    "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQYzZoM1RudDdKMWticnBnQVhXVHIwY3RKVHdPYXBuVWdzSE04RVFUSUt4Y2l6RWFydFRhNXgtMHNqWXdLX2wwendfYkY0a2NhUkRiYzduYzBmeVNFVHIxTEctOTZ1UzlHZ1FiS0xaMUtlaW55UGZjNXFtVFE5UkxGZnJEY2xpT1R5eERBN25VZmxwZW83N3RSVlJ6US1jbF9GSkttMEVBak1YV3kycVcxM0M0TktXSU1HU3kyNEw5ai13TXpUUWhNX0RQczB3eHg5OXpPUGdLZk1IZEVlV0ZLU19MLUE2QnlPR0JFOWJ2NGRncmRjT291cm9aN1VGTFo0UWpQLUhaa2VZS2pHdC1pZnVfNm5DVEFwT0phemgxb05Lakg3RGtlZGtCQmo"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-25T10:24:00+00:00",
+    "id": "7a3c4ae6d97c79c4fced923d5903b072659c62b2b3eec415c2b45d9f4d1d215f",
+    "published_raw": "Fri, 25 Dec 2026 04:32:00 GMT",
+    "publisher": "Dealroom",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "SoftBank's SB Energy IPO pause tests $500B Ohio data center plan - Dealroom",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWm9kQnAwZmVrM2ZxaUJqMVdlcGJnS2JuTTlvLUVjWDZPSk5wd0xqN01FTjFUb1hVUEx4SDZjamw5SWZBY1QwY3JLZ012ckNxQkt2SXRVMFBQRF9pSHQtMDktTUFUeWhuRUdJRHNzM0M4SU9GWkhNeDNscGt1dmVldnZ0OXdWSDJOZ0FrV25PT0I3Q2JGQ1BSUE56QUpmUQ"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-25T10:24:00+00:00",
+    "id": "1147c656e5d5fdab1aa3cb1c0c65379fb1cc53268e7fddb7ea33bbaa3f156bdc",
+    "published_raw": "Tue, 22 Dec 2026 13:10:49 GMT",
+    "publisher": "International Business Times",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "AI Infrastructure Debt Reaches $658 Billion as Pressure Builds - International Business Times",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8yMndIMW9pTnc5OFVIRm1vclF2WjAwLVhBM3hDVTJ1czlySS1tZjhjaHREaFVPN1hvX0c5ZTJyUU9SbWZHaUJrRW01S1d0bkpNV05PSFhtTnZYV3dKdk9MaVBZSGZtRms"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-25T10:24:00+00:00",
+    "id": "015687a8ce313c1425902eff3c6de4c085093d2f9a3cca03590632c7fe341808",
+    "published_raw": "Fri, 25 Dec 2026 10:10:27 GMT",
+    "publisher": "Investing.com Nigeria",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "AI Data Center Risk: Demand Isn’t the Problem, Financing Is - Investing.com Nigeria",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWGlSR2hGR21LaVF2LTFqVHlOWnBDT2w5Sm1GdFBHVExINE9FczQtUXZDQVhjWExLbFBHLU12a3EwTEpxQXB5bjVLZHc0ZGZEekJjemQ5ekt4a00yVmNvTklkWkdWb3NzN09fMF9wTjNwX1B4LXpMWGN0VXNXRjFVN2FFQng5R09FRFo5Ry1oMHV2RWM5bTNnSlgyODdEZw"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-25T10:24:00+00:00",
+    "id": "662980f91514aaa1bfefdde9c92d1be449790273a6ab9de16764791807c07765",
+    "published_raw": "Fri, 25 Dec 2026 04:12:21 GMT",
+    "publisher": "Certified Strategic",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Fortescue files Green Compute trademark for data centres - Certified Strategic",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN2tZNDdaakhqVEU1d2VLM0VmNTJFZlpLRW1US2dyOEZ3U3pGaXFXdExtelJxd0kxS1lCUjJscnV0bV9RTV9tM2oyVUVfcFNkV1hZN3hXakpoQWlZNEFudW1ENTFTUFdmb2JmbXJqS0ZTZU9EVUlLYWlMTUVCNUxNRG5EVEgtalBaV3VtZ2ZpTG5mT09LTVFFVw"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-25T10:24:00+00:00",
+    "id": "970b00304d13bb95189168d0b50b3735b0378bf124928ed2041516216065d1e2",
+    "published_raw": "Fri, 25 Dec 2026 10:11:44 GMT",
+    "publisher": "Reuters",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Japan residents sue GLP to halt data centre project, first suit against developer - Reuters",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdVZqdWktV094ZkZXM1Bfa3lpOFF6a25LQy05X1VHMHl2VEJDRGdOZ1NJUXB4U1hlb0NKZ2U2NjBSX1BDNlFKWXlRdkZ1eDJybk9maWFZMm9DdlRBZUNDSUpBVkZ6bTg0VjA4WTVmWTEyU3pOcm1Gdm9YUkVZV1F1cENUaDF3NzM0Q3lDOGdrWndwY0FmWnp6Vm5GTGl5QUJQT3ZRdlhRdDN1eGlGdGIzR0Q4RG1pX045eXg2R0RKMVFPaFk0N3B2Ml9R"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-25T10:24:00+00:00",
+    "id": "05c4ef5ececb95ade01b600217282429da948a5a6cd2a0ffd15c00a51f388d93",
+    "published_raw": "Tue, 22 Dec 2026 05:00:57 GMT",
+    "publisher": "ET Datacenters",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Data centre policies create financial stress for power discoms, report says - ET Datacenters",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMTdkVUw5Z1cxY3IxU2pUdDlaazRTUHJPY2tNbzN0VFBadUdCcnJwYjV5cVVMa3Q2TnhwWkVVQjRXRWtxMDM3VUdmSXlfekhQd2luUnlaaHpuOHpjLS05SUhmbEdfVnB6Z2xRcmh5NmtxOGpUcVJIMGljaERMcFZFQ3psLVVMOWNXdHN6SDlnNWJOejlBNjVvRVlsUHlrUTRDaEdYbEQzNUhFSTljUzk5cS13QkpFYkRwS1dIblkyTFFhTmlFN1FyWlh5clAyV1VKXzdtRlJ1Ti10eXYwUW51Z1FvVUdGVE10UzZQedIB8gFBVV95cUxQQkpnUWdFMnpzVXVlczRMSTcxSnlUYWI2Nl94dmNSVUpFZjd4cURDelNCaG5CWWd6VjBTRnN4UGNMRVBLWlhSNURwYzFyZEJtd2NDOU4wbXh3aktLeGVpejdhN2tzWDg2V2dsNDJvRUczR2M3ay0tN3laLWpTTU5zdENjcTJQalRxdlVEX3dnODVTQ3JiYzA1RnBrVXlMQWdmRUJSR1h1dVRnMmNyZEpTQUtKblZlNVcxcTBmRTBrQTFpUXlZdWhza0o1cmdCTHlPUXdWUkZXdlhWX3Y1NXc3OEE2LW01ZTlFV1Jja3gxWFFZUQ"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-25T10:24:00+00:00",
+    "id": "b4495faeefd0bb6de752adb8d0b576e35872dcbb9d7bd5aa3814c1b09b58239f",
+    "published_raw": "Fri, 25 Dec 2026 06:13:08 GMT",
+    "publisher": "The Malaysian Reserve",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "US chip curbs cloud Malaysia’s data centre outlook - The Malaysian Reserve",
+    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa1ZvTHlEakhxVlEtbHJkRFRzd216WDFULWVVYTBMZjBYTmVtbUlTLU1yUmtsU1MycUlHUkotSEtwemxWYVlzdktCU0VHUkdlZ1UxNzEwRXBJQzhvVzBVd29OYjU1bUw3aVZJcXZWaU9LbXNYckdBa1VyS21FU3ExdlJtLW0xVVF4SXRQaHJydU90VlUtcmNYNw"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-25T10:24:00+00:00",
+    "id": "05c61b00faba1b7d554ce6b807eb4e69762cd5e7303c8c155b08d3bf84d4f976",
+    "published_raw": "Fri, 25 Dec 2026 08:10:04 GMT",
+    "publisher": "Livemint",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "TCS, TPG step up data centre bet with fresh ₹850 crore investment - Livemint",
+    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMjV6RFZxUmVKeHlhNlNSRjJLeHFNaEFkUUQ0MUJhT0FpT2ZqSjBGOXBwdXFRZWpGNEctdEMzNHNtaVpady1IbTRvVC10Y21jaElEdDl1eWRncG84VTdMRzd5Uzc0d21sdnlBdE5IRUxLQ1BVZnJYQS1XMFh4Q3Vja1JST0xHMmF2Y3lKR0xZQTNPMzlMcExxczByd1JacjRIdXJ1ZGE1XzNuaFRsbXdfYURUaThEeldBTTVsenRBbVZmT2VaUkI1SmU1LUdVOUJkREHSAdcBQVVfeXFMT19kb0htZGdERktROXdHRkVHd0pac0pzRldTaEF2aWprbmdMSGxUaTdCMDFrQTBLbzNmd0xuWkRndTFKOFR1NEZjSmZfMWJWRnJfdjRLUHVNNzFhU1BudnJ5UzRLc2hETHg1SHZOeXExaF9ubWVySnZid2tNdjFNaTZ5c2Z5RHhyV2FJbGpkdmVWNDZIZTQ4cWZaTl9LQmI5NXUzQXluWWY5d0RPWGJacEFWRXlzc0ZzYzFWcTRhRV8yZXJZYlFnNkh6cmRfaHdGUDZ2R2FNUWM"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-25T10:24:00+00:00",
+    "id": "3eeb504f58eb31ae65e8c9f2d5dbf120bbbec7491cb3d31c882dfe2db0f42bd2",
+    "published_raw": "Fri, 25 Dec 2026 04:00:00 GMT",
+    "publisher": "Construction Week India",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "India’s data centre future: Why power, compute and sustainability will matter - Construction Week India",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONElnUmQxTUtXbWJuVHNNZGpzc2hvd2NYaE1hQjcyUGhTQ0dsLUZabFQ3dW8xMXRmVXotQWRPUUUyRzJZdWtkcnZHSjBNUVpHX2JIT3F6ZlpadnV3dmhSejhQaWZzaHRfZHJFZ0VPeVpxMUFvWHpJVVlBWU5VV2Y1UDlscWsyamtrVXl4NFc1MWhybnptd3RZSlh6WlRZQk12b0pQbkZ4aG15Xy01OU0xRFZobnhCdmlIMFg2aVV3"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-25T10:24:00+00:00",
+    "id": "f95ba727ca504fa75d1f1303552f2b04479a76fdeb389717736607383494fd09",
+    "published_raw": "Fri, 25 Dec 2026 10:13:51 GMT",
+    "publisher": "StreetInsider",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Japan residents sue GLP to halt data centre project, first suit against developer - StreetInsider",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORTZfaDVxQ3lQSU1tY212U05nVGZDczZ0ODljU1NVblQ5LWdsWnhRcVZFb1U4UV90Y2xoRkpNbldsSjZodmd0OXJTd1lCbkU3a2lJUkRrRWJEeE14bTFZVlhGV2I4R0thZGNJZmotNWgzNXVsczVoRGUyUm5OcWZvaVZpSHdIV2VTU0FZLWhaR1FkVkNSdE9Nckl1b1ZObG1MQ0s3aEJ5RHprT0R6V1B4UGRFX3hKSkxHRlVWc3FoazZFck41QS1rc3o2RUVQUHB5"
   }
 ]
