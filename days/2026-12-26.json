@@ -1,0 +1,213 @@
+[
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-26T02:57:20+00:00",
+    "id": "38a2eaa07e2c21a7861a7b1ff926e5cb0bd33b6e4318adaf163cc6545388bc60",
+    "published_raw": null,
+    "publisher": "www.texarkanagazette.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-25T23:46:00.000Z"
+      }
+    ],
+    "title": "How many data centers will actually be built in Texas? Grid officials are still trying to find out.",
+    "url": "https://www.texarkanagazette.com/news/2026/dec/25/how-many-data-centers-will-actually-be-built-in/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-26T02:57:20+00:00",
+    "id": "64582e4da7889fdde696daaf8a432efc303ccea2a24a9084967c848d884df2bc",
+    "published_raw": null,
+    "publisher": "www.gloucesteradvocate.com.au",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-26T00:16:00.000Z"
+      }
+    ],
+    "title": "AirTrunk is pressing ahead with its proposed $3.7 billion Kurri Kurri data centre | Gloucester Advocate",
+    "url": "https://www.gloucesteradvocate.com.au/story/9412681/airtrunk-is-pressing-ahead-with-its-proposed-37-billion-kurri-kurri-data-centre/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-26T02:57:20+00:00",
+    "id": "5a509ea60aa698c29e3db8ce489a302446db552c4579407fb055d6a727e0c182",
+    "published_raw": null,
+    "publisher": "www.dailyitem.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "da",
+        "seendate": "2026-12-26T00:16:00.000Z"
+      }
+    ],
+    "title": "Made a difference: Burleigh's data center fight went from grassroots to a movement",
+    "url": "https://www.dailyitem.com/news/made-a-difference-burleighs-data-center-fight-went-from-grassroots-to-a-movement/article_d613238f-ae3e-4b95-908a-d9191df8767c.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-26T02:57:20+00:00",
+    "id": "4539a5c893dba7d0ea3db91f78145c0e19eb21def60b8baed553ff4e915a0694",
+    "published_raw": null,
+    "publisher": "www.zerohedge.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-26T01:16:00.000Z"
+      }
+    ],
+    "title": "World's Largest Data Center In Limbo As SoftBank Halts SB Energy IPO Indefinitely",
+    "url": "https://www.zerohedge.com/technology/worlds-largest-data-center-limbo-softbank-halts-sb-energy-ipo-indefinitely"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-26T02:57:20+00:00",
+    "id": "7494c4c915515fd8dff58a17cdeed98660f89dd0a9dc56e41adf2e96175e7799",
+    "published_raw": null,
+    "publisher": "www.dungogchronicle.com.au",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-26T02:01:00.000Z"
+      }
+    ],
+    "title": "AirTrunk is pressing ahead with its proposed $3.7 billion Kurri Kurri data centre | Dungog Chronicle",
+    "url": "https://www.dungogchronicle.com.au/story/9412681/airtrunk-is-pressing-ahead-with-its-proposed-37-billion-kurri-kurri-data-centre/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-26T02:57:20+00:00",
+    "id": "bd59c7574749f9274701dc4275178bfa6f1f3a74ff9cf5123a31512896649a8f",
+    "published_raw": null,
+    "publisher": "www.journalgazette.net",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-26T02:01:00.000Z"
+      }
+    ],
+    "title": "Ohio regulators OK two new data center tariffs",
+    "url": "https://www.journalgazette.net/local/ohio/ohio-regulators-ok-two-new-data-center-tariffs/article_8ca6c52d-60c7-4263-854b-c678f4c7880d.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-26T02:57:20+00:00",
+    "id": "805286817d61b3fb69f1adad520da15499b6a29d2719b31e823b64b82c65c884",
+    "published_raw": null,
+    "publisher": "www.northwestgeorgianews.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "un",
+        "seendate": "2026-12-26T02:16:00.000Z"
+      }
+    ],
+    "title": "Data center battles teeing up; Hufstetler to revive protection bills in Ga General Assembly session",
+    "url": "https://www.northwestgeorgianews.com/rome/news/data-center-battles-teeing-up-hufstetler-to-revive-protection-bills-in-ga-general-assembly-session/article_7302c9fa-49d7-4be4-99c3-b03821ba26c9.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-26T02:57:20+00:00",
+    "id": "ca7273b40579d504445927345f0e0e49a4fab5f6ac0fb8073fd51aefd15e7ab6",
+    "published_raw": null,
+    "publisher": "www.andhrajyothy.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "te",
+        "seendate": "2026-12-26T02:31:00.000Z"
+      }
+    ],
+    "title": "డేటా సెంటర్లకు 'డీమ్డ్‌ టు బీ లైసెన్స్‌'! | Telangana Plans Deemed Licence SEZ Status Data Centres Open Market Power Purchase",
+    "url": "https://www.andhrajyothy.com/2026/telangana/hyderabad/telangana-plans-deemed-licence-sez-status-data-centres-open-market-power-purchase-1589388.html"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-26T02:57:20+00:00",
+    "id": "947677df92c6e10bcbcf4322086210078d6f15295c86079056289717d0030f1b",
+    "published_raw": "Sat, 26 Dec 2026 00:01:13 GMT",
+    "publisher": "NPR",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Crashes on a Louisiana road have grown by 3,000% since Meta data center construction - NPR",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQnBHTy1ldjNVcjZIVkRZMUdWVjVQY2VuaF9Mc3RXMFpIUTEtQkNNQVVlZHhCdUpFLXhLM25McjZmeG5OVVdIaXVId3FTdGNHWDBJcGh3Um1OZjFSSzVQMERIM2JiS0xZNmFENUllalhPb1VPVEF6amlnbjJlVFc0WmJVaGpGS0NiN3duc0xneHd3TVNfTDlzTUpCM2VnOUdkc3N5WUFEc2d3bFdVWF8ydkQ3bDVXbmpzNG5sc0I1ZzV1SzlPS3Bz"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-26T02:57:20+00:00",
+    "id": "3208c3ccf64437b841aa6d109cd73ccdc0b06de2ca242cb1cdd103a23e8b0bac",
+    "published_raw": "Mon, 21 Dec 2026 14:39:54 GMT",
+    "publisher": "NPR Illinois",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Illinois’ POWER Act stalls again. What’s next for data center regulations? - NPR Illinois",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxObnlyeV9xQ2NQZDhpOUhhXzRtT1lzZlJ3WTNFbDNTT3NvTUxGcllSVWZPYUhFMG11aDc3N0J1MFpjbFdPMUpZTHFOaVpkTWU3a3BTelloRG83YXdrdnZvd0s3RVFiaElyNEZlNHpJUjFkU2ZGOGNOaFcwc0RRSzh5eWdzc3h6NW1FUjVCSUo1YjV5bTFTbzVZRlFkUmhQbVQyYUtySGVTU1Jzc0kxOUJ2WnV5VGx1TVJqLTBiNnNHT1RMZDd1M3pLYg"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-26T02:57:20+00:00",
+    "id": "157c73b309da6ce987ead29e392b0dfec146027e361c61ba8115c16f7174adbd",
+    "published_raw": "Sat, 26 Dec 2026 01:12:41 GMT",
+    "publisher": "Chron",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "1,300-acre data center project eyes town outside Houston - Chron",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNczZpazVFZUhhSEgtSGV0cnpUZkhPLW5iZGNZR05qRFVocEx4NDYxTnpGcFIwTkRJeHU3QlRlVFZaOERIN2U5TTljZ2UtRlV3MVJSTmxxdXh5b3lxeDdXbVRBVlpNblpvdkdsaDBvRVFGakk4am5iRkdwVnZyTnA3OGRlVGdpUjRBc2lDOTd3"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-26T02:57:20+00:00",
+    "id": "65e24665b63b394f550c41b436fc0cee7d67e239e8312f2aff58d0da707a503e",
+    "published_raw": "Wed, 23 Dec 2026 12:21:59 GMT",
+    "publisher": "Data Center Dynamics",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "eBay plans 24.9MW data center in Carson City, Nevada - Data Center Dynamics",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZ2ROT3hRbHBzd2dOcnJiQTR4Tng4dVJKdGJyWlN1VEVhODNhTmdHeDJTbWg2Z2doOGNlank3NERJX29vYmg3YnRfZmY2ZjJGX190Tm5zZFhTNF9BYmtTWVdmZkFZRnBWa29ZTmZOTG5HQUxHRUNqMERIdGZTOGRnVnE5MW9udVlSYjNuNTRUMkp2QkUyb3VLbGhR"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-26T02:57:20+00:00",
+    "id": "d3e72a2b5b9935551f53dc0dc404221d3cf91c4f28e799ca6aaeea1e21e18aaf",
+    "published_raw": "Sat, 19 Dec 2026 06:40:37 GMT",
+    "publisher": "KSAT",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Neighbors challenge air permit for power facility serving Guadalupe County data center - KSAT",
+    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZlk3Unc3SXpwV3VtZnl6c0lkcm85MnAtWEE3V09JTXFUUWFzblg2YmduakRiQklXWF9RNFJRM1hCeGFXdENWa3VUT2tYVDE5OGV6a0VyVU04eHZSUlFqWF9pby1sVFJCNF9iSEdaaWl5QWI1ZWF5OTlRbWlNMWoydjFmVVRhY1hQOFJTYzF4ZjdYdm1fa2R1SzN1b3pXZ3ZxOGR6VkE5djVleGhsMEtUV2VHRmlWSk95SG5jOWdBRHdaOUFZLXZoOTMxTnU"
+  }
+]

@@ -17,7 +17,8 @@
     "2026-12-22": 477,
     "2026-12-23": 378,
     "2026-12-24": 402,
-    "2026-12-25": 157
+    "2026-12-25": 157,
+    "2026-12-26": 13
   },
   "feeds": {
     "canary-media": {
@@ -43,41 +44,41 @@
     },
     "gdelt-headlines": {
       "coverage": "available",
-      "documents": 46602,
-      "downloaded_bytes": 6649577,
+      "documents": 26293,
+      "downloaded_bytes": 3538376,
       "entries": 14,
       "expired_retry_minutes": 0,
       "kind": "gdelt-headlines",
       "matched": 14,
-      "new": 10,
-      "next_minute": "2026-12-25T22:34:00+00:00",
+      "new": 8,
+      "next_minute": "2026-12-26T02:42:00+00:00",
       "ok": true,
       "outcomes": {
-        "published": 33,
-        "unpublished": 274
+        "published": 23,
+        "unpublished": 225
       },
-      "requested": 307,
+      "requested": 248,
       "retry_minutes": []
     },
     "google-campus": {
       "entries": 100,
       "kind": "rss",
       "matched": 100,
-      "new": 5,
+      "new": 4,
       "ok": true
     },
     "google-financing": {
       "entries": 100,
       "kind": "rss",
       "matched": 100,
-      "new": 9,
+      "new": 1,
       "ok": true
     },
     "google-global": {
       "entries": 100,
       "kind": "rss",
       "matched": 100,
-      "new": 3,
+      "new": 0,
       "ok": true
     },
     "utility-dive": {
@@ -88,6 +89,6 @@
       "ok": true
     }
   },
-  "last_run": "2026-12-25T22:49:54+00:00",
+  "last_run": "2026-12-26T02:57:20+00:00",
   "schema": 1
 }
