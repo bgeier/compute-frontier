@@ -77,14 +77,16 @@
           "kind": "onsite_gas",
           "stage": "operating",
           "evidence": "confirmed",
-          "note": "A dedicated gas plant across the state line in Southaven, Mississippi (MZX Tech, an xAI and now SpaceX subsidiary). It has run temporary turbines without a permit under a temporary-mobile exemption since August 2025 (27 by March 2026). Mississippi's permit board approved 41 permanent turbines on 10 March 2026 and upheld that permit in November 2026.",
+          "note": "A dedicated gas plant across the state line in Southaven, Mississippi (MZX Tech, an xAI and now SpaceX subsidiary). It has run temporary turbines without a permit under a temporary-mobile exemption since August 2025 (27 by March 2026). Mississippi's permit board approved 41 permanent turbines on 10 March 2026 and upheld that permit in November 2026. In a 6 November 2026 email to the state, obtained by Earthjustice and reported by DeSmog, the operator said one turbine had intermittently exceeded its NOx limits from 31 October to 5 November, at nearly five times the permitted level for several hours on 4 November, from a potential malfunction it hadn't yet fixed. The email itself hasn't been read; MDEQ wouldn't comment on enforcement.",
           "sources": [
             {"title": "Mississippi Today: xAI permit approved in Southaven (2026-03-10)", "url": "https://mississippitoday.org/2026/03/10/xai-permit-approved-southaven/"},
-            {"title": "Mississippi Free Press: Mississippi regulators uphold permit authorizing permanent turbines at SpaceX Southaven plant (2026-11)", "url": "https://www.mississippifreepress.org/mississippi-regulators-uphold-permit-authorizing-permanent-turbines-at-spacex-southaven-plant/"}
+            {"title": "Mississippi Free Press: Mississippi regulators uphold permit authorizing permanent turbines at SpaceX Southaven plant (2026-11)", "url": "https://www.mississippifreepress.org/mississippi-regulators-uphold-permit-authorizing-permanent-turbines-at-spacex-southaven-plant/"},
+            {"title": "DeSmog: Elon Musk's SpaceXSI discloses 'ongoing' air pollution violations at its gas-fired Colossus 2 data center (2026-12-14)", "url": "https://www.desmog.com/2026/12/14/elon-musk-spacexsi-air-pollution-violations-colossus2-ai-data-center/"},
+            {"title": "DeSoto County News: SpaceXSI reports Southaven turbine broke NOx permit limit (2026-12-22)", "url": "https://desotocountynews.com/mississippi-news/spacexsi-southaven-turbine-nox-permit"}
           ]
         }
       ],
-      "as_of": "2026-12-24"
+      "as_of": "2026-12-26"
     },
     "epoch:openai-stargate-abilene": {
       "parts": [
