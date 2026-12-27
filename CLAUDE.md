@@ -15,7 +15,13 @@ Remote: `origin` is bgeier/compute-atlas.
 - UI: http://localhost:3020/atlas (`/` redirects there). Engine: http://localhost:8098/docs.
 - Engine health: `curl -s localhost:8098/health`; atlas sources: `curl -s localhost:8098/datacenters/status`
 - Static export: `uv run python -m engine.export --out <dir>`; checks and change log: `python -m engine.checks`, `python -m engine.changes` (see `.github/workflows/refresh.yml`)
-- Python deps: `uv sync` (inside the container). There are no tests in this repo.
+- Python deps: `uv sync` (inside the container).
+- Checks (what `.github/workflows/pr-checks.yml` runs on every PR): `python3 -m unittest discover -s .agents/skills/frontier-research/scripts -p 'test_*.py'`, `python3 .agents/skills/frontier-research/scripts/validate_updates.py`, `uv run python -c "import engine.server"`, and `cd site && npm run build`.
+
+## How we work
+
+- Before proposing a PR, run the review loop in `.claude/skills/pr-review/SKILL.md`, with the read-only reviewer in `.claude/agents/code-reviewer.md`. This includes the Sunday news review's research PRs.
+- The `QA gate` check must pass. Never skip, weaken or delete a check to get a pass.
 
 ## Layout
 
