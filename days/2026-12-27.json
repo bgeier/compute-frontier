@@ -1295,5 +1295,553 @@
     ],
     "title": "India’s AI data centre boom hits a crossroads as officials urge states to weigh costs - The Straits Times",
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRWhiWmlCQlBhenFCX0cxZ214dnE3UGJBangxOUt4NnRCVTNMRDF1OTVXZnZjQ0xnbmwtMjlQU3B3dWtPZUtfdTlDQnpsVk9vdjRqVTFDcXRFVFp2RU84Z1NhS1pDX19FSnhxRHRUM01nVUxraE0xWEJqdENXdVhxX3pnZlQwUVlqSmRfdFo0MnJ1ZE5IemJnMlRhdWp3eFNfYUFhekE0STI1NVRnanhjb29iZEZrNGlvZC0zMjEtV2s1XzdIcVBWTA"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-27T19:42:16+00:00",
+    "id": "526dfec0f0e0c1b273379ee4a5e90dfd2fc305ac97e28a1fa6540592f7e91864",
+    "published_raw": null,
+    "publisher": "mtstandard.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "da",
+        "seendate": "2026-12-27T14:16:00.000Z"
+      }
+    ],
+    "title": "Data centers loomed over Butte all year",
+    "url": "https://mtstandard.com/news/local/government-politics/article_2708892f-8325-4624-ae20-a0cc39c69fcf.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-27T19:42:16+00:00",
+    "id": "a417e1a4402379430b28be77de645adcecf6301d5b6880e65d79985f2e54b4ac",
+    "published_raw": null,
+    "publisher": "www.inewsgr.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "el",
+        "seendate": "2026-12-27T14:16:00.000Z"
+      }
+    ],
+    "title": "Κατέρρευσε χαλύβδινος σκελετός στο data center της Nscale για την Anthropic",
+    "url": "https://www.inewsgr.com/500/katerrefse-chalyvdinos-skeletos-sto-data-center-tis-Nscale-gia-tin-Anthropic.htm"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-27T19:42:16+00:00",
+    "id": "9c8c0b311dec12487ca94acf4a96f1e8ed4736d17b4efee03d9179a6c9c5be44",
+    "published_raw": null,
+    "publisher": "www.pcmag.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-27T14:31:00.000Z"
+      }
+    ],
+    "title": "New York State: Data Centers Need to Pay Their Own Way",
+    "url": "https://www.pcmag.com/news/new-york-state-data-centers-need-to-pay-their-own-way"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-27T19:42:16+00:00",
+    "id": "515c2cd913112563d6902af9bb920aa3278d5fd74b0ac7a9e6a2e361f00ba427",
+    "published_raw": null,
+    "publisher": "www.ibtimes.co.uk",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-27T14:31:00.000Z"
+      }
+    ],
+    "title": "Elon Musk's $50B SpaceX Data Centre Faces Four Appeals After Proposing Expansion to 1,351 Acres",
+    "url": "https://www.ibtimes.co.uk/elon-musks-50b-spacex-data-centre-faces-four-appeals-after-proposing-expansion-1351-acres-1841102"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-27T19:42:16+00:00",
+    "id": "f3ccebe552168f4cef9353f41427ee4b1503d93ff815a27cc5cb3311466ae1df",
+    "published_raw": null,
+    "publisher": "www.xataka.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "es",
+        "seendate": "2026-12-27T14:31:00.000Z"
+      }
+    ],
+    "title": "Los centros de datos ya consumen muchísima energía. La IA  provocará que esa cifra se triplique en 2030",
+    "url": "https://www.xataka.com/robotica-e-ia/ia-tiene-sed-insaciable-energia-2030-consumira-como-india-afirman-arm"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-27T19:42:16+00:00",
+    "id": "f66b31159e27f2d6c91d7a4820a4aea356e930ebea624b0305aabad35a1991e0",
+    "published_raw": null,
+    "publisher": "www.xataka.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "es",
+        "seendate": "2026-12-27T14:31:00.000Z"
+      }
+    ],
+    "title": "Ya sabemos cuánta agua consume Amazon en sus centros de datos. Tenemos buenas y malas noticias",
+    "url": "https://www.xataka.com/robotica-e-ia/peaje-oculto-ia-amazon-gasta-monton-agua-sus-servidores-bastante-eficiente-que-sus-rivales"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-27T19:42:16+00:00",
+    "id": "9427c6f05a5c05bb39fd79161ee40c5b7dd070b103e975e36a73bc4a84d94d7a",
+    "published_raw": null,
+    "publisher": "www.repubblica.it",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "it",
+        "seendate": "2026-12-27T14:46:00.000Z"
+      }
+    ],
+    "title": "Data center, la corsa europea all'IA rischia di costare 73 miliardi di euro",
+    "url": "https://www.repubblica.it/tecnologia/2026/12/04/news/data_center_europa_ia_costo-425771679/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-27T19:42:16+00:00",
+    "id": "ac06b958fd20a29a0b8ed3b9c036819dc731c929f5c19def73604783f1937b6e",
+    "published_raw": null,
+    "publisher": "www.krgv.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-27T15:01:00.000Z"
+      }
+    ],
+    "title": "How many data centers will actually be built in Texas? Grid officials are still trying to find out.",
+    "url": "https://www.krgv.com/news/how-many-data-centers-will-actually-be-built-in-texas-grid-officials-are-still-trying-to-find-out-/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-27T19:42:16+00:00",
+    "id": "e987656e07034e8b85261e0646855ad10c4356ffc9469ac8de2e66caf47d3dff",
+    "published_raw": null,
+    "publisher": "www.ibtimes.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-27T15:01:00.000Z"
+      }
+    ],
+    "title": "As Data Center Backlash Grows, OpenAI And Anthropic Are Offering Community Managers Large Salaries to Assuage Concerns",
+    "url": "https://www.ibtimes.com/anthropic-openai-data-center-community-engagement-jobs-3811311"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-27T19:42:16+00:00",
+    "id": "81182f09a41704bdcd1152ec67834c6257452950e3cf2206e2ad3b2cd913f8b9",
+    "published_raw": null,
+    "publisher": "www.aol.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-27T15:31:00.000Z"
+      }
+    ],
+    "title": "AMD's Data Center Opportunity Could Be Bigger Than Its CPU Business",
+    "url": "https://www.aol.com/articles/amd-data-center-opportunity-could-150437000.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-27T19:42:16+00:00",
+    "id": "38094004f9e9c6f82c886ab078649bc910a64a889b8fdb1a11cffefdb1157d11",
+    "published_raw": null,
+    "publisher": "timesofindia.indiatimes.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-27T15:46:00.000Z"
+      }
+    ],
+    "title": "Developers across four states, Texas, Ohio, Alabama and Georgia, are racing for datacentre permits and tax breaks before Democratic politicians can tighten the rules in January",
+    "url": "https://timesofindia.indiatimes.com/technology/tech-news/developers-across-four-states-texas-ohio-alabama-and-georgia-are-racing-for-datacentre-permits-and-tax-breaks-before-democratic-politicians-can-tighten-the-rules-in-january/articleshow/137084074.cms"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-27T19:42:16+00:00",
+    "id": "6bed8cb40b8dd94320a14a82461256416b40e8811c031b4320b3bb60dd18835f",
+    "published_raw": null,
+    "publisher": "www.achrnews.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-27T15:46:00.000Z"
+      }
+    ],
+    "title": "Could Data Centers Could Make HVACR's Labor Shortage Even Worse?",
+    "url": "https://www.achrnews.com/articles/167166-could-data-centers-could-make-hvacrs-labor-shortage-even-worse"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-27T19:42:16+00:00",
+    "id": "47916f26ec0f124d13c8decd236a7f30d1496940669d5273b3afaa3fb2919fd0",
+    "published_raw": null,
+    "publisher": "www.wsbtv.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-27T16:46:00.000Z"
+      }
+    ],
+    "title": "Holly Springs approves small data center project - WSB-TV Channel 2",
+    "url": "https://www.wsbtv.com/news/local/holly-springs-city-council-approves-small-scale-data-center-storage-site/UUVLUO6UW5CS7CE5IATIHK2FDE/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-27T19:42:16+00:00",
+    "id": "58981800ed13737fe673371f8e21a4c0b2707b9cf0d16925e1ab86669c69a90b",
+    "published_raw": null,
+    "publisher": "kdhnews.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-27T16:46:00.000Z"
+      }
+    ],
+    "title": "Army advances potential power plant, data center development on 203 acres at Fort Hood",
+    "url": "https://kdhnews.com/business/army-advances-potential-power-plant-data-center-development-on-203-acres-at-fort-hood/article_fa9ae0e2-ab7b-40d7-bd86-d384ba8d48c8.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-27T19:42:16+00:00",
+    "id": "a5534e18c058936af98d52f0a0d313dcaf176cda229c1794ac54fef3ba9e25b4",
+    "published_raw": null,
+    "publisher": "www.naturalnews.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-27T17:02:00.000Z"
+      }
+    ],
+    "title": "Commerce Department Finalizes Rule to Bar Chinese Firms From U.S. Data Center Compute, Sending Ripples Through GPU Rental Market   – NaturalNews.com",
+    "url": "https://www.naturalnews.com/2026-12-27-bar-chinese-firms-us-data-center-compute.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-27T19:42:16+00:00",
+    "id": "d43464062458b66c03b42e8515d9ce5c1a88c82463a3d2ba2810d62bf959df63",
+    "published_raw": null,
+    "publisher": "www.tdtnews.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "da",
+        "seendate": "2026-12-27T17:16:00.000Z"
+      }
+    ],
+    "title": "Army advances potential power plant, data center development on 203 acres at Fort Hood",
+    "url": "https://www.tdtnews.com/news/region/article_4f65a523-0478-5e5d-ac6f-6c230d56ef4b.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-27T19:42:16+00:00",
+    "id": "a193544c2a4fd2e4c81bdd2839d82768e714876c7332aa2b8b8986067025aa40",
+    "published_raw": null,
+    "publisher": "atholdailynews.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-27T17:46:00.000Z"
+      }
+    ],
+    "title": "Grid operators, UMass researchers eye ways to cope with data centers' power demands",
+    "url": "https://atholdailynews.com/2026/12/27/grid-operators-umass-researchers-eye-ways-to-cope-with-data-centers-power-demands/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-27T19:42:16+00:00",
+    "id": "5f38c19e37476ba75af462e14f1b6365e74d2ff84f4d539587115ff4a86fb7c7",
+    "published_raw": null,
+    "publisher": "www.dn.se",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "sv",
+        "seendate": "2026-12-27T17:46:00.000Z"
+      }
+    ],
+    "title": "Karta: Här är platserna i Sverige där datacenter är på gång",
+    "url": "https://www.dn.se/sverige/se-kartan-har-byggs-nya-datacenter-i-sverige/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-27T19:42:16+00:00",
+    "id": "70400d4f643f7cd941c2cf7ae3e9d15244dbfbd8e626d249528a8de8384e3c8d",
+    "published_raw": null,
+    "publisher": "www.xataka.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "es",
+        "seendate": "2026-12-27T18:16:00.000Z"
+      }
+    ],
+    "title": "Rusia cree haber encontrado un buen sitio para sus centros de datos: las minas de carbón del Ártico",
+    "url": "https://www.xataka.com/ingenieria-y-megaconstrucciones/rusia-cree-haber-encontrado-buen-sitio-para-sus-centros-datos-minas-carbon-artico"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-27T19:42:16+00:00",
+    "id": "c0b02934e9ef5bb58b6440d5b3617178c338d14eb7299af81ead1bf3a51fe4c8",
+    "published_raw": "Sun, 27 Dec 2026 07:00:00 GMT",
+    "publisher": "TelegraphHerald.com",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Data center debates, major construction projects among top tri-state business stories of 2026 - TelegraphHerald.com",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSFMtODhSc0p6Nk1MZTZ2N3VQTUh5bE9VZ280dWFDRmRVY09EXzJrMWdFRndSNXpER05iOWlaRWNFTndGN2s2VXFmei13cUl3M21CbW9NSm9XdWdYMlNhcFVGbEdXVkh5TU5nbFZxM2NLUWtQTjdxZ1kxMTFhMzU5R1lDMEdhbDltYmw0VEd3SmdTTHNkdmg5bDVIcw"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-27T19:42:16+00:00",
+    "id": "9b6c360a11d6dc45e0d9fbe8e96856a5b13fbd723a16882a6995a85f457dceca",
+    "published_raw": "Sun, 27 Dec 2026 18:47:28 GMT",
+    "publisher": "Dallas News",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Texas lawmakers target data center tax breaks, water use and growth - Dallas News",
+    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSEloUThkaFhUMGROS1dlV0RNVUc1cGFYRnRrcmpRX0NJQ0hLM2RhY2FwMy1hc0hOZFZKcFlicnItSDhMRC1lZU40U3U0VXhSalpPMmlLeEpOcS00d290MmRvTEpxZXBVaUszNEY4eEFkbjFkemtwWHhRTDZabk1HZUNNOXhjc29mTnFVZ0VfMTFKTjJULW9wYjlHR01wWU92NUk0T2puM3RNcUk"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-27T19:42:16+00:00",
+    "id": "e2fea2c908dd43b6f9f577a3b89ac8566ac94d315cf92c68c6d365af8946f019",
+    "published_raw": "Wed, 23 Dec 2026 00:18:05 GMT",
+    "publisher": "Green Bay Press-Gazette",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "AMSYS Acquires a Data Center; Secures Power, Land, and a Hardened Campus to Build AI Capacity North of Houston - Green Bay Press-Gazette",
+    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPaXJkUVBkR1hsYldEWDlKOGVIQ0xTU0I3N3VwNnNtVWdEVmljeWNLV2l6d3M3dWpZeTlHVnVVcEpDejdTdnpFR0VEQXozQlN6eGtWTG9IVVMwcXZfcWp0ZlBocWJzZ0p3LTltZV9fTXJsYTE0b052NlBKVHMyOXZBQVBZdkZzeWM5RWJlVS1Rb1VWMEhoYVRTZjhNVlpCQ1A2azFIbDE1NEZzLTdWZWJXTHJkS1hpeTBYWF9rbF9DY1VtcmNuaVh3V1k2cmY5Um4weVhSbUhnUE9WU0dDdEJtbmpCZjdrcVYwWi1hTE9yTXNESFE5ckhIalgxanI5M1VNMlE"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-27T19:42:16+00:00",
+    "id": "2c4b157afb6fc7a34564da112d1839deb2dc9e119f2b4acc2cbf8ae94d94c1f6",
+    "published_raw": "Thu, 24 Dec 2026 09:29:20 GMT",
+    "publisher": "Data Center Dynamics",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "PJM's capacity shortfall more than doubles to 16.3GW amid surging data center demand - Data Center Dynamics",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNakZYVjllTnRCRkZsSVJPOGd5bFZkblVuT0t6SGhucHY1S2g3cUhFR21NY0MxU0YxOGVPU0FHelVtaDdUMG1HdVF0MHpHMDhJRkRyTW5uVllYUFB6MGJ2U1Fna3BvdkJ3TlRLNS16SUNDZ1dodXQ4Zlg1SlZJWlVMTzhadnFzQ01NeEFKQl90MlMtcmJ5a1VReGdSbzRhNFYzNTlvM0VjOGktcGJhbTZ6Q243Z3N5RWd3UjJ5OVRHSzRpWDNC"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-27T19:42:16+00:00",
+    "id": "c4612e9f424b894e758d7d7944b512b51e8b1be23ce1dd4f88a904d7ed4b5d9c",
+    "published_raw": "Thu, 24 Dec 2026 17:41:00 GMT",
+    "publisher": "Willamette Week",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Voters Picked Candidates Who Pledged to Change the State’s Relationship With Data Centers - Willamette Week",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZ2h5VFNHZFhJRWRzb1Y2QkFnWk8yQS1ETWFkbGFYNnE1MXVWSDFQUk1adGoyLTVGU2RkWGFwRVZDUFo5bmNWcEhNY2Z5YXF5M0pvSGVKT2NWdllTcWtuVm5LcE1yb2Z4cmJHVWZLQkw4VVkwYS0xS2VhWjJSR0N1ejA4RnktcENPTHl2SXNUZ21aUzJ1V3lXa19FSEw2RUFPYndwUU5GRWl5Qm1ZT2g0RkZubm9XYU5XNWRVSW5zdWZPU2hnZlE"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-27T19:42:16+00:00",
+    "id": "b3c0eb9f70f2b421453f226feeaffa97cf057f3e959bc8ec31a0a410181a061a",
+    "published_raw": "Mon, 21 Dec 2026 14:51:00 GMT",
+    "publisher": "AL.com",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Trump says Alabama among best states to build data centers: ‘They have everything going’ - AL.com",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObFBqUmhqMG9QUW5hWlhYVHJpUmhDZVJIT1BlSTl0ZERlLW1KeW9UYTNYTENVeVVRd2VST2EzRDFOWnkzcXdhQVFVOThMalFvZm1ZbzNfbnBLZlhGMGtTbkQ1REZTRVJPbWFEQk5qSGUzNkFOdUxCcjlqTVFfcFJBcWxpTDhSNDhaN2xib0tyNmRtS2JRYjFub0JyWnNiMUFQNnNoTWJZRGg1enFXb0JubVNEMUxWTUFnaFdYVWVvZ9IB0wFBVV95cUxPeG00dFFWeG9mOUxXdDVpWjFHQ3ROekgzVXFPWGxuM3NsU2V1SDRCbjFwd1l2cFVPcjJsRWgwS25EOERTeFJRR0tFeVRhRENVNkFJT09BSGpVSlRiVU5NTmE1TFJOWXpRdkVycFczS21EM1RJMDctaURlYkhFaTBHLXE0c0RiMFdsRlgzOTUybXBrTkQ5dVhCUktTVTBzdEsyaEtNbnl5WTVkZjZFQ2lFSmRlRXAzZ3hENzZKSTZnMmJaVXhRUzl1RzBpQ1RuTE5kbHpz"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-27T19:42:16+00:00",
+    "id": "40282f56098d25dd89e96bf146319d1b404bc537acd4c4846c3106304991afb5",
+    "published_raw": "Sun, 27 Dec 2026 09:15:00 GMT",
+    "publisher": "Northwest Arkansas Democrat-Gazette",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Data centers go ahead in Texas despite election - Northwest Arkansas Democrat-Gazette",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOU1BaRUZFVVd2bzNYd1QwYUV3d0ZRYWxiX1BFeHlLUGQtcllxaXBZbDJhWG9pc3Z0WXdnNUp1ZXFXTzJkODZsMFl1cDB2bmlUOUFaMXJnbWRONUlKb3dJTGtiTnZEenYtTDBySjNhNmo0NGlMOGpGczlhanBROHo2SmtXYmhxOGx5blNjSW5Oc3hLcnI3UVE"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-27T19:42:16+00:00",
+    "id": "9da7c5a58fab95e6bc62874708fe1de2ab862f18ea411eb2996c30b038f8ce49",
+    "published_raw": "Sun, 27 Dec 2026 18:20:42 GMT",
+    "publisher": "Oklahoma Energy Today",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "McAlester data center developer seeks DEQ permit - Oklahoma Energy Today",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQm0ycXlaYjNMT2tTQlIyY0pUZW5QcGRSaDVFT19pSFNITkVkOXdOdVB6dTVRbWFuUEVoajFFbFI1dFJ4N0d2UVVweDItY3gtbl9FUXJXTEJ4dDk1aEZKdUUxMHh0YXdUdWZnMVg2aWZ0Y2tFOFU2U1NTU3QzTThvalpXQlROOTB4TGc0"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-27T19:42:16+00:00",
+    "id": "93ea9716a406945ba4fc2de676e4251676dd808b1b19a2c0f696f3f011aeb989",
+    "published_raw": "Wed, 23 Dec 2026 06:00:27 GMT",
+    "publisher": "TOKENPOST",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "US chip export curbs could pressure China sales and earnings guidance - TOKENPOST",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBqT1g5LU9BS2NPNmNJdUlGaWU1ZzJZUGJJSmt4VnJLTXpGOUpITlBqcldXdi1EN0gtNUJkdzRybXl6UUtiZDVNTU15WEpSLTBhX3FicEJqUnU"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2026-12-27T19:42:16+00:00",
+    "id": "4327c9dc78dff7e59c546268c8d62afcb2973d5d418af42b94e37c16f1d3ded8",
+    "published_raw": "Fri, 25 Dec 2026 05:45:28 GMT",
+    "publisher": "VOCO News",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "SoftBank Pauses SB Energy IPO, Raising Red Flags for $500 Billion AI Data Center Funding - VOCO News",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE44dzNsQzIxVGlmYlZlR0EtY01tNGdsR09BN3ZwMlR5Ukp0Y0tTUnVOSl9pYXJrR3ZaSllzcHVFUnRlN1RUQUJqV3E2TUpJcGdzakJOTGJDRkZodkU4ZzZyYWdPeWI3VS10RmlRaEh3czg4bjlJWjNQczRNVQ"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-27T19:42:16+00:00",
+    "id": "5be77cef3a965f1b882b83f568beed3e386d98c5ac8fa8f8a3b2e70414c4c2cd",
+    "published_raw": "Sun, 27 Dec 2026 17:00:00 GMT",
+    "publisher": "Reading Chronicle",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Data centre plans near Reading raise fears over electricity and water use - Reading Chronicle",
+    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVzJSY05JVEZlLU5tRHlkb3hFYmtvd3lRQUo1NGlkOVVrRXZ3V0dZaGs3Ry1pdTQ1QlM5QngwVk5ueWVuc3BRNnpiWVVoOXh5azB1TWlleFVDSDh2TkpWR3dwSFctZ1F0M01yTjB6U1NQZ2dmVkdvY04zcHktc0VuNjAyRVhPYzlQZi1mNDRuVjNKRXpyb1h6bTFvMEd2VlUwQ0dwc0ZFNA"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-27T19:42:16+00:00",
+    "id": "6ea0cbc7adee7a0c13e1aa14cf6786f1098affee5ded26147fbd745254748e1a",
+    "published_raw": "Mon, 21 Dec 2026 15:06:26 GMT",
+    "publisher": "Yahoo Finance",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Montenegro plans €2.4bn AI data centre investment - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRy1zWnZxLWdVXy1HVTlqU29KVEI1eDF6NE1razhwWEtDdHZFNDV5TnExOTRRd1NhQk5qb0NHX0xQaldTdDkxX2czYlJBTGhmaWhNLXctY2VyYXBJdmtjZVhWLXRCaTJIMlYzMi1CN282RUVVamljOW56a3lzbGViczhOczhReXJQRXczZGt2VWxISE0"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-27T19:42:16+00:00",
+    "id": "424d4250bbf6831638aff0d4a2f69e4836b7968a35df24bd7ca41c08b0f9c241",
+    "published_raw": "Sun, 27 Dec 2026 16:59:30 GMT",
+    "publisher": "The Dark Side Of The Boom",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "TD Cowen’s AI Scarcity Trade: When the Data Centre Revolt Becomes an Investment Opportunity - The Dark Side Of The Boom",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPLXMxN29JWURYU1VhTkxjanp1YW5XelotbE8tOHBOc3h1LWxJZDVpZG9La0R4WGVEc1lPWlhPT0IzdEJtMEtNaEROVGhFMWwwT3k3V2JwTlJJdnF3aHFuS2MwS0lqMG1VREFRWGRVUjRoSWhHOHhlRlQyX3NJblNSaFlR"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-27T19:42:16+00:00",
+    "id": "6d81dca760a264874380ae7a3b70d838992281c45043c772176ac384942e572b",
+    "published_raw": "Wed, 23 Dec 2026 23:43:11 GMT",
+    "publisher": "Certified Strategic",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Early Canva investor plans 1.2GW AI campus near Geraldton - Certified Strategic",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZ1dmdThlN0FwLUYtUHJ6cjk1cUp1YV9Fb21UQ1JaS3FyNG1mRXBJX1BpODBXRTBSZFUwbElMb25ZVmFWbTlUelE1eFlVSERTY2hLVHk4bU1wYm4ydzJEVTRUMFhXNFJ6YlpoeGV1LUttdVVNckI3WExoOE9rdFJjX0RiUzJkbnQyVDFXdFU3U2QwajVjdFhLY0hR"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2026-12-27T19:42:16+00:00",
+    "id": "24aacf46249453b1c200c37fdb2522de0febce8f494733d8a64b14682688d398",
+    "published_raw": "Sun, 27 Dec 2026 16:23:00 GMT",
+    "publisher": "Foreign Policy Journal",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Surging Data Centre Power Demand Could Hand Rolls-Royce (LSE: RR.) A Transformative Growth Catalyst - Foreign Policy Journal",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPM09ZUW10SnFSUFNEZC0zNzg5UFdJRWg2US1PRjQyQ01JS21VSGRyRmUwbmNKb1lxQmhFZ1NwQ0RBVERGWmM5cWNsZnpoUTNtYXNuOUlyZ01yb29MOXRfa0F6Sk9iYXVYenJFdWFGRXl1VmtyQ2lKakR1VDJsX1FxQnJ0dFRFMmhzU2RyTEJaMlNrTkxCYWRqM0lZOUZuZ0pWaTZaTmFhc1lUN3o0a1p0OGtaX1B4bDRnSGJtM1BjYy1ORDQ1SFhoMWtsUlJfcXRkQk9PY19kYWpDX3lG"
   }
 ]

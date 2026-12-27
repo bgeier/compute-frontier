@@ -6235,6 +6235,10 @@
       {
         "id": "google-financing",
         "kind": "rss"
+      },
+      {
+        "id": "google-campus",
+        "kind": "rss"
       }
     ],
     "title": "Nscale’s Data Center for Anthropic Damaged Before Pause, Report Says - Bloomberg.com",
