@@ -27,6 +27,8 @@ Run at most 2 reviews. Use a new `code-reviewer` subagent each round, so nothing
 
 If round 2 still finds high or medium issues, stop. Don't call it clean. Fix what you can, list the rest as open directly under "What and why", use `Result: open`, say any fixes after round 2 were not reviewed, and tell the user.
 
+Without a local checkout (a connector-only run), give the reviewer the PR branch's diff against `main` from the GitHub API instead of a local diff. If neither is possible, don't claim a review: write `Review: not run (no checkout)` in the PR and the run report.
+
 If a reviewed PR changes later in a way that affects behavior or data, run the loop again and update its Review section.
 
 ## Opening the PR

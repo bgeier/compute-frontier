@@ -16,7 +16,7 @@ Remote: `origin` is bgeier/compute-atlas.
 - Engine health: `curl -s localhost:8098/health`; atlas sources: `curl -s localhost:8098/datacenters/status`
 - Static export: `uv run python -m engine.export --out <dir>`; checks and change log: `python -m engine.checks`, `python -m engine.changes` (see `.github/workflows/refresh.yml`)
 - Python deps: `uv sync` (inside the container).
-- Checks (what `.github/workflows/pr-checks.yml` runs on every PR): `python3 -m unittest discover -s .agents/skills/frontier-research/scripts -p 'test_*.py'`, `python3 .agents/skills/frontier-research/scripts/validate_updates.py`, `uv run python -c "import engine.server"`, and `cd site && npm run build`.
+- Checks (what `.github/workflows/pr-checks.yml` runs on every PR): `python3 -m unittest discover -s .agents/skills/frontier-research/scripts -p 'test_*.py'`, `python3 .agents/skills/frontier-research/scripts/validate_updates.py`, `uv run python -m compileall -q engine scripts .github/scripts`, `uv run python -c "import engine.server"`, and `cd site && npm run build`.
 
 ## How we work
 

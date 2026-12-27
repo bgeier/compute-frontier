@@ -54,8 +54,26 @@ jobs:
         working-directory: site
         run: npm ci
 
-      # tsc --noEmit, vite build, then prerender, as deploy.yml runs it. Without the data branch
-      # the prerender writes no campus pages, which is fine for a check.
+      # The published data, as deploy.yml uses it, so the prerender writes the campus pages and
+      # preview images too. Read-only; nothing is pushed.
+      - name: Check out the data branch
+        id: data
+        continue-on-error: true
+        uses: actions/checkout@v4
+        with:
+          ref: data
+          path: data
+
+      - name: Copy published data into site/public/data
+        run: |
+          if [ "${{ steps.data.outcome }}" = success ] && [ -d data/published ]; then
+            mkdir -p site/public/data
+            cp -R data/published/. site/public/data/
+          else
+            echo "::notice::No published data on the 'data' branch; the build skips campus pages."
+          fi
+
+      # tsc --noEmit, vite build, then prerender, as deploy.yml runs it.
       - name: Site type-checks and builds
         working-directory: site
         env:
