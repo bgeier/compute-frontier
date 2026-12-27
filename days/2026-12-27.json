@@ -1,0 +1,253 @@
+[
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-27T00:42:12+00:00",
+    "id": "28ee0ed76bddd466cfade8791de8842547b7f633b6e788cb341a71ad19fff6bf",
+    "published_raw": null,
+    "publisher": "www.ecoportal.net",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "es",
+        "seendate": "2026-12-26T21:01:00.000Z"
+      }
+    ],
+    "title": "Un plan de conservación advierte que los centros de datos presionan al hábitat",
+    "url": "https://www.ecoportal.net/economia-2/centros-de-datos-trcp-plan-cons/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-27T00:42:12+00:00",
+    "id": "261d061d1d55f34387401056e2fb3f2d9ca757da698a2911cd8920e563bb018d",
+    "published_raw": null,
+    "publisher": "www.sbs.com.au",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-26T21:31:00.000Z"
+      }
+    ],
+    "title": "Australia's $115 billion data centre boom is taking off. But at what cost?",
+    "url": "https://www.sbs.com.au/news/article/australias-data-centre-boom-explained/skygplvxm"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-27T00:42:12+00:00",
+    "id": "d5124a946f22af5ca7500eb81098f3146ed0e163f3efe94a8940ea3985405ec0",
+    "published_raw": null,
+    "publisher": "thenextweb.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-26T22:16:00.000Z"
+      }
+    ],
+    "title": "Outgoing US officials approve AI data centres before new governors arrive",
+    "url": "https://thenextweb.com/news/ai-data-centre-approvals-outgoing-us-officials"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-27T00:42:12+00:00",
+    "id": "2db4166c6b458a576eb2fd5d6e34b396dd609ee1062e8e4f2f0e0e6198ab3b93",
+    "published_raw": null,
+    "publisher": "www1.folha.uol.com.br",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "pt",
+        "seendate": "2026-12-26T22:31:00.000Z"
+      }
+    ],
+    "title": "Data center espacial: bom para Terra ou teste arriscado? - 09/12/2026 - Ciência",
+    "url": "https://www1.folha.uol.com.br/ciencia/2026/12/data-centers-de-inteligencia-artificial-no-espaco-melhor-para-o-planeta-ou-um-experimento-arriscado.shtml"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-27T00:42:12+00:00",
+    "id": "2f7c8706ea562fdcfbcf3e30eedeeead15740e65f912d54f80d21cb6bdf4fc8d",
+    "published_raw": null,
+    "publisher": "dailycaller.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-26T22:46:00.000Z"
+      }
+    ],
+    "title": "Old Nuclear Plants Gear Up To Pump Out More Power For AI Data Centers",
+    "url": "https://dailycaller.com/2026/12/26/nuclear-uprates-data-centers-eia-vistra-perry-meta-constellation/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-27T00:42:12+00:00",
+    "id": "35cd1a60824acaa28ed2da48641a7fa61c266684650f7464c1563a466f415735",
+    "published_raw": null,
+    "publisher": "www.texarkanagazette.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-26T23:16:00.000Z"
+      }
+    ],
+    "title": "Fights over building power lines to data centers could test the question of who benefits from AI",
+    "url": "https://www.texarkanagazette.com/news/2026/dec/26/fights-over-building-power-lines-to-data-centers/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-27T00:42:12+00:00",
+    "id": "5e00cb4e1be52b42f27f30bf9642bcd5048e708561f04c5f56707609e19ee7d9",
+    "published_raw": null,
+    "publisher": "www.wellandtribune.ca",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-26T23:16:00.000Z"
+      }
+    ],
+    "title": "A wave of local moratoriums is testing Ontario's AI data centre push",
+    "url": "https://www.wellandtribune.ca/politics/a-wave-of-local-moratoriums-is-testing-ontario-s-ai-data-centre-push/article_dd65eedb-86f0-5e11-8b32-4542f0f8b029.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-27T00:42:12+00:00",
+    "id": "5bd1b97f5a50b8df29c50f5ddbeda38e4477d55d264d0d7742f119a79c7166fe",
+    "published_raw": null,
+    "publisher": "www.inewsgr.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "el",
+        "seendate": "2026-12-26T23:16:00.000Z"
+      }
+    ],
+    "title": "Απερχόμενοι αξιωματούχοι εγκρίνουν data centers πριν τους νέους κυβερνήτες",
+    "url": "https://www.inewsgr.com/500/aperchomenoi-axiomatouchoi-egkrinoun-data-centers-prin-tous-neous-kyvernites.htm"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-27T00:42:12+00:00",
+    "id": "3ed7cb37d77f3976b433aada5b6486b05faaa55f24a131e47e61c6bb6e64cd24",
+    "published_raw": null,
+    "publisher": "highlandcountypress.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-26T23:31:00.000Z"
+      }
+    ],
+    "title": "Ohio stakeholders discuss data centers' impact on power bills | The Highland County Press",
+    "url": "https://highlandcountypress.com/index.php/ohio-stakeholders-discuss-data-centers-impact-power-bills"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-27T00:42:12+00:00",
+    "id": "aff7a27cd56b075bc6652f8d0b441020cc95923f705e35b0dc705c22531e4426",
+    "published_raw": null,
+    "publisher": "tribune.com.pk",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-26T23:32:00.000Z"
+      }
+    ],
+    "title": "Tokyo residents sue data centre developer",
+    "url": "https://tribune.com.pk/story/2647546/tokyo-residents-sue-data-centre-developer"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-27T00:42:12+00:00",
+    "id": "fed4d879ea410170f3b7071de56000487d69cd747362b63c4114f7580883ea7a",
+    "published_raw": null,
+    "publisher": "www.politico.eu",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-26T23:46:00.000Z"
+      }
+    ],
+    "title": "How Ireland plans to beat the data center backlash",
+    "url": "https://www.politico.eu/article/how-ireland-plans-to-beat-the-data-center-backlash/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-27T00:42:12+00:00",
+    "id": "cff9c9bb7f05ac8d2ae8ae93ec70248fa815de48e3bc78e3af25ca703c43f703",
+    "published_raw": null,
+    "publisher": "tucson.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-27T00:01:00.000Z"
+      }
+    ],
+    "title": "SpaceX rejects pause for cranes at Arizona data center",
+    "url": "https://tucson.com/news/local/environment/article_f853a551-4383-43c7-9d75-c97204b66ec9.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2026-12-27T00:42:12+00:00",
+    "id": "20b37623c87d9120d8b4a9aa5717f783aebfaeb49f39a6ec74b867d51aff4589",
+    "published_raw": null,
+    "publisher": "www.chch.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-27T00:01:00.000Z"
+      }
+    ],
+    "title": "A wave of local moratoriums is testing Ontario's AI data centre push",
+    "url": "https://www.chch.com/chch-news/a-wave-of-local-moratoriums-is-testing-ontarios-ai-data-centre-push/"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-27T00:42:12+00:00",
+    "id": "fb81067c69fbff130db1d9bc67da17fe0435c031b46750ba9df2b8ad993f1de6",
+    "published_raw": "Sat, 26 Dec 2026 23:31:32 GMT",
+    "publisher": "Yahoo",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "A massive $687M new data center campus is planned for northwest Harris County - Yahoo",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORGRkM0lzYXZhZDBnS0hKSUU4cndjTnF6NXF5aUxqUU9rOEFFcUVCWUt2blZnbzlTQlA3bXlPdmo5aFQxZXJDdmpJRnVtRmc4MVpnS2R1dF9zZHN2OGU2TWZhTlB4b01PS1BqQ2xVbmRnNW8yRVg3S1N5VGgyMkxEN2lmU09vb0RVejJyV0V3"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2026-12-27T00:42:12+00:00",
+    "id": "ee97effdace2fb3c586a0c6f8acc185ecc4c912a83ede65a319fd9ab828befb0",
+    "published_raw": "Thu, 24 Dec 2026 17:45:00 GMT",
+    "publisher": "The Real Deal",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Hochul approves data center ban with last-minute bill signing - The Real Deal",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb1dVdHUzNndndDM1c1lUMVpaYndsR0NhWkpCTm9UakxsaUhFbDRmQWlpTUZNV0pYQVdnYkdqUjBTSWlITWtjbndQRWVXck9rcXhiNjZSd01yQnlvRTJNbUR1YTVrWnMxM2NNbktEWE03dFNXX3BvMVdtT2Q2S3NZaUtocjJvZ0dKQmNIQU5PNkxWb3VxazhOOE1GSQ"
+  }
+]
