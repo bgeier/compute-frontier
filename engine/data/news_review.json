@@ -130,7 +130,7 @@
     "1ac8a606971ab794aa73b5bd99491b9ec7e5c37883d98d439b4b46e11c01248a": {
       "outcome": "accepted",
       "reviewed_on": "2026-12-27",
-      "reason": "Due appeal check done. planned:spacex-colossus-3 stage permits to stalled (2026-12-23): four appeals of the 9 December special use authorization were filed with the Board of Supervisors.",
+      "reason": "Due appeal check done. Four appeals of the 9 December special use authorization were filed with the Board of Supervisors; planned:spacex-colossus-3 stays at stage permits because no work or permitting has paused (development agreement still being drafted; hearing in January). Note updated.",
       "sources": [
         "https://www.kvoa.com/news/cochisecounty/spacex-data-center-in-cochise-co-faces-4-appeals/article_72c60368-43df-40c0-8b54-049374398cb5.html",
         "https://www.kvoa.com/news/cochisecounty/spacex-data-center-approval-faces-appeal-from-environmental-groups/article_bb8f1226-8340-4b8c-85a9-f699d1ac29c8.html",
@@ -188,7 +188,7 @@
     "23a4f88db43f256158fb47a02fe2fd89e7fec2123c838bdc84becf1ac0d9c5d9": {
       "outcome": "duplicate",
       "reviewed_on": "2026-12-27",
-      "reason": "Same Colossus 3 appeal finding as the accepted KVOA items (planned:spacex-colossus-3 stage stalled).",
+      "reason": "Same Colossus 3 appeal finding as the accepted KVOA items (planned:spacex-colossus-3 stays at stage permits; note updated).",
       "sources": []
     },
     "23d2490a287e354abc61bb3f34cfa9baea2263be90fa05f9510e57b9604ff4cf": {
@@ -324,7 +324,7 @@
     "3df1c0130e0ce0ebe2429c3f634128d4a8cd8b2b12155c7fc7215e04c6e53495": {
       "outcome": "accepted",
       "reviewed_on": "2026-12-27",
-      "reason": "planned:spacex-colossus-3 stage permits to stalled (2026-12-23): four appeals of the 9 December special use authorization were filed with the Board of Supervisors.",
+      "reason": "planned:spacex-colossus-3 stays at stage permits; note updated: four appeals of the 9 December special use authorization were filed with the Board of Supervisors.",
       "sources": [
         "https://www.kvoa.com/news/cochisecounty/spacex-data-center-in-cochise-co-faces-4-appeals/article_72c60368-43df-40c0-8b54-049374398cb5.html"
       ]
@@ -340,7 +340,7 @@
     "42fbd8f8e06e6bf2ac016650d11794ae5778023b623c2a244f1f71491fb584f3": {
       "outcome": "accepted",
       "reviewed_on": "2026-12-27",
-      "reason": "planned:spacex-colossus-3 stage permits to stalled (2026-12-23): four appeals of the 9 December special use authorization were filed with the Board of Supervisors.",
+      "reason": "planned:spacex-colossus-3 stays at stage permits; note updated: four appeals of the 9 December special use authorization were filed with the Board of Supervisors.",
       "sources": [
         "https://www.kvoa.com/news/cochisecounty/spacex-data-center-approval-faces-appeal-from-environmental-groups/article_bb8f1226-8340-4b8c-85a9-f699d1ac29c8.html"
       ]
@@ -1172,7 +1172,7 @@
     "cd8229914efe0acd34a656929558fa94a31e9bd4e71913db560801b1858f5990": {
       "outcome": "duplicate",
       "reviewed_on": "2026-12-27",
-      "reason": "Same Colossus 3 appeal finding as the accepted KVOA items (planned:spacex-colossus-3 stage stalled).",
+      "reason": "Same Colossus 3 appeal finding as the accepted KVOA items (planned:spacex-colossus-3 stays at stage permits; note updated).",
       "sources": []
     },
     "d1e26bac4a7c0fb9d7895bce769ca4c1597d558f81e00da62422d5f875344bb0": {
@@ -1351,7 +1351,7 @@
     "f7ea162a2d26b037d152e32fcabb3f972eea36d31f623cf62ead67245c1e7761": {
       "outcome": "duplicate",
       "reviewed_on": "2026-12-27",
-      "reason": "Same Colossus 3 appeal finding as the accepted KVOA items (planned:spacex-colossus-3 stage stalled).",
+      "reason": "Same Colossus 3 appeal finding as the accepted KVOA items (planned:spacex-colossus-3 stays at stage permits; note updated).",
       "sources": []
     },
     "f8b0f7e65663c026f0d2d535b224bf868d9da58c17a20eb2678aafe8f99de1e1": {
