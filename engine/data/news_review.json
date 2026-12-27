@@ -18,10 +18,18 @@
     },
     "017e48d2706d5e7bac9c3013ecfbe5fef6ac69297d521732ac6138aa5c2ca6d7": {
       "outcome": "deferred",
-      "reviewed_on": "2026-12-20",
-      "reason": "Monarch financing or restart lead (Nvidia guarantee, Google equity, Ionic merger, state comments, permit risk); no verified effect on stage yet. Recheck for a financing close or restart.",
-      "sources": [],
-      "revisit_on": "2026-12-27"
+      "reviewed_on": "2026-12-27",
+      "reason": "Monarch financing or restart lead, rechecked 2026-12-27: no financing close or restart reported; Bisnow (22 Dec) describes the Nvidia credit backstop as delayed. Stage stays stalled. Recheck for a financing close or restart (Nscale targets Q1 2027).",
+      "sources": [
+        "https://www.bisnow.com/news/national/data-center-development/nscale-s-troubled-data-center-for-anthropic-suffers-structural-collapse"
+      ],
+      "revisit_on": "2027-01-10"
+    },
+    "02ddf4e28c75a8fe6f154e144a083a3274c10f1a0764986039d98daf554acb78": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-27",
+      "reason": "Same Monarch collapse or financing-pause report as the accepted DCD/Bisnow items; syndicated or translated copy.",
+      "sources": []
     },
     "040fe123405c35326205dcf642ca089aa47af94645e6d39a7537a43ff4cdd749": {
       "outcome": "duplicate",
@@ -51,11 +59,24 @@
       "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
       "sources": []
     },
+    "06d8493790ec8b3288995758300b444043d44cf2b1628c28aaae1b39f82fc847": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-27",
+      "reason": "Same Monarch collapse or financing-pause report as the accepted DCD/Bisnow items; syndicated or translated copy.",
+      "sources": []
+    },
     "077d05fc88b0859b9d30d84fb71034bd97c9114d55e291ebf0807fe5872f0aac": {
       "outcome": "irrelevant",
       "reviewed_on": "2026-12-20",
       "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
       "sources": []
+    },
+    "0b79171029ee9ed5e92eb8c972fc49ec39908d598712e78c0ab6e34d33fa53aa": {
+      "outcome": "deferred",
+      "reviewed_on": "2026-12-27",
+      "reason": "Monarch: reports of a WVDEP confirmation and investigation of the trestle collapse; the WVDEP statement was not read this run. Read the agency statement or WOWK/MetroNews page and cite it if it adds facts (date, cause).",
+      "sources": [],
+      "revisit_on": "2027-01-03"
     },
     "0bf60b680181582b1eda7e56002b06b311824f88ec782233b1cc2643dce20af1": {
       "outcome": "irrelevant",
@@ -75,6 +96,12 @@
       "outcome": "irrelevant",
       "reviewed_on": "2026-12-20",
       "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
+      "sources": []
+    },
+    "0f3e32a25eefbb0965ac07e7a020190f8d3af42735a4bef47725e4551f5f2e69": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-27",
+      "reason": "Same Monarch collapse or financing-pause report as the accepted DCD/Bisnow items; syndicated or translated copy.",
       "sources": []
     },
     "103e1ba0ca8b2040f14c7e3a64d928e31f171cc9bb421d8237671a24cd1aa6d0": {
@@ -101,12 +128,13 @@
       "sources": []
     },
     "1ac8a606971ab794aa73b5bd99491b9ec7e5c37883d98d439b4b46e11c01248a": {
-      "outcome": "deferred",
-      "reviewed_on": "2026-12-20",
-      "revisit_on": "2026-12-26",
-      "reason": "Colossus 3 appeal check: the appeal deadline to the Cochise County Board of Supervisors is 24 Dec 2026. If an appeal was filed, change planned:spacex-colossus-3 to stage stalled until SpaceX withdraws or the appeal is decided in its favour; if none was filed, keep it planned (stage permits).",
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-27",
+      "reason": "Due appeal check done. planned:spacex-colossus-3 stage permits to stalled (2026-12-23): four appeals of the 9 December special use authorization were filed with the Board of Supervisors.",
       "sources": [
-        "https://tucson.com/news/local/government-politics/article_ad097ef7-a41b-46ec-9591-6834780e93bb.html"
+        "https://www.kvoa.com/news/cochisecounty/spacex-data-center-in-cochise-co-faces-4-appeals/article_72c60368-43df-40c0-8b54-049374398cb5.html",
+        "https://www.kvoa.com/news/cochisecounty/spacex-data-center-approval-faces-appeal-from-environmental-groups/article_bb8f1226-8340-4b8c-85a9-f699d1ac29c8.html",
+        "https://ktar.com/arizona-technology-news/spacex-data-center-cochise-county-appeals"
       ]
     },
     "1af28883ef03681b78d57a981cefece9a578b4fe8ad273f33038fb684a282936": {
@@ -142,10 +170,12 @@
     },
     "21923e06a59c0d0121438961a6882b4ec9b63bd1bb51772233ef1351105ba760": {
       "outcome": "deferred",
-      "reviewed_on": "2026-12-20",
-      "reason": "Monarch financing or restart lead (Nvidia guarantee, Google equity, Ionic merger, state comments, permit risk); no verified effect on stage yet. Recheck for a financing close or restart.",
-      "sources": [],
-      "revisit_on": "2026-12-27"
+      "reviewed_on": "2026-12-27",
+      "reason": "Monarch financing or restart lead, rechecked 2026-12-27: no financing close or restart reported; Bisnow (22 Dec) describes the Nvidia credit backstop as delayed. Stage stays stalled. Recheck for a financing close or restart (Nscale targets Q1 2027).",
+      "sources": [
+        "https://www.bisnow.com/news/national/data-center-development/nscale-s-troubled-data-center-for-anthropic-suffers-structural-collapse"
+      ],
+      "revisit_on": "2027-01-10"
     },
     "22007df3bd76c87f4e755db09344a34ffa7e2fa193a8e2ba3c82d9ddde4ae31c": {
       "outcome": "duplicate",
@@ -154,6 +184,12 @@
       "sources": [
         "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
       ]
+    },
+    "23a4f88db43f256158fb47a02fe2fd89e7fec2123c838bdc84becf1ac0d9c5d9": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-27",
+      "reason": "Same Colossus 3 appeal finding as the accepted KVOA items (planned:spacex-colossus-3 stage stalled).",
+      "sources": []
     },
     "23d2490a287e354abc61bb3f34cfa9baea2263be90fa05f9510e57b9604ff4cf": {
       "outcome": "duplicate",
@@ -178,6 +214,12 @@
       "sources": [
         "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
       ]
+    },
+    "27619fdef65b7b861a126ab42d15b5d1b268e81d83fde1b73f8d92f2511f7785": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-27",
+      "reason": "Same Monarch collapse or financing-pause report as the accepted DCD/Bisnow items; syndicated or translated copy.",
+      "sources": []
     },
     "2805136d8bf77b49238f807b2e76767c758b83d33cc1ba3737b42554a474d3aa": {
       "outcome": "irrelevant",
@@ -260,16 +302,48 @@
     },
     "3b2c8b5751870a180484489a55c545fa14b4077d71929805540b8e023e6af1f8": {
       "outcome": "deferred",
-      "reviewed_on": "2026-12-20",
-      "reason": "Monarch financing or restart lead (Nvidia guarantee, Google equity, Ionic merger, state comments, permit risk); no verified effect on stage yet. Recheck for a financing close or restart.",
-      "sources": [],
-      "revisit_on": "2026-12-27"
+      "reviewed_on": "2026-12-27",
+      "reason": "Monarch financing or restart lead, rechecked 2026-12-27: no financing close or restart reported; Bisnow (22 Dec) describes the Nvidia credit backstop as delayed. Stage stays stalled. Recheck for a financing close or restart (Nscale targets Q1 2027).",
+      "sources": [
+        "https://www.bisnow.com/news/national/data-center-development/nscale-s-troubled-data-center-for-anthropic-suffers-structural-collapse"
+      ],
+      "revisit_on": "2027-01-10"
+    },
+    "3cbf7041bdcc0a0c99bf18dfcc69a45f2a599fbd68785390399d2c850dff52c9": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-27",
+      "reason": "Same Monarch collapse or financing-pause report as the accepted DCD/Bisnow items; syndicated or translated copy.",
+      "sources": []
     },
     "3da70cedf75f7f467c978fd5cd7a1f100c8de7fde21626baf006d7b561bbf41b": {
       "outcome": "irrelevant",
       "reviewed_on": "2026-12-20",
       "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
       "sources": []
+    },
+    "3df1c0130e0ce0ebe2429c3f634128d4a8cd8b2b12155c7fc7215e04c6e53495": {
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-27",
+      "reason": "planned:spacex-colossus-3 stage permits to stalled (2026-12-23): four appeals of the 9 December special use authorization were filed with the Board of Supervisors.",
+      "sources": [
+        "https://www.kvoa.com/news/cochisecounty/spacex-data-center-in-cochise-co-faces-4-appeals/article_72c60368-43df-40c0-8b54-049374398cb5.html"
+      ]
+    },
+    "4223cc6ca903edd99f348fee7a9f1082ab6de1128bfdce5ae4d37149d6589b55": {
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-27",
+      "reason": "planned:nscale-monarch note: partial trestle collapse in high winds before the December pause; stage stays stalled.",
+      "sources": [
+        "https://datacenterdynamics.com/en/news/nscales-paused-monarch-compute-campus-suffered-partial-building-collapse-report"
+      ]
+    },
+    "42fbd8f8e06e6bf2ac016650d11794ae5778023b623c2a244f1f71491fb584f3": {
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-27",
+      "reason": "planned:spacex-colossus-3 stage permits to stalled (2026-12-23): four appeals of the 9 December special use authorization were filed with the Board of Supervisors.",
+      "sources": [
+        "https://www.kvoa.com/news/cochisecounty/spacex-data-center-approval-faces-appeal-from-environmental-groups/article_bb8f1226-8340-4b8c-85a9-f699d1ac29c8.html"
+      ]
     },
     "4321b06409cb7dc7b40b7d5ced725e58a719d0c9d40636b4a68bb49e8f7c81aa": {
       "outcome": "duplicate",
@@ -308,6 +382,12 @@
       "sources": [
         "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
       ]
+    },
+    "46ff7a6ff2566883aa1fa7af7748f71e93a98c6c656503d637c04ac138b8c6ca": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-27",
+      "reason": "Same Monarch collapse or financing-pause report as the accepted DCD/Bisnow items; syndicated or translated copy.",
+      "sources": []
     },
     "48da4cd6efaa6db167312380a755b4581882705c0e7640b3a2425ed2255b5f0b": {
       "outcome": "accepted",
@@ -350,10 +430,12 @@
     },
     "4e06462eed73001c3c067ad306d769c5815c90791f9999cf083682d94125b671": {
       "outcome": "deferred",
-      "reviewed_on": "2026-12-20",
-      "reason": "Monarch financing or restart lead (Nvidia guarantee, Google equity, Ionic merger, state comments, permit risk); no verified effect on stage yet. Recheck for a financing close or restart.",
-      "sources": [],
-      "revisit_on": "2026-12-27"
+      "reviewed_on": "2026-12-27",
+      "reason": "Monarch financing or restart lead, rechecked 2026-12-27: no financing close or restart reported; Bisnow (22 Dec) describes the Nvidia credit backstop as delayed. Stage stays stalled. Recheck for a financing close or restart (Nscale targets Q1 2027).",
+      "sources": [
+        "https://www.bisnow.com/news/national/data-center-development/nscale-s-troubled-data-center-for-anthropic-suffers-structural-collapse"
+      ],
+      "revisit_on": "2027-01-10"
     },
     "4fe08dc914af058b87eecd8e06fd3052d4e9ece34c5ff2806c3771d24eeca468": {
       "outcome": "accepted",
@@ -388,6 +470,12 @@
         "https://s23.q4cdn.com/440135859/files/content_files/Oracle_Q2_FY2027_Transcript.pdf"
       ]
     },
+    "56df3d325d4568e92187d89776c3f61a805ed11b85f4376e9a12b4ac3b9d3e9b": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-27",
+      "reason": "Same Monarch collapse or financing-pause report as the accepted DCD/Bisnow items; syndicated or translated copy.",
+      "sources": []
+    },
     "576bba0888ccc835d4db4b37e7bd0f5fb09b3149153b4fd4805d547789338023": {
       "outcome": "duplicate",
       "reviewed_on": "2026-12-20",
@@ -395,6 +483,12 @@
       "sources": [
         "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
       ]
+    },
+    "57c75dbe0fe25cab225a3d2d9b3322c7b7a9bf622793b137d62af5d5e60546c4": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-27",
+      "reason": "Same Monarch collapse or financing-pause report as the accepted DCD/Bisnow items; syndicated or translated copy.",
+      "sources": []
     },
     "58ce34289ac10b66badbd7c02fdd3832e99e9f974851dfb24f42c01ffa0cc800": {
       "outcome": "duplicate",
@@ -406,10 +500,12 @@
     },
     "58fd4e523dd9ae4f0fcc64a64baaf0238764b4fe7b8cd7cdbd5725d66b5a80c0": {
       "outcome": "deferred",
-      "reviewed_on": "2026-12-20",
-      "reason": "Monarch financing or restart lead (Nvidia guarantee, Google equity, Ionic merger, state comments, permit risk); no verified effect on stage yet. Recheck for a financing close or restart.",
-      "sources": [],
-      "revisit_on": "2026-12-27"
+      "reviewed_on": "2026-12-27",
+      "reason": "Monarch financing or restart lead, rechecked 2026-12-27: no financing close or restart reported; Bisnow (22 Dec) describes the Nvidia credit backstop as delayed. Stage stays stalled. Recheck for a financing close or restart (Nscale targets Q1 2027).",
+      "sources": [
+        "https://www.bisnow.com/news/national/data-center-development/nscale-s-troubled-data-center-for-anthropic-suffers-structural-collapse"
+      ],
+      "revisit_on": "2027-01-10"
     },
     "5c4232ad3d2554e81419ec1143f9716119c84757d409aa0ac34cd4042e6ac78b": {
       "outcome": "accepted",
@@ -436,10 +532,12 @@
     },
     "5e8d37083ae5f9a55591df290c47d5414886af50071fad5f6749aa466a7f52b8": {
       "outcome": "deferred",
-      "reviewed_on": "2026-12-20",
-      "reason": "Monarch financing or restart lead (Nvidia guarantee, Google equity, Ionic merger, state comments, permit risk); no verified effect on stage yet. Recheck for a financing close or restart.",
-      "sources": [],
-      "revisit_on": "2026-12-27"
+      "reviewed_on": "2026-12-27",
+      "reason": "Monarch financing or restart lead, rechecked 2026-12-27: no financing close or restart reported; Bisnow (22 Dec) describes the Nvidia credit backstop as delayed. Stage stays stalled. Recheck for a financing close or restart (Nscale targets Q1 2027).",
+      "sources": [
+        "https://www.bisnow.com/news/national/data-center-development/nscale-s-troubled-data-center-for-anthropic-suffers-structural-collapse"
+      ],
+      "revisit_on": "2027-01-10"
     },
     "5f82f5d67a267cd6f5fa2192ec006b0babbcd98b6c5a40b9511d175cc57cc46d": {
       "outcome": "duplicate",
@@ -448,6 +546,12 @@
       "sources": [
         "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
       ]
+    },
+    "5f9f5db7179163e2f35154dd0222b1c25cef38a69c1b2d4aea9ae08826eb5ffa": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-27",
+      "reason": "Same Monarch collapse or financing-pause report as the accepted DCD/Bisnow items; syndicated or translated copy.",
+      "sources": []
     },
     "6004237a7fc5f673f45bd3603952a96bdf64eff2b441fe5a79fb86c4ca5c6a42": {
       "outcome": "accepted",
@@ -510,6 +614,12 @@
         "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
       ]
     },
+    "692df591e1866c0551ca7de4c62906066fc487f233fd3ade1dcc75cc91096610": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-27",
+      "reason": "Same Monarch collapse or financing-pause report as the accepted DCD/Bisnow items; syndicated or translated copy.",
+      "sources": []
+    },
     "69bc7df4dd44dd662301e4eb2d44bd13d0466dbb6a13b29432194f30b6fd61c8": {
       "outcome": "irrelevant",
       "reviewed_on": "2026-12-20",
@@ -518,10 +628,12 @@
     },
     "6aa9baa6a72bd8c8386926ded73e6591887eb26c8bfd81eedde70ea583ee8901": {
       "outcome": "deferred",
-      "reviewed_on": "2026-12-20",
-      "reason": "Monarch financing or restart lead (Nvidia guarantee, Google equity, Ionic merger, state comments, permit risk); no verified effect on stage yet. Recheck for a financing close or restart.",
-      "sources": [],
-      "revisit_on": "2026-12-27"
+      "reviewed_on": "2026-12-27",
+      "reason": "Monarch financing or restart lead, rechecked 2026-12-27: no financing close or restart reported; Bisnow (22 Dec) describes the Nvidia credit backstop as delayed. Stage stays stalled. Recheck for a financing close or restart (Nscale targets Q1 2027).",
+      "sources": [
+        "https://www.bisnow.com/news/national/data-center-development/nscale-s-troubled-data-center-for-anthropic-suffers-structural-collapse"
+      ],
+      "revisit_on": "2027-01-10"
     },
     "6b0d9b981f47517f8fff728e2c9d926ce4bbfaa8d70eec64eb8fa46379b1db7b": {
       "outcome": "accepted",
@@ -541,10 +653,18 @@
     },
     "6eb2cbbf4c3820145ee6ef3afa6d5f3b1a79ac5b76411f31df5197b9334b5c16": {
       "outcome": "deferred",
-      "reviewed_on": "2026-12-20",
-      "reason": "Monarch financing or restart lead (Nvidia guarantee, Google equity, Ionic merger, state comments, permit risk); no verified effect on stage yet. Recheck for a financing close or restart.",
-      "sources": [],
-      "revisit_on": "2026-12-27"
+      "reviewed_on": "2026-12-27",
+      "reason": "Monarch financing or restart lead, rechecked 2026-12-27: no financing close or restart reported; Bisnow (22 Dec) describes the Nvidia credit backstop as delayed. Stage stays stalled. Recheck for a financing close or restart (Nscale targets Q1 2027).",
+      "sources": [
+        "https://www.bisnow.com/news/national/data-center-development/nscale-s-troubled-data-center-for-anthropic-suffers-structural-collapse"
+      ],
+      "revisit_on": "2027-01-10"
+    },
+    "6ffdc2c125e6e94a6980373ee1738ec838a60642994396737bd638514fec7e43": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-27",
+      "reason": "Same Monarch collapse or financing-pause report as the accepted DCD/Bisnow items; syndicated or translated copy.",
+      "sources": []
     },
     "7259352d84633ae0b608faca29619ee7821d4d4e359f99218140f94ba740aa4d": {
       "outcome": "duplicate",
@@ -553,6 +673,18 @@
       "sources": [
         "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
       ]
+    },
+    "73c4c355de7d7619b21583410a012febbd7b3f34ffe75ab5823440c16ac30aee": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-27",
+      "reason": "Same Monarch collapse or financing-pause report as the accepted DCD/Bisnow items; syndicated or translated copy.",
+      "sources": []
+    },
+    "7427c45312647d11235bab1a3d1d3991f2687d81a7d1bead815dc58b1304f80d": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-27",
+      "reason": "Same Monarch collapse or financing-pause report as the accepted DCD/Bisnow items; syndicated or translated copy.",
+      "sources": []
     },
     "74b930b396b178106aef1b03d198a7738c88c32b11c792a457a42c91bd68d2ed": {
       "outcome": "accepted",
@@ -596,6 +728,12 @@
         "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
       ]
     },
+    "7f4c87a17b195ab6d7613269054f90e86dc72f6ae49adead7c081643f2ce93e4": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-27",
+      "reason": "Same Monarch collapse or financing-pause report as the accepted DCD/Bisnow items; syndicated or translated copy.",
+      "sources": []
+    },
     "81f61f0ef66581d9153d6ca93bcf4077bb28e65ad8306b3d7e14c52c789adcae": {
       "outcome": "duplicate",
       "reviewed_on": "2026-12-20",
@@ -608,6 +746,12 @@
       "outcome": "irrelevant",
       "reviewed_on": "2026-12-20",
       "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
+      "sources": []
+    },
+    "8238596ff214f70b78c6739aa35da33323f64b904c73e063114285639f630cd4": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-27",
+      "reason": "Same Monarch collapse or financing-pause report as the accepted DCD/Bisnow items; syndicated or translated copy.",
       "sources": []
     },
     "84b5a7f9ac4abd0b12b505438b0ddda0f14405cbe232361cb9d1de04439f5ce9": {
@@ -714,12 +858,20 @@
         "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
       ]
     },
+    "8cad8b7a9de8d889b787b2b8639e5dd02f59f41122f2d86a82bb2224ed935aa3": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-27",
+      "reason": "Same Monarch collapse or financing-pause report as the accepted DCD/Bisnow items; syndicated or translated copy.",
+      "sources": []
+    },
     "8f91bf00d95de775a0d185b4f3819b0f04a5c94dfa1322a9377777932329be0b": {
       "outcome": "deferred",
-      "reviewed_on": "2026-12-20",
-      "reason": "Monarch financing or restart lead (Nvidia guarantee, Google equity, Ionic merger, state comments, permit risk); no verified effect on stage yet. Recheck for a financing close or restart.",
-      "sources": [],
-      "revisit_on": "2026-12-27"
+      "reviewed_on": "2026-12-27",
+      "reason": "Monarch financing or restart lead, rechecked 2026-12-27: no financing close or restart reported; Bisnow (22 Dec) describes the Nvidia credit backstop as delayed. Stage stays stalled. Recheck for a financing close or restart (Nscale targets Q1 2027).",
+      "sources": [
+        "https://www.bisnow.com/news/national/data-center-development/nscale-s-troubled-data-center-for-anthropic-suffers-structural-collapse"
+      ],
+      "revisit_on": "2027-01-10"
     },
     "908e3e647f79fa2acf9ecf5eaefc2e106432bb3b9e0daf3a8dea0c0aaa057fce": {
       "outcome": "duplicate",
@@ -729,6 +881,12 @@
         "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
       ]
     },
+    "918193c9d15ec2cc4150c2bb2b96f1ae29d6c75a24a6cb0e99078963eb899d6a": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-27",
+      "reason": "Same Monarch collapse or financing-pause report as the accepted DCD/Bisnow items; syndicated or translated copy.",
+      "sources": []
+    },
     "94a484e5681cff72efb4debb51136d16e1f657db552b65c4660ebde3a58fac63": {
       "outcome": "duplicate",
       "reviewed_on": "2026-12-20",
@@ -736,6 +894,12 @@
       "sources": [
         "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
       ]
+    },
+    "95ce78bfc1f453fa7915ce80d5a619792ec422227426f0a1f49aa6fcaf031dcc": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-27",
+      "reason": "Same Monarch collapse or financing-pause report as the accepted DCD/Bisnow items; syndicated or translated copy.",
+      "sources": []
     },
     "96cc0c311f997b4187fc16ae8183b38d138c513e7c6e2d19afb2130a88a68058": {
       "outcome": "irrelevant",
@@ -745,16 +909,38 @@
     },
     "96ddc5b64bd69bd2206af4123d0bc83ec08a8d622eed96a86cde0a73ed337143": {
       "outcome": "deferred",
-      "reviewed_on": "2026-12-20",
-      "reason": "Monarch financing or restart lead (Nvidia guarantee, Google equity, Ionic merger, state comments, permit risk); no verified effect on stage yet. Recheck for a financing close or restart.",
-      "sources": [],
-      "revisit_on": "2026-12-27"
+      "reviewed_on": "2026-12-27",
+      "reason": "Monarch financing or restart lead, rechecked 2026-12-27: no financing close or restart reported; Bisnow (22 Dec) describes the Nvidia credit backstop as delayed. Stage stays stalled. Recheck for a financing close or restart (Nscale targets Q1 2027).",
+      "sources": [
+        "https://www.bisnow.com/news/national/data-center-development/nscale-s-troubled-data-center-for-anthropic-suffers-structural-collapse"
+      ],
+      "revisit_on": "2027-01-10"
+    },
+    "975bcf06eea3c43348d4c34c7e7b7201a3c2475bebb1a761963d3fa05c70d9ec": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-27",
+      "reason": "Same Monarch collapse or financing-pause report as the accepted DCD/Bisnow items; syndicated or translated copy.",
+      "sources": []
     },
     "9b159ca43a91d940b3ed071bb4d5042f83016b1c55290c83972fb4f2399892a2": {
       "outcome": "irrelevant",
       "reviewed_on": "2026-12-20",
       "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
       "sources": []
+    },
+    "9da34781bbde32c9bc48a39c1287df00ad33950f25e64e3399f9c11835fa8d82": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-27",
+      "reason": "Same Monarch collapse or financing-pause report as the accepted DCD/Bisnow items; syndicated or translated copy.",
+      "sources": []
+    },
+    "a0cf5fe300e2e4299ce02cf8d328f4e782cbfae59c71ce63ba6563e7918b87c8": {
+      "outcome": "accepted",
+      "reviewed_on": "2026-12-27",
+      "reason": "planned:nscale-monarch note: partial trestle collapse in high winds before the December pause; stage stays stalled.",
+      "sources": [
+        "https://www.bisnow.com/news/national/data-center-development/nscale-s-troubled-data-center-for-anthropic-suffers-structural-collapse"
+      ]
     },
     "a15bc6fd3f13cfc814a08dd1bd34e03e1914cfea48fd83efd2f2961c0b9c3e82": {
       "outcome": "accepted",
@@ -798,6 +984,12 @@
       "sources": [
         "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
       ]
+    },
+    "acafcd803aad13d0b25ebbaf0e4261224176c3d1c4eac44c8f8e14532cfdbe49": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-27",
+      "reason": "Same Monarch collapse or financing-pause report as the accepted DCD/Bisnow items; syndicated or translated copy.",
+      "sources": []
     },
     "ae80e3436118850ab85fa571b77b84b758a145ba4dcdf1a14692cfd145c3b6fe": {
       "outcome": "accepted",
@@ -870,6 +1062,12 @@
         "https://tucson.com/news/local/government-politics/article_ad097ef7-a41b-46ec-9591-6834780e93bb.html"
       ]
     },
+    "b6adce8fb58b0f68b48905edbf848fce1e7fe0a14537e961e3f8704b25c0ba9b": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-27",
+      "reason": "Same Monarch collapse or financing-pause report as the accepted DCD/Bisnow items; syndicated or translated copy.",
+      "sources": []
+    },
     "b6c188c163d9114aa6dc4011279ff077a33374f58a4338703d08632897c416d6": {
       "outcome": "irrelevant",
       "reviewed_on": "2026-12-20",
@@ -901,10 +1099,23 @@
         "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
       ]
     },
+    "c285678c866986afd3b0299dbc91ecb158a83352db061c4502df329ef9df2fce": {
+      "outcome": "deferred",
+      "reviewed_on": "2026-12-27",
+      "reason": "Monarch: reports of a WVDEP confirmation and investigation of the trestle collapse; the WVDEP statement was not read this run. Read the agency statement or WOWK/MetroNews page and cite it if it adds facts (date, cause).",
+      "sources": [],
+      "revisit_on": "2027-01-03"
+    },
     "c2c48b19d43bdbb428f52f13cbb2aed79fee65d338662ed2bbcb4a0c06392fd2": {
       "outcome": "irrelevant",
       "reviewed_on": "2026-12-20",
       "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
+      "sources": []
+    },
+    "c2c6a22a0fbed21cac5c1b615dad4482d7daa31094a28fe36cae417fea1be3f4": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-27",
+      "reason": "Same Monarch collapse or financing-pause report as the accepted DCD/Bisnow items; syndicated or translated copy.",
       "sources": []
     },
     "c33197cc06fe3037a90f21ca233ef0b864314112f845fef4781436e70873f45a": {
@@ -917,10 +1128,12 @@
     },
     "c33b26ed98c1a17732223f06c40b42eaf3e37edb0b2607ecbb5d3a79510c4879": {
       "outcome": "deferred",
-      "reviewed_on": "2026-12-20",
-      "reason": "Monarch financing or restart lead (Nvidia guarantee, Google equity, Ionic merger, state comments, permit risk); no verified effect on stage yet. Recheck for a financing close or restart.",
-      "sources": [],
-      "revisit_on": "2026-12-27"
+      "reviewed_on": "2026-12-27",
+      "reason": "Monarch financing or restart lead, rechecked 2026-12-27: no financing close or restart reported; Bisnow (22 Dec) describes the Nvidia credit backstop as delayed. Stage stays stalled. Recheck for a financing close or restart (Nscale targets Q1 2027).",
+      "sources": [
+        "https://www.bisnow.com/news/national/data-center-development/nscale-s-troubled-data-center-for-anthropic-suffers-structural-collapse"
+      ],
+      "revisit_on": "2027-01-10"
     },
     "c6e64287502ecd17005fc19d878b02186e4d574064f06b92113317cc405488b6": {
       "outcome": "duplicate",
@@ -932,17 +1145,21 @@
     },
     "c76065f03bf5249c18dbba108b29b8a7591dd92accd7442f3b20aaef5cf61b81": {
       "outcome": "deferred",
-      "reviewed_on": "2026-12-20",
-      "reason": "Monarch financing or restart lead (Nvidia guarantee, Google equity, Ionic merger, state comments, permit risk); no verified effect on stage yet. Recheck for a financing close or restart.",
-      "sources": [],
-      "revisit_on": "2026-12-27"
+      "reviewed_on": "2026-12-27",
+      "reason": "Monarch financing or restart lead, rechecked 2026-12-27: no financing close or restart reported; Bisnow (22 Dec) describes the Nvidia credit backstop as delayed. Stage stays stalled. Recheck for a financing close or restart (Nscale targets Q1 2027).",
+      "sources": [
+        "https://www.bisnow.com/news/national/data-center-development/nscale-s-troubled-data-center-for-anthropic-suffers-structural-collapse"
+      ],
+      "revisit_on": "2027-01-10"
     },
     "c85c9de0ae1f0257ae8e86d449278c639a9dfad55b5e12e8efbad1f1b819ff13": {
       "outcome": "deferred",
-      "reviewed_on": "2026-12-20",
-      "reason": "Monarch financing or restart lead (Nvidia guarantee, Google equity, Ionic merger, state comments, permit risk); no verified effect on stage yet. Recheck for a financing close or restart.",
-      "sources": [],
-      "revisit_on": "2026-12-27"
+      "reviewed_on": "2026-12-27",
+      "reason": "Monarch financing or restart lead, rechecked 2026-12-27: no financing close or restart reported; Bisnow (22 Dec) describes the Nvidia credit backstop as delayed. Stage stays stalled. Recheck for a financing close or restart (Nscale targets Q1 2027).",
+      "sources": [
+        "https://www.bisnow.com/news/national/data-center-development/nscale-s-troubled-data-center-for-anthropic-suffers-structural-collapse"
+      ],
+      "revisit_on": "2027-01-10"
     },
     "cabac792a81b7a7a7166f2d3916914aefb375a9b460cdc5b34a333dfdf60e031": {
       "outcome": "duplicate",
@@ -951,6 +1168,12 @@
       "sources": [
         "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
       ]
+    },
+    "cd8229914efe0acd34a656929558fa94a31e9bd4e71913db560801b1858f5990": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-27",
+      "reason": "Same Colossus 3 appeal finding as the accepted KVOA items (planned:spacex-colossus-3 stage stalled).",
+      "sources": []
     },
     "d1e26bac4a7c0fb9d7895bce769ca4c1597d558f81e00da62422d5f875344bb0": {
       "outcome": "irrelevant",
@@ -973,10 +1196,22 @@
       "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
       "sources": []
     },
+    "d48b1da2cec1466afbc2378d73d0df57bd68586629c032c4fdf829044be6f59f": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-27",
+      "reason": "Same Monarch collapse or financing-pause report as the accepted DCD/Bisnow items; syndicated or translated copy.",
+      "sources": []
+    },
     "d4a25a4f96fe83cff2799a006da96e97c950740c409db3e0c26046a24ccbb58e": {
       "outcome": "irrelevant",
       "reviewed_on": "2026-12-20",
       "reason": "Market or commentary coverage of the Monarch pause; no campus fact beyond the existing stalled entry.",
+      "sources": []
+    },
+    "d6c387f08d9dee60d9e7c8de4f1447c7ebb3234bdbfd9ec3793b4a27d64ce4c4": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-27",
+      "reason": "Same Monarch collapse or financing-pause report as the accepted DCD/Bisnow items; syndicated or translated copy.",
       "sources": []
     },
     "dae413ba2c481eed98e620be7268fbe90d4a1ff66ac667f77d7a24e8a7df7152": {
@@ -1018,6 +1253,24 @@
       "sources": [
         "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
       ]
+    },
+    "ded48baec9b0d7f6b2d1d83f1d525f9eff12fb1b9fefbe0ced9625900eeb1d09": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-27",
+      "reason": "Same Monarch collapse or financing-pause report as the accepted DCD/Bisnow items; syndicated or translated copy.",
+      "sources": []
+    },
+    "dfbb01f520cfd378c1d98199c992f9dcfba9d70b56b9b964b9da5e3b96ac945b": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-27",
+      "reason": "Same Monarch collapse or financing-pause report as the accepted DCD/Bisnow items; syndicated or translated copy.",
+      "sources": []
+    },
+    "e2b52b98b2185d90eb821935bff135f00042ac330bcc92b35bf0e0ef7a29f091": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-27",
+      "reason": "Same Monarch collapse or financing-pause report as the accepted DCD/Bisnow items; syndicated or translated copy.",
+      "sources": []
     },
     "e2d6a2ef0f5d7416c3701ddb9bb326b2664703fa54263f512499e66552da98e9": {
       "outcome": "accepted",
@@ -1094,6 +1347,12 @@
       "sources": [
         "https://s23.q4cdn.com/440135859/files/content_files/Oracle_Q2_FY2027_Transcript.pdf"
       ]
+    },
+    "f7ea162a2d26b037d152e32fcabb3f972eea36d31f623cf62ead67245c1e7761": {
+      "outcome": "duplicate",
+      "reviewed_on": "2026-12-27",
+      "reason": "Same Colossus 3 appeal finding as the accepted KVOA items (planned:spacex-colossus-3 stage stalled).",
+      "sources": []
     },
     "f8b0f7e65663c026f0d2d535b224bf868d9da58c17a20eb2678aafe8f99de1e1": {
       "outcome": "duplicate",
