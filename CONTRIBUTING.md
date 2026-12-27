@@ -30,7 +30,11 @@ pull request (the `QA gate` check), except the export checks, which need the dat
 - The research tests and validator pass:
   `python3 -m unittest discover -s .agents/skills/frontier-research/scripts -p 'test_*.py'` and
   `python3 .agents/skills/frontier-research/scripts/validate_updates.py`.
-- The engine still imports: `uv run python -c "import engine.server"`.
+- The engine compiles and imports: `uv run python -m compileall -q engine scripts .github/scripts` and
+  `uv run python -c "import engine.server"`.
 - The site type-checks and builds: `cd site && npm run build`.
 - An export still passes the checks against the last one:
   `python -m engine.checks --new <new export> --old <old export>`.
+
+The maintainer can make the `QA gate` check block merging by requiring it on `main` under
+Settings → Rules.
