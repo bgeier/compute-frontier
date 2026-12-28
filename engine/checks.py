@@ -302,6 +302,12 @@ def check_schema(rep: Report, d: Path) -> dict:
         _fields(p, "top level", status, {
             "sources": lambda v: isinstance(v, dict) and bool(v), "exported_at": _str,
             "public": lambda b: isinstance(b, bool), "dossiers": lambda v: isinstance(v, int)})
+        if "power_totals" in status:          # exports before this was added don't have it
+            _fields(p, "power_totals", status["power_totals"], {
+                "companies": lambda v: isinstance(v, list) and bool(v),
+                "mw": lambda v: isinstance(v, dict) and all(
+                    isinstance(v.get(k), int) and v[k] >= 0 for k in ("operational", "building", "planned", "paused")),
+                "sites": lambda v: isinstance(v, dict), "through": _str})
         for src, v in (status.get("sources") or {}).items() if isinstance(status.get("sources"), dict) else ():
             _fields(p, f"sources.{src}", v, {"sites": lambda x: isinstance(x, int)})
         if isinstance(status.get("dossiers"), int) and status["dossiers"] != len(ids):

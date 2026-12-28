@@ -87,7 +87,7 @@ def export(out: Path) -> dict:
     sizes["connections.json"] = _dump(out, "connections.json", connections.geojson())
     sizes["power.json"] = _dump(out, "power.json", power.geojson())
     status = {**dc.status(), "exported_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
-              "public": dc.PUBLIC, "dossiers": n,
+              "public": dc.PUBLIC, "dossiers": n, "power_totals": scalers.power_totals(),
               "source_dates": _source_dates()}
     status.pop("refreshing", None)
     sizes["status.json"] = _dump(out, "status.json", status)
