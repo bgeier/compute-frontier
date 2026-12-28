@@ -1,4 +1,4 @@
-# compute-atlas
+# Compute Frontier
 
 A map and monitor of the AI compute build-out: every known data center (Epoch AI's AI campuses,
 OpenStreetMap, PeeringDB), a dossier per site, and yearly Sentinel-2 imagery to watch construction.
@@ -6,7 +6,7 @@ The Python engine (`engine/`, FastAPI) builds the atlas; the local UI is a page 
 Osiris Next.js app at `/atlas`, and `site/` is the static public build.
 Intent and plan: issue #1 and `docs/SPEC-poc.md`.
 
-Remote: `origin` is bgeier/compute-atlas.
+Remote: `origin` is bgeier/compute-frontier.
 
 ## Commands
 

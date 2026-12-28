@@ -1,4 +1,4 @@
-"""compute-atlas API: the data center atlas (sites, dossiers, scalers, connections, power plants)."""
+"""Compute Frontier API: the data center atlas (sites, dossiers, scalers, connections, power plants)."""
 from __future__ import annotations
 
 import asyncio
@@ -21,11 +21,11 @@ log = logging.getLogger("atlas.server")
 async def lifespan(app: FastAPI):
     from . import datacenters
     datacenters.start()  # the data center atlas: Epoch AI, OpenStreetMap, PeeringDB (weekly)
-    log.info("compute-atlas engine up on %s:%s", CONFIG.engine_host, CONFIG.engine_port)
+    log.info("Compute Frontier engine up on %s:%s", CONFIG.engine_host, CONFIG.engine_port)
     yield
 
 
-app = FastAPI(title="compute-atlas engine", version=__version__, lifespan=lifespan)
+app = FastAPI(title="Compute Frontier engine", version=__version__, lifespan=lifespan)
 app.add_middleware(CORSMiddleware, allow_origins=CONFIG.cors_origins, allow_methods=["*"], allow_headers=["*"])
 
 

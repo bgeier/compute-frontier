@@ -1,4 +1,4 @@
-# compute-atlas: plan for a public site
+# Compute Frontier: plan for a public site
 
 Status: draft, November 2026; hosting moved to GitHub Pages on 28 November 2026. Builds on `docs/SPEC-poc.md` (what exists) and issue #1 (intent).
 Tracked on GitHub as one north star issue (#10), one issue per milestone (M1–M7 below), and task

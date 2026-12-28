@@ -1,4 +1,4 @@
-# compute-atlas: PoC spec
+# Compute Frontier: PoC spec
 
 Status: draft for the first proof of concept. Background and findings: issue #1 (spike).
 

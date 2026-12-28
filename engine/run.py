@@ -1,4 +1,4 @@
-"""Boot the compute-atlas engine (FastAPI + the atlas's background source refresh)."""
+"""Boot the Compute Frontier engine (FastAPI + the atlas's background source refresh)."""
 from __future__ import annotations
 
 import uvicorn

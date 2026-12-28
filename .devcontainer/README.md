@@ -1,6 +1,6 @@
-# compute-atlas dev container
+# Compute Frontier dev container
 
-Runs compute-atlas (the engine + Osiris with the atlas page) in Docker so nothing but Docker
+Runs Compute Frontier (the engine + Osiris with the atlas page) in Docker so nothing but Docker
 Desktop touches the Mac.
 
 ## Open it

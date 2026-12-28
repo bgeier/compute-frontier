@@ -1,5 +1,5 @@
 /**
- * compute-atlas, the static site (issue #15).
+ * Compute Frontier, the static site (issue #15).
  * Every known data center on one map (Epoch AI campuses, researched pipeline projects,
  * OpenStreetMap), and a dossier per campus. Ported from integrations/osiris/atlas-page.tsx: the
  * engine endpoints it fetched are now files under data/, written by engine/export.py.

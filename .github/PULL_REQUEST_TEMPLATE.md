@@ -1,4 +1,4 @@
-<!-- Thanks for contributing to Compute Atlas. -->
+<!-- Thanks for contributing to Compute Frontier. -->
 
 ## What and why
 <!-- What does this PR change, and why? Link the issue (e.g. "Closes #12"). -->

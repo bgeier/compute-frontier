@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Starts the compute-atlas engine (:8088) and the Osiris UI with the atlas (:3000) in this container.
+# Starts the Compute Frontier engine (:8088) and the Osiris UI with the atlas (:3000) in this container.
 set -euo pipefail
 
 cd "$(dirname "$0")/.."

@@ -1,4 +1,4 @@
-"""Central configuration for the compute-atlas engine (env settings, read once at import)."""
+"""Central configuration for the Compute Frontier engine (env settings, read once at import)."""
 from __future__ import annotations
 
 import os

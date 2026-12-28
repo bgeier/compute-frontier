@@ -1,7 +1,7 @@
 'use client';
 
 /**
- * compute-atlas — /atlas
+ * Compute Frontier — /atlas
  * Every known data center on one map (Epoch AI campuses, OpenStreetMap, PeeringDB), and a dossier
  * per site with yearly Sentinel-2 cloudless imagery to watch construction. Data comes from the
  * engine (engine/datacenters.py) through the /api/engine proxy. See docs/SPEC-poc.md.
@@ -370,7 +370,7 @@ function Dossier({ id, onClose }: { id: string; onClose: () => void }) {
         {s.part_of && row('Part of', s.part_of.replace(/^epoch:/, '') + ' (Epoch AI campus)')}
         {s.reported_users?.length > 0 && (<>
           <h3 style={{ fontSize: 13, fontWeight: 600, margin: '14px 0 2px' }}>Reported users</h3>
-          <div style={{ fontSize: 10, color: '#6b7280', marginBottom: 6 }}>Not in Epoch's data: researched by compute-atlas from the sources linked.</div>
+          <div style={{ fontSize: 10, color: '#6b7280', marginBottom: 6 }}>Not in Epoch's data: researched by Compute Frontier from the sources linked.</div>
           {s.reported_users.map((r: any, i: number) => (
             <div key={i} style={{ fontSize: 12, padding: '6px 0', borderTop: '1px solid #1c212c' }}>
               <div style={{ display: 'flex', gap: 6, alignItems: 'baseline', flexWrap: 'wrap' }}>
@@ -861,8 +861,8 @@ export default function AtlasPage() {
           m.on('mouseleave', layer, () => popup.remove());
         }
         const linkLabel = (p: any) => p.kind === 'hq' ? `${p.company} headquarters, ${p.hq}`
-          : p.role === 'parent' ? `${p.company} → parent ${p.parent} (${p.origin === 'override' ? 'compute-atlas' : 'Wikidata'})`
-          : `${p.company} → ${p.site}: ${p.role}, ${p.evidence}${p.origin === 'reported' ? ' (compute-atlas research)' : ' (Epoch AI)'}${p.disputed === true || p.disputed === 'true' ? ', denied by the operator' : ''}`;
+          : p.role === 'parent' ? `${p.company} → parent ${p.parent} (${p.origin === 'override' ? 'Compute Frontier' : 'Wikidata'})`
+          : `${p.company} → ${p.site}: ${p.role}, ${p.evidence}${p.origin === 'reported' ? ' (Compute Frontier research)' : ' (Epoch AI)'}${p.disputed === true || p.disputed === 'true' ? ', denied by the operator' : ''}`;
         m.on('mousemove', 'plants', (e: any) => {
           const p = e.features[0].properties;
           const div = document.createElement('div');
@@ -963,7 +963,7 @@ export default function AtlasPage() {
       <div ref={el} style={{ position: 'absolute', inset: 0 }} />
       <div style={{ position: 'absolute', top: 12, left: 12, width: 300, maxWidth: 'calc(100% - 24px)', zIndex: 5,
                     background: 'rgba(12,14,20,0.92)', border: '1px solid #262b36', borderRadius: 8, padding: 12 }}>
-        <div style={{ fontWeight: 700, letterSpacing: 1 }}>COMPUTE ATLAS</div>
+        <div style={{ fontWeight: 700, letterSpacing: 1 }}>COMPUTE FRONTIER</div>
         <div style={{ fontSize: 11, color: '#9aa4b2', marginBottom: 8 }}>Known data centers, and how they grow</div>
         <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search name, operator, country"
           style={{ width: '100%', padding: '6px 8px', borderRadius: 6, background: '#151924', border: '1px solid #262b36', fontSize: 13 }} />
@@ -1015,7 +1015,7 @@ export default function AtlasPage() {
               </label>))}
             <div style={{ fontSize: 10, color: '#6b7280', marginTop: 2 }}>
               Lines run to company headquarters, not to where the compute is used. Epoch AI's owners and users, plus users
-              compute-atlas researched (open a campus for sources). Hover a line for its evidence.
+              Compute Frontier researched (open a campus for sources). Hover a line for its evidence.
               {linkData?.no_hq?.length > 0 && ` No headquarters set for: ${linkData.no_hq.join(', ')}.`}
             </div>
           </div>)}
