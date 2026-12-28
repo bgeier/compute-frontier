@@ -1,0 +1,81 @@
+# The QA gate: every pull request into main runs the checks CONTRIBUTING.md asks for, so a broken
+# engine import, a failing research test or a site type error shows on the PR instead of after the
+# merge, when deploy.yml is the first thing to build the site.
+#
+# Needs no secrets and touches no branch. To make it block merging, require the "QA gate" check on
+# main (repository settings, Rules); see CONTRIBUTING.md.
+name: pr checks
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: pr-checks-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+defaults:
+  run:
+    shell: bash
+jobs:
+  qa:
+    name: QA gate
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      # Standard library only, so these run before anything is installed.
+      - name: Research tests and data validator
+        run: |
+          python3 -m unittest discover -s .agents/skills/frontier-research/scripts -p 'test_*.py'
+          python3 .agents/skills/frontier-research/scripts/validate_updates.py
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v6
+
+      # --locked fails when pyproject.toml changed without updating uv.lock.
+      - name: Install engine dependencies
+        run: uv sync --locked
+
+      - name: Engine compiles and imports
+        run: |
+          uv run python -m compileall -q engine scripts .github/scripts
+          uv run python -c "import engine.server"
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: lts/*
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+
+      - name: Install site dependencies
+        working-directory: site
+        run: npm ci
+
+      # The published data, as deploy.yml uses it, so the prerender writes the campus pages and
+      # preview images too. Read-only; nothing is pushed.
+      - name: Check out the data branch
+        id: data
+        continue-on-error: true
+        uses: actions/checkout@v4
+        with:
+          ref: data
+          path: data
+
+      - name: Copy published data into site/public/data
+        run: |
+          if [ "${{ steps.data.outcome }}" = success ] && [ -d data/published ]; then
+            mkdir -p site/public/data
+            cp -R data/published/. site/public/data/
+          else
+            echo "::notice::No published data on the 'data' branch; the build skips campus pages."
+          fi
+
+      # tsc --noEmit, vite build, then prerender, as deploy.yml runs it.
+      - name: Site type-checks and builds
+        working-directory: site
+        env:
+          ATLAS_BASE: /compute-frontier/
+        run: npm run build
