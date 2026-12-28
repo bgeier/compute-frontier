@@ -5,7 +5,35 @@
     <link>https://bgeier.github.io/compute-frontier/</link>
     <description>Weekly change log of the AI compute build-out: campuses, status, owners, scalers.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Changes 2026-12-28: 10 changes</title>
+      <link>https://bgeier.github.io/compute-frontier/</link>
+      <guid isPermaLink="false">compute-atlas-changes-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>## Compute Frontier changes, 2026-12-28
+
+### Timeline
+
+- **Colossus 2**, new entry 2026-12-09: “A PNAS study by MIT and Carbon Mapper used NASA TEMPO satellite data to estimate NOx from the gas turbines powering Colossus 2, at a generating site about a mile south of the campus. Emissions rose after operations began in January 2026, a…” (Compute Frontier research) ([source](https://www.pnas.org/doi/10.1073/pnas.2629795123))
+- **Huawei Horinger**, projected entry now past 2026-12-22: “In the West Zone, Building 2 is operational (estimate). A local government announcement said a "completion acceptance filing" was completed for Building 2 around September 23, 2026, "marking a critical step toward the project's entry into…” (inferred `**`); 270 MW, 104k H100e
+- **Huawei Horinger** MW: 170 → 216 (+46)
+- **Huawei Horinger** H100e: 81k → 104k (+23k)
+- **Huawei Horinger** capex: $6.44B → $8.20B (+$1.76B)
+
+### Surroundings
+
+- **CoreWeave Marble NC**: new air permit nearby, CORE SCIENTIFIC, INC. (0.3 km)
+- **Meta Hyperion**: new air permit nearby, ENTERGY LOUISIANA LLC - FRANKLIN FARMS POWER STATION (FFPS) (3.1 km, power plant)
+- **OpenAI Stargate Abilene**: new air permit nearby, CROWN CORK AND SEAL (3.3 km)
+- **QTS Cedar Rapids**: new air permit nearby, HEAVISIDE LLC (2.7 km, data center)
+- **xAI QTS Atlanta**: new air permit nearby, GEORGIA INSTITUTE OF TECHNOLOGY (2.5 km)
+
+**Totals:** 113 campuses (+0), 12.88 GW operational (+0.05), 17.51M H100e (+0.02M)
+
+Basis marks: cited (no mark), `**` inferred by Epoch, `†` observed (usually imagery).
+</description>
+    </item>
     <item>
       <title>Changes 2026-12-21: 9 changes</title>
       <link>https://bgeier.github.io/compute-frontier/</link>
