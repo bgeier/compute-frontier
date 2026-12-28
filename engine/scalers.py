@@ -322,7 +322,9 @@ def power_totals() -> dict:
     paused       stalled sites, reported apart; cancelled ones are left out
 
     Uses the timelines' "Power (MW)", total facility power. An Epoch campus's own power_mw is IT power
-    only, so the two don't add up. Pipeline projects count when a scaler is their confident or likely user.
+    only, so the two don't add up. Epoch owners count at any confidence, as in _build. Pipeline projects
+    name a developer rather than an owner, so they count when a scaler is their confident or likely user;
+    their MW are the announced figures.
     """
     today = date.today().isoformat()
     owners = {n for s in SCALERS.values() for n in s["owners"]}
@@ -334,13 +336,7 @@ def power_totals() -> dict:
                    for u in s.get("users") or [])
 
     mw = {"operational": 0.0, "building": 0.0, "planned": 0.0, "paused": 0.0}
-    n = dict.fromkeys(mw, 0)
-    unknown, through = 0, today
-
-    def add(key: str, value: float) -> None:
-        if value > 0:
-            mw[key] += value
-            n[key] += 1
+    through = today
 
     for s in filter(None, map(dc.get, dc.ids("epoch"))):
         if s.get("status") == "cancelled" or not (
@@ -348,20 +344,17 @@ def power_totals() -> dict:
             continue
         steps = [t for t in s.get("timeline") or [] if t.get("date") and t.get("power_mw") is not None]
         now = _at(steps, date.today(), "power_mw")
-        add("operational", now)
+        mw["operational"] += now
         if steps and steps[-1]["date"] > today and steps[-1]["power_mw"] > now:
             key = {"planned": "planned", "stalled": "paused"}.get(s.get("status"), "building")
-            add(key, steps[-1]["power_mw"] - now)
+            mw[key] += steps[-1]["power_mw"] - now
             through = max(through, steps[-1]["date"])
     for s in filter(None, map(dc.get, dc.ids("pipeline"))):
         if s.get("status") == "cancelled" or not used_by(s, builders):
             continue
-        if s.get("power_mw") is None:
-            unknown += 1
-            continue
-        add({"under construction": "building", "stalled": "paused"}.get(s.get("status"), "planned"), s["power_mw"])
-    return {"as_of": today, "companies": list(SCALERS), "mw": {k: round(v) for k, v in mw.items()},
-            "sites": n, "sites_without_mw": unknown, "through": through[:4]}
+        key = {"under construction": "building", "stalled": "paused"}.get(s.get("status"), "planned")
+        mw[key] += s.get("power_mw") or 0          # some projects have no announced figure
+    return {"companies": list(SCALERS), "mw": {k: round(v) for k, v in mw.items()}, "through": through[:4]}
 
 
 def summary() -> dict:

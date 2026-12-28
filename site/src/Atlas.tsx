@@ -1066,8 +1066,8 @@ function PowerTotals({ t }: { t: any }) {
         <p style={{ marginTop: 4 }}><b>Operational</b>: online now, by Epoch AI's estimates. <b>Building</b>: still to come at campuses
           already under way, as Epoch projects through {t.through}, plus researched projects under construction. <b>Planned</b>:
           announced or in permitting{t.mw.paused > 0 && `; another ${gw(t.mw.paused)} is stalled and not counted`}.</p>
-        <p style={{ marginTop: 4 }}>Total site power, cooling included. Covers the AI campuses tracked here, not these companies' whole
-          fleets. Not changed by the filters below. <a href={`${BASE}methodology/#power-totals`} style={{ color: '#9aa4b2' }}>How it's counted</a></p>
+        <p style={{ marginTop: 4 }}>Epoch's figures are total site power, cooling included; other projects are as announced. Covers the AI
+          campuses tracked here, not these companies' whole fleets. Not changed by the filters below. <a href={`${BASE}methodology/#power-totals`} style={{ color: '#9aa4b2' }}>How it's counted</a></p>
       </details>
     </section>
   );
