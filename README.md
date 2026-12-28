@@ -27,6 +27,11 @@ Each campus dossier shows:
   projected, so readers can see what rests on what.
 - **Owners and users:** Epoch's confidence for each, and our separately sourced reported users. Disputed
   claims are flagged.
+- **Power source:** how the site gets its power where we have researched it: grid, new utility gas
+  plants built for it, its own gas generation behind the meter (turbines, engines or gas fuel cells,
+  temporary turbines included) or other dedicated generation. Each part is marked confirmed or reported
+  and cites the pages read (`engine/data/power_source.json`); anything not listed is unknown. The map's
+  Power filter shows these sites.
 - **Power nearby:** generation within 10 and 50 km by fuel, plants next to the campus and when they
   came online, and what is planned. A plant is called "possibly built for the campus" only when its
   name or timing points that way. That is a timing and location match, not proof of a contract.

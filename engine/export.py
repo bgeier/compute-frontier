@@ -78,6 +78,10 @@ def export(out: Path) -> dict:
     sizes["osm.json"] = _dump(out, "osm.json", fc(by.get("osm", [])))
     if not dc.PUBLIC:
         sizes["peeringdb.json"] = _dump(out, "peeringdb.json", fc(by.get("peeringdb", [])))
+    from . import power_source
+    for msg in power_source.problems() + [f"{sid}: no such site" for sid in power_source.kinds_by_site()
+                                          if dc.get(sid) is None]:
+        log.warning("power_source.json: %s", msg)
     n = 0
     for s in dc.all_sites():
         if s["source"] in DOSSIER_SOURCES:
@@ -116,7 +120,8 @@ that makes them is MIT-licensed; the data stays under each source's own terms:
 - Wikidata: CC0
 - US Energy Information Administration (EIA-860M, EIA-861), SEC EDGAR, EPA ECHO and the FCC
   Census Block API: US government works, public domain
-- `engine/data/planned.json`, `engine/data/underwater.json`, `engine/data/reported_users.json` and `engine/data/epoch_research.json`: our own
+- `engine/data/planned.json`, `engine/data/underwater.json`, `engine/data/reported_users.json`, `engine/data/epoch_research.json`
+  and `engine/data/power_source.json`: our own
   research, each entry citing the pages it comes from
 
 Claims about companies cite their sources, and unconfirmed ones say "reported". Corrections:

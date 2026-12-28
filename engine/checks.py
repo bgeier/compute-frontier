@@ -168,7 +168,10 @@ GEOMETRIES = {"connections.json": ("LineString", "Point")}
 
 DOSSIER = {"id": _str, "source": lambda s: s in CAMPUS_SOURCES or s == "underwater", "name": _str, "lat": _num, "lon": _num,
            "status": _str, "power_mw": _opt_num}
-DOSSIER_OPTIONAL = {"timeline": lambda t: isinstance(t, list), "sources": lambda t: isinstance(t, list)}
+DOSSIER_OPTIONAL = {"timeline": lambda t: isinstance(t, list), "sources": lambda t: isinstance(t, list),
+                    "power_source": lambda v: v is None or (isinstance(v, dict) and isinstance(v.get("parts"), list)
+                                                            and isinstance(v.get("kinds"), list))}
+FEATURE_OPTIONAL = {"pw": _opt_str}     # researched power source kinds, comma-joined (engine/power_source.py)
 SCALER = {"sec": lambda b: isinstance(b, bool), "campuses": lambda n: isinstance(n, int),
           "campus_ids": lambda v: isinstance(v, list), "quarters": lambda v: isinstance(v, list)}
 QUARTER = {"q": lambda q: isinstance(q, str) and len(q) == 6 and q[4] == "Q", "power_mw": _opt_num}
@@ -249,7 +252,8 @@ def check_schema(rep: Report, d: Path) -> dict:
                 spec = (FEATURE_PROPS["connections.json hq"] if name == "connections.json" and gtype == "Point"
                         else FEATURE_PROPS["connections.json parent"] if name == "connections.json" and role == "parent"
                         else FEATURE_PROPS[name])
-                _fields(p, where, f.get("properties"), spec)
+                _fields(p, where, f.get("properties"), spec,
+                        FEATURE_OPTIONAL if name in ("campuses.json", "underwater.json") else None)
         p.close()
 
     # One dossier per campus or underwater site, at the path the app derives from its id.

@@ -441,8 +441,9 @@ def _load() -> None:
 def geojson() -> dict:
     if not _sites:
         _load()
-    from . import surroundings
+    from . import power_source, surroundings
     cells = _read("surroundings/water_cells.json", {})
+    pw = power_source.kinds_by_site()
     feats = []
     for s in _sites.values():
         if s.get("lat") is None or s.get("lon") is None:
@@ -453,6 +454,7 @@ def geojson() -> dict:
                       "properties": {**{k: s.get(k) for k in ("id", "source", "name", "operator", "country",
                                                               "power_mw", "status")},
                                      "ws": ws, "wr": wr,     # water stress / overall water risk, 0-4
+                                     **({"pw": pw[s["id"]]} if s["id"] in pw else {}),   # researched power source kinds
                                      **({"part_of": s["part_of"]} if s.get("part_of") else {}),
                                      **({"dup_of": s["dup_of"]} if s.get("dup_of") else {})}})
     return {"type": "FeatureCollection", "features": feats}
@@ -477,8 +479,11 @@ def ids(source: str) -> list[str]:
 
 
 def dossier(site_id: str) -> dict | None:
-    """The full record, plus what surrounds an Epoch campus (water, air permits, NO2)."""
+    """The full record, its researched power source, plus what surrounds an Epoch campus (water, air permits, NO2)."""
     s = get(site_id)
+    if s:
+        from . import power_source
+        s = {**s, "power_source": power_source.for_site(site_id)}
     if s and s["source"] == "epoch":
         from . import surroundings
         from . import connections, power, utility
