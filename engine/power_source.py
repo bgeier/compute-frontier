@@ -12,6 +12,9 @@ A site that isn't listed is unknown. The nearby-plant and utility sections of a 
 (engine/power.py, engine/utility.py) are context by location; this file is what sources say.
 
     python -m engine.power_source     # check the file's format
+
+The QA gate runs the same check, plus site ids and source URLs, in
+.agents/skills/frontier-research/scripts/validate_updates.py.
 """
 from __future__ import annotations
 

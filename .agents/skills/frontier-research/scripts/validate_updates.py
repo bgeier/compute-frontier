@@ -54,9 +54,19 @@ def validate(root=Path(".")):
             require("disputed" not in entry or type(entry["disputed"]) is bool, f"{site_id}: disputed flag")
             iso_day(entry["as_of"])
             validate_sources(entry["sources"], site_id)
+    from engine import power_source
+    sites = json.loads((root/"engine/data/power_source.json").read_text())["sites"]
+    bad = power_source.problems(sites)
+    require(not bad, "power_source.json: " + "; ".join(bad))
+    for site_id, rec in sites.items():
+        require(bool(EPOCH_ID.fullmatch(site_id)) or site_id in ids, f"{site_id}: power source for an unknown site")
+        iso_day(rec["as_of"])
+        for i, part in enumerate(rec["parts"]):
+            validate_sources(part["sources"], f"{site_id} power source part {i + 1}")
     updates = load(root / "engine/data/epoch_research.json")
     print(f"Validated research for {len(updates)} Epoch campuses and reported users for {len(reported)}")
     print(f"Validated {len(projects)} projects and {len(ledger['decisions'])} news decisions")
+    print(f"Validated power sources for {len(sites)} sites")
 
 if __name__ == "__main__":
     validate()

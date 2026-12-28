@@ -331,7 +331,6 @@ function PowerNearby({ p }: { p: any }) {
   </>);
 }
 
-/** Sources without a dossier file (OSM, PeeringDB): what the map knows, and a link to the source. */
 // How a site gets its power (engine/power_source.py): hand research, each part with its own sources.
 const POWER_KINDS: { key: string; label: string; color: string; help: string }[] = [
   { key: 'onsite_gas', label: 'Own gas generation', color: '#ff7a59',
@@ -383,6 +382,7 @@ function PowerSource({ ps }: { ps: any }) {
   </>);
 }
 
+/** Sources without a dossier file (OSM, PeeringDB): what the map knows, and a link to the source. */
 function fromMap(f: Feature): any {
   const p = f.properties;
   const [lon, lat] = f.geometry.coordinates;
@@ -1285,12 +1285,13 @@ export default function Atlas() {
       m.setLayoutProperty('power-ring', 'visibility', powerF ? 'visible' : 'none');
       const kinds = POWER_FILTERS.find((x) => x.key === powerF)?.kinds || [];
       const pw = ['concat', ',', ['coalesce', ['get', 'pw'], ''], ','];
-      const f: any[] = ['all', ['has', 'pw'], ['any', ...kinds.map((k) => ['in', `,${k},`, pw])]];
+      const f: any[] = ['all', ['has', 'pw'], ['any', ...kinds.map((k) => ['in', `,${k},`, pw])],
+        ['in', ['get', 'source'], ['literal', SOURCES.filter((x) => on[x.key]).map((x) => x.key)]]];
       if (water) f.push(['>=', ['coalesce', ['get', water], -9], 3]);
       if (!showParts) f.push(['!', ['has', 'part_of']], ['!', ['has', 'dup_of']]);
       m.setFilter('power-ring', f);
     }
-  }, [water, powerF, showParts, ready]);
+  }, [water, powerF, showParts, on, ready]);
   useEffect(() => {
     if (plants && !plantData) getJSON('power.json').then(setPlantData).catch(() => {});
     const m = map.current; if (!m) return;
