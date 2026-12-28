@@ -42,7 +42,7 @@ SCALERS: dict[str, dict] = {
     "Meta": {"cik": "0001326801", "owners": ["Meta"]},
     "Oracle": {"cik": "0001341439", "owners": ["Oracle"]},
     "CoreWeave": {"cik": "0001769628", "owners": ["CoreWeave"]},
-    "SpaceX / xAI": {"cik": "0001181412", "owners": ["SpaceXAI"]},   # public since 2026; capex includes rockets and Starlink
+    "SpaceX / xAI": {"cik": "0001181412", "owners": ["SpaceXAI"], "aliases": ["SpaceX"]},   # public since 2026; capex includes rockets and Starlink
     "OpenAI": {"cik": None, "owners": ["OpenAI"], "users": ["OpenAI"]},
     "Anthropic": {"cik": None, "owners": ["Anthropic"], "users": ["Anthropic"]},
 }
@@ -310,6 +310,51 @@ def _delta(rows: list[dict], key: str) -> None:
         r[f"{key}_qoq_pct"] = None if v is None or not prev else round(100 * (v - prev) / abs(prev), 1)
         if v is not None:
             prev = v
+
+
+def power_totals() -> dict:
+    """Total site power (MW) of the SCALERS' campuses, by how far along it is; each campus counts once.
+
+    operational  online today at Epoch campuses, by Epoch's timelines (sites still being built included)
+    building     what Epoch still projects at campuses already under way, plus researched pipeline
+                 projects under construction
+    planned      Epoch campuses and pipeline projects where construction hasn't started
+    paused       stalled sites, reported apart; cancelled ones are left out
+
+    Uses the timelines' "Power (MW)", total facility power. An Epoch campus's own power_mw is IT power
+    only, so the two don't add up. Epoch owners count at any confidence, as in _build. Pipeline projects
+    name a developer rather than an owner, so they count when a scaler is their confident or likely user;
+    their MW are the announced figures.
+    """
+    today = date.today().isoformat()
+    owners = {n for s in SCALERS.values() for n in s["owners"]}
+    labs = {n for s in SCALERS.values() for n in s.get("users", [])}
+    builders = owners | labs | {n for s in SCALERS.values() for n in s.get("aliases", [])}
+
+    def used_by(s: dict, names: set[str]) -> bool:
+        return any(u["name"] in names and u.get("confidence") in ("confident", "likely", None)
+                   for u in s.get("users") or [])
+
+    mw = {"operational": 0.0, "building": 0.0, "planned": 0.0, "paused": 0.0}
+    through = today
+
+    for s in filter(None, map(dc.get, dc.ids("epoch"))):
+        if s.get("status") == "cancelled" or not (
+                any(o["name"] in owners for o in s.get("owners") or []) or used_by(s, labs)):
+            continue
+        steps = [t for t in s.get("timeline") or [] if t.get("date") and t.get("power_mw") is not None]
+        now = _at(steps, date.today(), "power_mw")
+        mw["operational"] += now
+        if steps and steps[-1]["date"] > today and steps[-1]["power_mw"] > now:
+            key = {"planned": "planned", "stalled": "paused"}.get(s.get("status"), "building")
+            mw[key] += steps[-1]["power_mw"] - now
+            through = max(through, steps[-1]["date"])
+    for s in filter(None, map(dc.get, dc.ids("pipeline"))):
+        if s.get("status") == "cancelled" or not used_by(s, builders):
+            continue
+        key = {"under construction": "building", "stalled": "paused"}.get(s.get("status"), "planned")
+        mw[key] += s.get("power_mw") or 0          # some projects have no announced figure
+    return {"companies": list(SCALERS), "mw": {k: round(v) for k, v in mw.items()}, "through": through[:4]}
 
 
 def summary() -> dict:

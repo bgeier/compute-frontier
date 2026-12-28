@@ -1045,6 +1045,34 @@ function GrowthPanel({ onClose }: { onClose: () => void }) {
   );
 }
 
+const gw = (mw: number) => (mw >= 1000 ? `${(mw / 1000).toFixed(1)} GW` : `${Math.round(mw)} MW`);
+
+/** Power online, on the way and planned for the tracked companies (engine/scalers.py power_totals). */
+function PowerTotals({ t }: { t: any }) {
+  const cells = [['Operational', 'operational', STATUS_COLOR.operational],
+    ['Building', 'building', STATUS_COLOR['under construction']], ['Planned', 'planned', STATUS_COLOR.planned]];
+  return (
+    <section aria-label="Hyperscaler power" style={{ marginBottom: 8, padding: '6px 8px', borderRadius: 6, background: '#151924', border: '1px solid #262b36' }}>
+      <dl style={{ display: 'flex', gap: 8, margin: 0 }}>
+        {cells.map(([label, key, color]) => (
+          <div key={key} style={{ flex: 1, minWidth: 0 }}>
+            <dt style={{ fontSize: 11, color: '#9aa4b2' }}><span style={{ color }}>●</span> {label}</dt>
+            <dd style={{ margin: 0, fontSize: 17, fontWeight: 700, whiteSpace: 'nowrap' }}>{gw(t.mw[key])}</dd>
+          </div>))}
+      </dl>
+      <details style={{ fontSize: 11, color: MUTED, marginTop: 2 }}>
+        <summary style={{ cursor: 'pointer' }}>AI campuses of {t.companies.length} hyperscalers and AI labs</summary>
+        <p style={{ marginTop: 4 }}>{t.companies.join(', ')}. Shared campuses count once.</p>
+        <p style={{ marginTop: 4 }}><b>Operational</b>: online now, by Epoch AI's estimates. <b>Building</b>: still to come at campuses
+          already under way, as Epoch projects through {t.through}, plus researched projects under construction. <b>Planned</b>:
+          announced or in permitting{t.mw.paused > 0 && `; another ${gw(t.mw.paused)} is stalled and not counted`}.</p>
+        <p style={{ marginTop: 4 }}>Epoch's figures are total site power, cooling included; other projects are as announced. Covers the AI
+          campuses tracked here, not these companies' whole fleets. Not changed by the filters below. <a href={`${BASE}methodology/#power-totals`} style={{ color: '#9aa4b2' }}>How it's counted</a></p>
+      </details>
+    </section>
+  );
+}
+
 export default function Atlas() {
   const el = useRef<HTMLDivElement>(null);
   const map = useRef<any>(null);
@@ -1349,6 +1377,7 @@ export default function Atlas() {
             {delayed && <RefreshDelay date={delayed} />}
             {latestRun && <span style={{ color: '#c3c9d4' }}>{delayed ? latestRun.date : runWhen(latestRun)}: {runSummary(latestRun)} →</span>}
           </button>)}
+        {status?.power_totals && <PowerTotals t={status.power_totals} />}
         <input value={q} onChange={(e) => setQ(e.target.value)} onKeyDown={onSearchKey} placeholder="Search name, operator, country" aria-label="Search sites"
           role="combobox" aria-autocomplete="list" aria-expanded={matches.length > 0} aria-controls="search-results"
           aria-activedescendant={act >= 0 && matches[act] ? `result-${act}` : undefined}
