@@ -19,6 +19,16 @@
     ],
     "epoch:colossus-2": [
       {
+        "id": "nox-permit-deviation-2026",
+        "date": "2026-11-06",
+        "as_of": "2026-12-28",
+        "summary": "MZX Tech, the SpaceX subsidiary that runs the Southaven power plant, told Mississippi's environment agency that one turbine had intermittently exceeded its permitted NOx limits from 31 October to 5 November, reaching nearly five times the limit for several hours on 4 November. It cited a potential malfunction with no cause yet found. Earthjustice obtained the notice through a records request and DeSmog reported it on 14 December. The agency has announced no finding or enforcement action.",
+        "sources": [
+          {"title": "DeSmog: SpaceXSI discloses ongoing air pollution violations at Colossus 2 (2026-12-14)", "url": "https://www.desmog.com/2026/12/14/elon-musk-spacexsi-air-pollution-violations-colossus2-ai-data-center/"},
+          {"title": "DeSoto County News: SpaceXSI reports Southaven turbine broke NOx permit limit (2026-12-22)", "url": "https://desotocountynews.com/mississippi-news/spacexsi-southaven-turbine-nox-permit"}
+        ]
+      },
+      {
         "id": "pnas-tempo-nox-2026",
         "date": "2026-12-09",
         "as_of": "2026-12-29",
@@ -56,13 +66,24 @@
         ]
       }
     ],
+    "epoch:openai-stargate-new-mexico": [
+      {
+        "id": "green-chile-pipeline-delay",
+        "date": "2026-12-18",
+        "as_of": "2026-12-28",
+        "summary": "Energy Transfer moved the start of its Green Chile gas pipeline, which will supply this campus, from 1 February to 17 May 2027, a day after federal regulators approved the 17.8-mile line. Construction is due to run from 28 January to 10 May 2027. No new opening date for the campus was given.",
+        "sources": [
+          {"title": "Pipeline & Gas Journal: Green Chile lateral delayed again, filing shows (2026-12-21)", "url": "https://pgjonline.com/news/2026/december/may-17-2027-green-chile-lateral-to-project-jupiter-data-center-delayed-again-filing-shows"}
+        ]
+      }
+    ],
     "epoch:openai-stargate-lordstown": [
       {
         "id": "softbank-ends-proof-of-concept",
         "date": "2026-12-16",
         "as_of": "2026-12-20",
         "status": "cancelled",
-        "upstream_status": "operational",
+        "upstream_status": "under construction",
         "summary": "SoftBank said it is \"done pursuing a proof-of-concept data center at Lordstown\", is winding down the work with an order to its builder SkyVault, and is evaluating options for the site. SkyVault had planned a 42 MW demonstration data center, due in service in 2027. No source shows operating capacity here. SoftBank called the wind-down orderly and said removing material will take time; the site is unlikely to become a data center but may instead make data center equipment: a separate Foxconn equipment-manufacturing effort at the plant is reportedly not covered by the order, though its future is unclear. Marked cancelled because SoftBank has ended the data center effort itself, not paused it.",
         "sources": [
           {"title": "WFMJ: SoftBank issues cease-and-desist on Lordstown data center project (Dec. 16)", "url": "https://www.wfmj.com/news/local-news/lordstown/softbank-issues-cease-and-desist-on-lordstown-data-center-project/article_29b506f2-53fc-4726-9f6d-f9f75c88c185.html"},

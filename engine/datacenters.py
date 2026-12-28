@@ -403,6 +403,7 @@ def _load() -> None:
     today = time.strftime("%Y-%m-%d", time.gmtime())
     retrieved = time.strftime("%Y-%m-%d", time.gmtime(epoch["fetched_at"])) if epoch.get("fetched_at") else None
     for s in epoch.get("sites", []):
+        s = campus_research.not_built(s, today)
         p = pts.get(s["name"])
         if p:
             notes = p.get("notes") or {}
