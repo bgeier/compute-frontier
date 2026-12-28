@@ -348,7 +348,7 @@ const POWER_FILTERS: { key: string; label: string; kinds: string[] }[] = [
   { key: 'gas', label: 'gas built for the campus (own or utility)', kinds: ['onsite_gas', 'utility_gas'] },
   { key: 'onsite_gas', label: 'own gas generation (behind the meter)', kinds: ['onsite_gas'] },
   { key: 'utility_gas', label: 'new utility gas plants', kinds: ['utility_gas'] },
-  { key: 'grid', label: 'grid supply confirmed', kinds: ['grid'] },
+  { key: 'grid', label: 'grid supply listed', kinds: ['grid'] },
   { key: 'any', label: 'any researched power source', kinds: POWER_KINDS.map((k) => k.key) },
 ];
 const powerMatch = (pw: string | undefined, f: string) => !f || (POWER_FILTERS.find((x) => x.key === f)?.kinds || [])
