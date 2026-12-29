@@ -484,6 +484,10 @@ def dossier(site_id: str) -> dict | None:
         from . import connections, power, utility
         s = {**s, "surroundings": surroundings.for_site(site_id), "reported_users": connections.reported_for(site_id),
              "power": power.for_site(s), "utility": utility.for_site(s)}
+    if s and s["source"] in ("epoch", "pipeline", "osm"):
+        from . import no2
+        if s["source"] != "osm" or site_id in no2.points():
+            s = {**s, "no2": no2.for_site(site_id)}
     return s
 
 
@@ -549,6 +553,12 @@ async def refresh(force: bool = False) -> None:
                 log.warning("wikidata companies refresh failed (%s: %s); keeping last cache", type(e).__name__, e)
             await _fetch_osm(c)
             _load()
+    # Outside the lock: the first fill takes hours, and nothing above should wait for it.
+    from . import no2
+    try:
+        await no2.refresh(minutes=float(os.environ.get("NO2_MINUTES") or 300))
+    except Exception as e:  # noqa: BLE001
+        log.warning("no2 refresh failed (%s: %s); keeping last cache", type(e).__name__, e)
 
 
 async def _loop() -> None:

@@ -43,6 +43,9 @@ jobs:
           uv run python -m compileall -q engine scripts .github/scripts
           uv run python -c "import engine.server"
 
+      - name: Engine tests
+        run: uv run python -m unittest discover -s tests
+
       - name: Set up Node
         uses: actions/setup-node@v4
         with:
@@ -72,6 +75,10 @@ jobs:
           else
             echo "::notice::No published data on the 'data' branch; the build skips campus pages."
           fi
+
+      # The NO2 component is shared: the site builds from a copy of the overlay's file.
+      - name: The two copies of No2.tsx match
+        run: diff -u integrations/osiris/No2.tsx site/src/No2.tsx
 
       # tsc --noEmit, vite build, then prerender, as deploy.yml runs it.
       - name: Site type-checks and builds

@@ -20,6 +20,7 @@ timeline entry behind a status change: date, text, basis and its mark). Kinds:
     timeline_new, timeline_past, estimate             timeline entries and MW / H100e / capex
     link_new, link_removed, link_evidence, dispute    owners, users and reported_users
     air_permit, no2_year                              surroundings
+    no2_alert                                         a two-week NO2 alert starts or ends (reviewed ones only, on the public site)
     scaler_quarter, scaler_figure, scorecard_rank     scalers.json
     capex_cash                                        a new filing puts capex above (or back below)
                                                       operating cash flow, per hyperscaler and in sum
@@ -318,6 +319,15 @@ def diff_surroundings(sid: str, name: str, do: dict, dn: dict) -> list[dict]:
         if yo and y.get("year") not in yo and (y.get("excess_pct") or 0) >= NO2_EXCESS_PCT:
             items.append(_item("no2_year", sid, name, None, {"year": y.get("year"), "excess_pct": y.get("excess_pct")},
                                date=str(y.get("year"))))
+    # Two-week alerts: news when one starts or stops, not when a campus is first measured.
+    no, nn = do.get("no2") or {}, dn.get("no2") or {}
+    if no.get("status") in ("none", "single", "small", "sustained", "review") and nn.get("status") == "sustained":
+        if no.get("status") != "sustained" or no.get("onset") != nn.get("onset"):
+            items.append(_item("no2_alert", sid, name, None, {"onset": nn.get("onset"), "ongoing": nn.get("ongoing")}, date=nn.get("onset")))
+        elif no.get("ongoing") and not nn.get("ongoing"):
+            items.append(_item("no2_alert", sid, name, "ongoing", {"onset": nn.get("onset"), "ongoing": False}, date=nn.get("onset")))
+        elif nn.get("ongoing") and not no.get("ongoing"):
+            items.append(_item("no2_alert", sid, name, "eased", {"onset": nn.get("onset"), "ongoing": True}, date=nn.get("onset")))
     return items
 
 
@@ -482,7 +492,7 @@ SECTIONS = (
     ("Status", ("status",)),
     ("Timeline", ("timeline_new", "timeline_past", "estimate")),
     ("Owners and users", ("link_new", "link_removed", "link_evidence", "dispute")),
-    ("Surroundings", ("air_permit", "no2_year")),
+    ("Surroundings", ("air_permit", "no2_year", "no2_alert")),
     ("Scalers", ("capex_cash", "scaler_quarter", "scaler_figure", "scorecard_rank")),
     ("Methodology", ("method",)),
     ("What's new in the view", ("view",)),
@@ -552,6 +562,10 @@ def line(it: dict) -> str:
         return f"**{name}**: new air permit nearby, {b.get('name')} ({b.get('km')} km" + (f", {b['flag']}" if b.get("flag") else "") + ")"
     if k == "no2_year":
         return f"**{name}**: NO₂ for {b.get('year')}" + (f", {b['excess_pct']:+.1f}% over background" if b.get("excess_pct") is not None else "")
+    if k == "no2_alert":
+        if b.get("ongoing"):
+            return f"**{name}**: satellite NO₂ is up" + (f" again, in a rise that began {b.get('onset')}" if a else f" since {b.get('onset')}")
+        return f"**{name}**: satellite NO₂ " + (f"rise that began {b.get('onset')} has eased" if a else f"rose from {b.get('onset')}, since eased")
     if k == "capex_cash":
         how = "above" if it.get("over") else "back below"
         return (f"**{name}**: capex went {how} operating cash flow in {b['q']}, ${b['capex_bn']:.1f}B vs ${b['ocf_bn']:.1f}B "

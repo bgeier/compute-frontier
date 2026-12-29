@@ -67,6 +67,10 @@ before the Monday refresh at **06:00 UTC** (1:00 a.m. EST, 2:00 a.m. EDT). The M
 refresh and deployment consume the reviewed changes through their existing paths. Remaining
 Sunday items stay in the queue.
 
+The review also covers satellite NO₂ alerts (step 3 of the skill). It drafts a verdict for each new alert in
+`engine/data/no2_reviews.json`, and merging the PR approves it: the next refresh then shows the alert on the
+public site. Until then the site says "Awaiting review".
+
 ## Epoch research data
 
 `engine/data/epoch_research.json` is keyed by existing `epoch:` campus IDs. Every record has

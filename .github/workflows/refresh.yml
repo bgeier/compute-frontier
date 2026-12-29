@@ -16,7 +16,7 @@ on:
       only:
         description: "Refresh just this part"
         type: choice
-        options: [all, scalers, power, surroundings]
+        options: [all, scalers, power, surroundings, no2]
         default: all
 
 permissions:
@@ -112,6 +112,9 @@ jobs:
           ATLAS_CONTACT: ${{ vars.ATLAS_CONTACT || secrets.ATLAS_CONTACT }}   # either works
           PUBLIC: "1"
           EARTHDATA_TOKEN: ${{ secrets.EARTHDATA_TOKEN }}
+          # Two-week NO2: a new half-month takes a few minutes. The first fill takes about three
+          # hours, spread over runs: it resumes from the cache (run by hand with only: no2).
+          NO2_MINUTES: ${{ needs.gate.outputs.only == 'no2' && '140' || '30' }}
         run: |
           args=(--out data/next --refresh)
           [ -n "$ONLY" ] && args+=(--only "$ONLY")

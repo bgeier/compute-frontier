@@ -19,6 +19,7 @@ Files written (paths match the engine endpoints the page used):
     scalers.json           growth panel and scorecard
     connections.json       owner/user lines to headquarters
     power.json             US power plants of 20 MW or more
+    no2.json               two-week NO2 change per campus (unreviewed alerts are held back in a public build)
     status.json            source counts, dedup counts, export time and build flags
 """
 from __future__ import annotations
@@ -27,6 +28,7 @@ import argparse
 import asyncio
 import json
 import logging
+import os
 import time
 from pathlib import Path
 
@@ -51,7 +53,7 @@ def _dump(out: Path, rel: str, data) -> int:
 
 
 async def _refresh(only: str | None) -> None:
-    from . import power, scalers, surroundings, utility
+    from . import no2, power, scalers, surroundings, utility
     if only == "scalers":
         await scalers.refresh()
     elif only == "power":
@@ -60,12 +62,15 @@ async def _refresh(only: str | None) -> None:
         await utility.refresh()
     elif only == "surroundings":
         await surroundings.refresh()
+    elif only == "no2":
+        dc._load()
+        await no2.refresh(minutes=float(os.environ.get("NO2_MINUTES") or 300))
     else:
         await dc.refresh()          # Epoch, OSM, geocoding, then scalers, surroundings, power and utility
 
 
 def export(out: Path) -> dict:
-    from . import connections, power, scalers
+    from . import connections, no2, power, scalers
     dc._load()
     geo = dc.geojson()
     by: dict[str, list] = {}
@@ -86,6 +91,7 @@ def export(out: Path) -> dict:
     sizes["scalers.json"] = _dump(out, "scalers.json", scalers.summary())
     sizes["connections.json"] = _dump(out, "connections.json", connections.geojson())
     sizes["power.json"] = _dump(out, "power.json", power.geojson())
+    sizes["no2.json"] = _dump(out, "no2.json", no2.summary())
     status = {**dc.status(), "exported_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
               "public": dc.PUBLIC, "dossiers": n, "power_totals": scalers.power_totals(),
               "source_dates": _source_dates()}
@@ -110,6 +116,9 @@ that makes them is MIT-licensed; the data stays under each source's own terms:
 - WRI Aqueduct 4.0: CC BY 4.0
 - NASA HAQAST / Copernicus Sentinel-5P NO2: Goldberg (GWU), 2024, NASA GES DISC,
   doi:10.5067/ACADNS5UBWPQ (contains modified Copernicus Sentinel data)
+- NASA TEMPO NO2 (L3 V04), NASA ASDC, doi:10.5067/IS-40E/TEMPO/NO2_L3.004: free to use with attribution.
+  Turned to the wind with ERA5 (contains modified Copernicus Climate Change Service information;
+  neither the European Commission nor ECMWF is responsible for this use) from Open-Meteo.com, CC BY 4.0
 - `imagery/` (on the data branch and the site): our yearly chips of each campus, made from
   Copernicus Sentinel-2 Level-2A data; contains modified Copernicus Sentinel data (year as in each
   image), free to use with this attribution
@@ -133,6 +142,11 @@ def _source_dates() -> dict:
         p = dc._path(name)
         if p.exists() and not (dc.PUBLIC and name == "peeringdb.json"):
             out[name] = time.strftime("%Y-%m-%d", time.gmtime(p.stat().st_mtime))
+    # The two-week NO2 cache is one file per window: the window's end is the honest date.
+    from . import no2
+    have = [str(b) for a, b in no2.windows() if dc._path(no2._file(a)).exists()]
+    if have:
+        out["no2 (latest window ends)"] = have[-1]
     osm = sorted((dc.DIR / "osm").glob("*.json")) if (dc.DIR / "osm").exists() else []
     if osm:
         out["osm (oldest region)"] = time.strftime("%Y-%m-%d", time.gmtime(min(p.stat().st_mtime for p in osm)))
@@ -143,7 +157,7 @@ def main(argv: list[str] | None = None) -> None:
     ap = argparse.ArgumentParser(prog="python -m engine.export", description=__doc__.split("\n\n")[0])
     ap.add_argument("--out", required=True, type=Path, help="directory to write the static data into")
     ap.add_argument("--refresh", action="store_true", help="refresh sources before exporting")
-    ap.add_argument("--only", choices=["scalers", "power", "utility", "surroundings"], help="refresh just this part")
+    ap.add_argument("--only", choices=["scalers", "power", "utility", "surroundings", "no2"], help="refresh just this part")
     args = ap.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(name)s %(levelname)s %(message)s")
     if args.refresh:

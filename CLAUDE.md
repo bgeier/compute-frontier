@@ -16,7 +16,7 @@ Remote: `origin` is bgeier/compute-frontier.
 - Engine health: `curl -s localhost:8098/health`; atlas sources: `curl -s localhost:8098/datacenters/status`
 - Static export: `uv run python -m engine.export --out <dir>`; checks and change log: `python -m engine.checks`, `python -m engine.changes` (see `.github/workflows/refresh.yml`)
 - Python deps: `uv sync` (inside the container).
-- Checks (what `.github/workflows/pr-checks.yml` runs on every PR): `python3 -m unittest discover -s .agents/skills/frontier-research/scripts -p 'test_*.py'`, `python3 .agents/skills/frontier-research/scripts/validate_updates.py`, `uv run python -m compileall -q engine scripts .github/scripts`, `uv run python -c "import engine.server"`, and `cd site && npm run build`.
+- Checks (what `.github/workflows/pr-checks.yml` runs on every PR): `python3 -m unittest discover -s .agents/skills/frontier-research/scripts -p 'test_*.py'`, `python3 .agents/skills/frontier-research/scripts/validate_updates.py`, `uv run python -m compileall -q engine scripts .github/scripts`, `uv run python -c "import engine.server"`, `uv run python -m unittest discover -s tests`, and `cd site && npm run build`.
 
 ## How we work
 
@@ -25,8 +25,8 @@ Remote: `origin` is bgeier/compute-frontier.
 
 ## Layout
 
-- `engine/`: `datacenters.py` (the atlas pipeline and cache in `runs/datacenters/`), the per-site enrichers (`power.py`, `utility.py`, `surroundings.py`, `scalers.py`, `connections.py`, `companies.py`, `dedup.py`, `imagery.py`, `xlsx.py`), `export.py` / `checks.py` / `changes.py` (the static build), `server.py` (API), `config.py` (env settings), `data/` (curated inputs).
-- `integrations/osiris/`: the overlay source: `atlas-page.tsx` (becomes `/atlas`, with its title in `atlas-layout.tsx`) and the `/api/engine` proxy route, copied into Osiris. `INSTALL.md` maps each file to its destination.
+- `engine/`: `datacenters.py` (the atlas pipeline and cache in `runs/datacenters/`), the per-site enrichers (`power.py`, `utility.py`, `surroundings.py`, `no2.py` (two-week satellite NO₂ change; fill its cache with `python -m engine.no2`), `scalers.py`, `connections.py`, `companies.py`, `dedup.py`, `imagery.py`, `xlsx.py`), `export.py` / `checks.py` / `changes.py` (the static build), `server.py` (API), `config.py` (env settings), `data/` (curated inputs).
+- `integrations/osiris/`: the overlay source: `atlas-page.tsx` (becomes `/atlas`, with its title in `atlas-layout.tsx`) `No2.tsx` (NO₂ layer and panels; `site/src/No2.tsx` is a copy, keep them identical) and the `/api/engine` proxy route, copied into Osiris. `INSTALL.md` maps each file to its destination.
 - `vendor/osiris/`: Osiris checkout (gitignored), pinned to `OSIRIS_REF`. Generated; see below.
 - `site/`: the static Vite site published by `.github/workflows/deploy.yml`.
 - `runs/`: local engine caches (gitignored).

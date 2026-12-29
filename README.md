@@ -32,7 +32,10 @@ Each campus dossier shows:
   name or timing points that way. That is a timing and location match, not proof of a contract.
 - **Utility:** candidate utilities for the county and their commercial and industrial prices against the
   state average (EIA-861).
-- **Surroundings:** water stress of the river basin (WRI Aqueduct), air quality and NO₂.
+- **Surroundings:** water stress of the river basin (WRI Aqueduct), air quality and yearly NO₂.
+- **NO₂ change:** a satellite reading every two weeks for each North American campus, with an alert when the
+  air downwind of it holds clearly more NO₂ than before (`engine/no2.py`). It can spot large new gas
+  plants. It can't measure emissions or show that a rule was broken.
 - **The money:** a scorecard of the public companies paying for the build-out, from their SEC filings.
 
 ## How it stays current

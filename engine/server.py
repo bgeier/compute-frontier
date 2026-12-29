@@ -101,6 +101,13 @@ async def datacenters_power():
     return await asyncio.to_thread(power.geojson)
 
 
+@app.get("/datacenters/no2")
+async def datacenters_no2():
+    """Two-week satellite NO2 change at every covered campus, on one time axis (engine/no2.py)."""
+    from . import no2
+    return await asyncio.to_thread(no2.summary)
+
+
 @app.get("/datacenters/site/{site_id:path}")
 async def datacenters_site(site_id: str):
     """One site's full dossier record (ids look like epoch:colossus-2, osm:way/123, pdb:45)."""
