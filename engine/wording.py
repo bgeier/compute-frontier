@@ -10,27 +10,34 @@ _ABBREV = {"inc", "corp", "co", "ltd", "no", "st", "mt", "ft", "dr", "mr", "ms",
            "sept", "oct", "nov", "dec"}
 _END = re.compile(r"[.!?][\"'”’)\]]*(?=\s+[\"'“‘(\[]*[A-Z0-9])")
 MIN_SENTENCE = 40       # a shorter first sentence says too little on its own
+CUT = ("…", "[…]")      # how a shortened text ends: inside a sentence, or after a whole one
+
+
+def uncut(text: str) -> str:
+    """A shortened text without the mark that says so."""
+    return re.sub(r"\s*(\[…\]|…)$", "", text)
 
 
 def clip(text: str, n: int = 420) -> str:
-    """`text`, or as many whole sentences as fit in n characters. Only a text whose first sentence is
-    longer than that is cut inside it, at a word, with an ellipsis. Text that an earlier cut left
-    ending in an ellipsis is taken back to its last whole sentence too."""
+    """`text`, or as many whole sentences as fit in n characters and then "[…]", so a quote never
+    looks complete when it isn't. Only a text whose first sentence is longer than that is cut inside
+    it, at a word, with "…". Text that an earlier cut left inside a sentence is taken back to its
+    last whole one too."""
     s = " ".join(str(text).split())
-    if len(s) <= n and not s.endswith("…"):
+    if len(s) <= n and (s.endswith("[…]") or not s.endswith("…")):
         return s
-    end = 0
+    s, end = uncut(s), 0
     for m in _END.finditer(s):
-        if m.end() > n:
+        if m.end() > n - 4:
             break
         word = re.split(r"[\s(\"“]", s[:m.start()])[-1].lower()
         if s[m.start()] == "." and (word in _ABBREV or re.fullmatch(r"[a-z](\.[a-z])*", word)):
             continue            # "Inc." or an initial, as in "U.S."
         end = m.end()
     if end >= MIN_SENTENCE:
-        return s[:end]
-    if len(s) <= n:
-        return s
+        return s[:end] + " […]"
+    if len(s) < n:
+        return s + "…"
     return s[:n - 1].rsplit(" ", 1)[0].rstrip(" ,;:—–-") + "…"
 
 
@@ -44,7 +51,7 @@ def day(iso) -> str:
 
 
 _SMALL = {"of", "the", "and", "for", "at", "in", "to", "by", "on"}
-_SHORT = {"inc", "co", "new", "sun", "ave", "bay", "big", "red", "old", "san", "los", "las", "gas", "air", "oak", "ltd", "les", "one", "two", "mid"}
+_SHORT = {"inc", "co", "new", "sun", "ave", "bay", "big", "red", "old", "san", "los", "las", "gas", "air", "oak", "ltd", "les", "one", "two", "mid", "son", "no"}
 _ACRONYMS = {"GCDC", "COPT", "OPPD", "NOVEC", "VMEA", "NASA", "USPS"}
 
 
@@ -65,4 +72,4 @@ def plain_name(name) -> str:
             return w
         return w.capitalize()
     # Whole words of letters only: "IAD-130" and "SAT2" are codes.
-    return re.sub(r"\([^)]*\)|(?<![\w'])[A-Z]+(?![\w'])", lambda m: m[0] if m[0][0] == "(" else word(m), s)
+    return re.sub(r"\([^)]*\)|(?<![\w'])[A-Z]+(?:'S)?(?![\w'])", lambda m: m[0] if m[0][0] == "(" else word(m), s)

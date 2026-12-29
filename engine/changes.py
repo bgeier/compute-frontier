@@ -42,7 +42,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from xml.etree import ElementTree as ET
 
-from .wording import clip
+from .wording import CUT, clip, uncut
 
 REPO = "bgeier/compute-frontier"
 SITE_URL = "https://bgeier.github.io/compute-frontier/"
@@ -477,29 +477,40 @@ def _reworded(runs: list[dict], new: Export) -> list[dict]:
     """The log with our own research entries as they read now. The log keeps each entry's text, so
     without this a correction would reach the campus page but not the log, the feed or the email.
     A changed entry gets `reworded`, the date it changed. Epoch's entries stay as they were logged."""
-    def entry(e, sid):
-        if not isinstance(e, dict) or e.get("origin") != "compute-frontier":
+    def current(it):
+        """Our entry behind an item as the campus page has it now, or None when that isn't certain."""
+        e = it.get("entry" if it["kind"] == "status" else "after")
+        if not it.get("id") or not isinstance(e, dict) or e.get("origin") != "compute-frontier":
             return None
-        ours = [t for t in new.dossier(sid).get("timeline") or [] if t.get("origin") == "compute-frontier"]
+        d = new.dossier(it["id"])
+        # A status claim of ours is kept in status_override, never in the timeline.
+        ours = [d.get("status_override") or {}] if it["kind"] == "status" else d.get("timeline") or []
         # Entries logged before research_id was kept are matched by date, if only one of ours has it.
-        found = [t for t in ours if t.get("research_id") == e["research_id"]] if e.get("research_id") else \
-            [t for t in ours if t.get("date") == e.get("date")]
+        key = "research_id" if e.get("research_id") else "date"
+        found = [t for t in ours if t.get("origin") == "compute-frontier" and t.get(key) == e.get(key)]
         return found[0] if len(found) == 1 else None
 
     def fix(it):
-        field = "entry" if it.get("kind") == "status" else "after"
-        t = entry(it.get(field), it["id"]) if it.get("id") and it.get("kind") in ("status", "timeline_new", "timeline_past") else None
+        t = current(it) if it.get("kind") in ("status", "timeline_new", "timeline_past") else None
         if not t:
             return it
-        was, full = it[field], " ".join((t.get("status") or t.get("notes") or "").split())
-        now = _entry(t)
-        if not full or was.get("text") == now["text"]:
+        field = "entry" if it["kind"] == "status" else "after"
+        was, now, link = it[field], _entry(t), _first_link(t) or it.get("source")
+        full, logged = " ".join((t.get("status") or t.get("notes") or "").split()), was.get("text") or ""
+        if not full:
             return it
-        out = {**it, field: {**was, **{k: now[k] for k in ("text", "basis", "mark")}}}
-        if not full.startswith((was.get("text") or "").rstrip("…").rstrip()):       # else only cut at another place
+        # The same words cut at another place aren't a correction.
+        recut = logged.endswith(CUT) and full.startswith(uncut(logged))
+        changed = (logged != now["text"] and not recut) or was.get("date") != now["date"] or it.get("source") != link
+        if not changed and logged == now["text"]:
+            return it
+        out = {**it, field: {**was, **{k: now[k] for k in ("date", "text", "basis", "mark")}}}
+        if link:
+            out["source"] = link
+        if "date" in it:
+            out["date"] = now["date"]
+        if changed:
             out["reworded"] = new.date
-            if _first_link(t):
-                out["source"] = _first_link(t)
         return out
     return [{**r, "items": [fix(it) for it in r.get("items") or []]} for r in runs]
 
@@ -568,7 +579,7 @@ NO2_VERDICT = {"other-source": " (likely another source nearby)", "unclear": " (
 
 
 def line(it: dict) -> str:
-    return _line(it) + (f" (text updated {it['reworded']})" if it.get("reworded") else "")
+    return _line(it) + (f" (updated {it['reworded']})" if it.get("reworded") else "")
 
 
 def _line(it: dict) -> str:

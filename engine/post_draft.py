@@ -75,7 +75,11 @@ def notable(it: dict) -> tuple[float, str] | None:
         d = _f(it.get("delta"))
         if abs(d) < 50:
             return None
-        return 40 + min(abs(d), 2000) / 20, f"{name}: {'Epoch AI' if str(it.get('id')).startswith('epoch:') else 'Compute Frontier'} {'raised' if d >= 0 else 'cut'} its power estimate from {_mw(a)} to {_mw(b)}"
+        if str(it.get("id")).startswith("epoch:"):
+            what = f"Epoch AI {'raised' if d >= 0 else 'cut'} its power estimate"
+        else:                                   # may be a figure the developer or a filing stated
+            what = "the power we list changed"
+        return 40 + min(abs(d), 2000) / 20, f"{name}: {what} from {_mw(a)} to {_mw(b)}"
     if k == "timeline_past":
         e = b or {}
         return 30 + min(_f(e.get("power_mw")), 2000) / 50, \
