@@ -21,7 +21,7 @@
     "2026-12-26": 144,
     "2026-12-27": 133,
     "2026-12-28": 144,
-    "2026-12-29": 338
+    "2026-12-29": 673
   },
   "feeds": {
     "canary-media": {
@@ -42,46 +42,81 @@
       "entries": 50,
       "kind": "rss",
       "matched": 50,
-      "new": 1,
+      "new": 0,
       "ok": true
     },
     "gdelt-headlines": {
       "coverage": "available",
-      "documents": 148106,
-      "downloaded_bytes": 22118394,
-      "entries": 117,
+      "documents": 80331,
+      "downloaded_bytes": 11291379,
+      "entries": 73,
       "expired_retry_minutes": 0,
       "kind": "gdelt-headlines",
-      "matched": 117,
-      "new": 109,
-      "next_minute": "2026-12-29T16:57:00+00:00",
+      "matched": 73,
+      "new": 66,
+      "next_minute": "2026-12-29T22:27:00+00:00",
       "ok": true,
       "outcomes": {
-        "published": 70,
-        "unpublished": 464
+        "published": 43,
+        "unpublished": 287
       },
-      "requested": 534,
+      "requested": 330,
       "retry_minutes": []
+    },
+    "google-brazil": {
+      "entries": 21,
+      "kind": "rss",
+      "matched": 21,
+      "new": 21,
+      "ok": true
     },
     "google-campus": {
       "entries": 100,
       "kind": "rss",
       "matched": 100,
-      "new": 17,
+      "new": 16,
+      "ok": true
+    },
+    "google-china-filings": {
+      "entries": 49,
+      "kind": "rss",
+      "matched": 49,
+      "new": 49,
+      "ok": true
+    },
+    "google-china-operators": {
+      "entries": 32,
+      "kind": "rss",
+      "matched": 32,
+      "new": 32,
+      "ok": true
+    },
+    "google-china-overseas": {
+      "entries": 100,
+      "kind": "rss",
+      "matched": 100,
+      "new": 98,
       "ok": true
     },
     "google-financing": {
-      "entries": 77,
+      "entries": 70,
       "kind": "rss",
-      "matched": 77,
-      "new": 13,
+      "matched": 70,
+      "new": 2,
       "ok": true
     },
     "google-global": {
       "entries": 100,
       "kind": "rss",
       "matched": 100,
-      "new": 26,
+      "new": 10,
+      "ok": true
+    },
+    "google-taiwan": {
+      "entries": 41,
+      "kind": "rss",
+      "matched": 41,
+      "new": 41,
       "ok": true
     },
     "utility-dive": {
@@ -92,6 +127,6 @@
       "ok": true
     }
   },
-  "last_run": "2026-12-29T17:12:52+00:00",
+  "last_run": "2026-12-29T22:42:41+00:00",
   "schema": 1
 }
