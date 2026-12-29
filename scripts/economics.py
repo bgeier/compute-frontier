@@ -142,6 +142,7 @@ RTE = ('RTE, citing The Information: OpenAI tops $25B annualized (Mar 2026)', 'h
 BLAW = ('Bloomberg Law, citing the FT: OpenAI run rate nears $50B (Oct 8, 2026)', 'https://news.bloomberglaw.com/states-of-play/openais-annualized-revenue-nears-50-billion-ft-says')
 CB = ('Crypto Briefing, OpenAI run rate stalls near $50B (Dec 4, 2026)', 'https://cryptobriefing.com/openai-revenue-stalls-anthropic-enterprise-share/')
 STAR = ('The Star, Reuters citing Axios: OpenAI nears $70B (Sep 29, 2026)', 'https://www.thestar.com.my/tech/tech-news/2026/09/29/openai039s-annual-recurring-revenue-nears-70-billion-axios-reports')
+GBC = ('Anthropic, Google and Broadcom compute partnership (Apr 6, 2026)', 'https://www.anthropic.com/news/google-broadcom-partnership-compute')
 ANF = ('Anthropic, Series F announcement (Sep 2, 2025)', 'https://www.anthropic.com/news/anthropic-raises-series-f-at-usd183b-post-money-valuation')
 PYM = ('PYMNTS, citing Bloomberg: Anthropic hits $30B run rate (Apr 7, 2026)', 'https://www.pymnts.com/artificial-intelligence-2/2026/anthropic-hits-30-billion-run-rate-as-enterprise-demand-accelerates/')
 BBG = ('Bloomberg, Anthropic nears $20B revenue run rate (Mar 3, 2026)', 'https://www.bloomberg.com/news/articles/2026-03-03/anthropic-nears-20-billion-revenue-run-rate-amid-pentagon-feud')
@@ -154,7 +155,7 @@ for d, v, n, s in [('2023-12-31', 2, 'OpenAI figure for 2023', BENZ), ('2024-12-
     add('revenue_openai', 'OpenAI annualized revenue', d, v, '$B per year', 'reported', n, s)
 add('revenue_other', 'OpenAI annualized revenue, higher report', '2026-09-29', 70, '$B per year', 'reported', 'Nearly $70B per a source to Reuters, after Axios; later FT reporting put it near $50B', STAR)
 for d, v, n, s in [('2024-12-31', 1, '"approximately $1 billion" at the beginning of 2025', ANF), ('2025-08-31', 5, '"over $5 billion" by August 2025', ANF),
-                   ('2025-12-31', 9, 'about $9B at end of 2025', PYM), ('2026-03-03', 20, 'nearing $20B (headline)', BBG),
+                   ('2025-12-31', 9, 'about $9B at end of 2025, per its Apr 2026 announcement', GBC), ('2026-03-03', 20, 'nearing $20B (headline)', BBG),
                    ('2026-04-06', 30, 'about $30B', PYM), ('2026-07-31', 65, 'above $65B through end of July', DEC),
                    ('2026-10-31', 81, 'about $81B at Oct 31, gross of cloud partners, per its S-1/A filing', FWM)]:
     add('revenue_anthropic', 'Anthropic annualized revenue', d, v, '$B per year', 'reported', n, s)
@@ -255,7 +256,6 @@ CBG = ('Crypto Briefing, Anthropic expects more than 3.5 GW by end of 2026 (Nov 
 NYT = ('Bloomberg Law, citing the New York Times: investors see 5 GW this year (Sep 20, 2026)', 'https://news.bgov.com/capital-markets/anthropic-plans-to-have-5gw-worth-of-compute-by-year-end-nyt')
 GTPU = ('Anthropic, Expanding our use of Google Cloud TPUs (Oct 23, 2025)', 'https://anthropic.com/news/expanding-our-use-of-google-cloud-tpus-and-services')
 F50 = ('Anthropic, $50 billion in American AI infrastructure (Nov 12, 2025)', 'https://www.anthropic.com/news/anthropic-invests-50-billion-in-american-ai-infrastructure')
-GBC = ('Anthropic, Google and Broadcom compute partnership (Apr 6, 2026)', 'https://www.anthropic.com/news/google-broadcom-partnership-compute')
 S1 = ('Anthropic, S-1 filed with the SEC (Oct 26, 2026)', 'https://anthropic.com/news/s1-sec')
 PRC = ('Anthropic, prices initial public offering (Nov 18, 2026)', 'https://www.anthropic.com/news/anthropic-prices-initial-public-offering')
 CLS = ('Anthropic, closing of initial public offering (Nov 20, 2026)', 'https://anthropic.com/news/ipo-close')
