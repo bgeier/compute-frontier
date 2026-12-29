@@ -151,6 +151,7 @@ function pulseIssues() {
   for (const d of dates) {
     const file = join(dir, d, 'index.html');
     const html = readFileSync(file, 'utf8').replaceAll('__ATLAS_SITE_URL__', SITE_URL).replaceAll('__ATLAS_BASE__', BASE);
+    if (html.includes('__ATLAS_')) throw new Error(`pulse/${d}: unfilled placeholder`);
     writeFileSync(file, html);
     if (d === dates.at(-1)) writeFileSync(join(dir, 'index.html'), html);
   }
@@ -178,17 +179,16 @@ async function main() {
     writeFileSync(join(DIST, 'site', dir, slug, 'index.html'), html);
   }
 
+  const pulse = pulseIssues();
   // The home page links every campus page, so crawlers find them without the sitemap too.
   if (sites.length) {
     const list = [...sites].sort((a, b) => a.name.localeCompare(b.name))
       .map((s) => `<li><a href="${esc(BASE + pagePath(s.id))}">${esc(s.name)}</a>${s.status ? `: ${esc(s.status)}` : ''}</li>`).join('');
     writeFileSync(join(DIST, 'index.html'), withRoot(template, `<article class="prerendered" style="max-width:720px;margin:0 auto;padding:24px 16px;color:#e6e9ef">
 <h1>Compute Frontier</h1><p>Every known AI data center on one map, with a dossier per campus and how fast the scalers build.</p>
-<p><a href="${esc(BASE)}pulse/">Pulse: what moved the build-out in the past two weeks</a></p>
-<h2>Data centers</h2><ul>${list}</ul></article>`));
+${pulse.length ? `<p><a href="${esc(BASE)}pulse/">Pulse report, ${esc(pulse.at(-1))}: what moved the build-out</a></p>\n` : ''}<h2>Data centers</h2><ul>${list}</ul></article>`));
   }
 
-  const pulse = pulseIssues();
   const urls = [SITE_URL, ...pulse.map((d) => `${SITE_URL}pulse/${d}/`), ...sites.map((s) => SITE_URL + pagePath(s.id))];
   writeFileSync(join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n`
     + urls.map((u) => `  <url><loc>${esc(u)}</loc><lastmod>${lastmod}</lastmod></url>\n`).join('') + '</urlset>\n');
