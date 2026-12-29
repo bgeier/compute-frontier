@@ -748,6 +748,34 @@ function GrowthPanel({ onClose }: { onClose: () => void }) {
   );
 }
 
+const gw = (mw: number) => (mw >= 1000 ? `${(mw / 1000).toFixed(1)} GW` : `${Math.round(mw)} MW`);
+
+/** Power online, on the way and planned for the tracked companies (engine/scalers.py power_totals). */
+function PowerTotals({ t }: { t: any }) {
+  const cells = [['Operational', 'operational', STATUS_COLOR.operational],
+    ['Building', 'building', STATUS_COLOR['under construction']], ['Planned', 'planned', STATUS_COLOR.planned]];
+  return (
+    <section aria-label="Hyperscaler power" style={{ marginBottom: 8, padding: '6px 8px', borderRadius: 6, background: '#151924', border: '1px solid #262b36' }}>
+      <dl style={{ display: 'flex', gap: 8, margin: 0 }}>
+        {cells.map(([label, key, color]) => (
+          <div key={key} style={{ flex: 1, minWidth: 0 }}>
+            <dt style={{ fontSize: 11, color: INK2 }}><span style={{ color }}>●</span> {label}</dt>
+            <dd style={{ margin: 0, fontSize: 17, fontWeight: 700, whiteSpace: 'nowrap' }}>{gw(t.mw[key])}</dd>
+          </div>))}
+      </dl>
+      <details style={{ fontSize: 11, color: '#6b7280', marginTop: 2 }}>
+        <summary style={{ cursor: 'pointer' }}>AI campuses of {t.companies.length} hyperscalers and AI labs</summary>
+        <p style={{ marginTop: 4 }}>{t.companies.join(', ')}. Shared campuses count once.</p>
+        <p style={{ marginTop: 4 }}><b>Operational</b>: online now, by Epoch AI's estimates. <b>Building</b>: still to come at campuses
+          already under way, as Epoch projects through {t.through}, plus researched projects under construction. <b>Planned</b>:
+          announced or in permitting{t.mw.paused > 0 && `; another ${gw(t.mw.paused)} is stalled and not counted`}.</p>
+        <p style={{ marginTop: 4 }}>Epoch's figures are total site power, cooling included; other projects are as announced. Covers the AI
+          campuses tracked here, not these companies' whole fleets. Not changed by the filters below. <a href="https://bgeier.github.io/compute-frontier/methodology/#power-totals" target="_blank" rel="noopener noreferrer" style={{ color: '#9aa4b2' }}>How it's counted</a></p>
+      </details>
+    </section>
+  );
+}
+
 export default function AtlasPage() {
   const el = useRef<HTMLDivElement>(null);
   const map = useRef<any>(null);
@@ -795,6 +823,7 @@ export default function AtlasPage() {
         transformRequest: (url: string) => url.includes('cartocdn.com')
           ? { url: `${window.location.origin}/api/proxy-tiles?url=${encodeURIComponent(url)}` } : { url },
       });
+      m.on('style.load', () => m.setProjection({ type: 'globe' }));
       m.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'bottom-right');
       m.on('load', () => {
         const first = m.getStyle().layers.find((l: any) => l.type === 'symbol')?.id;   // keep labels above imagery
@@ -962,9 +991,11 @@ export default function AtlasPage() {
     <main style={{ position: 'fixed', inset: 0, background: '#0b0d12', color: '#e6e9ef', fontFamily: 'system-ui, sans-serif' }}>
       <div ref={el} style={{ position: 'absolute', inset: 0 }} />
       <div style={{ position: 'absolute', top: 12, left: 12, width: 300, maxWidth: 'calc(100% - 24px)', zIndex: 5,
+                    maxHeight: 'calc(100% - 24px)', overflowY: 'auto',
                     background: 'rgba(12,14,20,0.92)', border: '1px solid #262b36', borderRadius: 8, padding: 12 }}>
         <div style={{ fontWeight: 700, letterSpacing: 1 }}>COMPUTE FRONTIER</div>
         <div style={{ fontSize: 11, color: '#9aa4b2', marginBottom: 8 }}>Known data centers, and how they grow</div>
+        {status?.power_totals && <PowerTotals t={status.power_totals} />}
         <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search name, operator, country"
           style={{ width: '100%', padding: '6px 8px', borderRadius: 6, background: '#151924', border: '1px solid #262b36', fontSize: 13 }} />
         {matches.length > 0 && (

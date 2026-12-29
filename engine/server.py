@@ -65,9 +65,10 @@ async def datacenters_list():
 
 @app.get("/datacenters/status")
 async def datacenters_status():
-    """Per-source counts, which OSM regions are cached, and whether a refresh is running."""
-    from . import datacenters
-    return datacenters.status()
+    """Per-source counts, which OSM regions are cached, whether a refresh is running, and the tracked
+    companies' power totals (the public build has them in status.json, from engine/export.py)."""
+    from . import datacenters, scalers
+    return {**datacenters.status(), "power_totals": await asyncio.to_thread(scalers.power_totals)}
 
 
 @app.post("/datacenters/refresh")
