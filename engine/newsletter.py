@@ -6,7 +6,8 @@
 It only ever creates drafts. A person reads the draft at buttondown.com and sends it, because the
 email names companies and can't be corrected once it is out. --create needs BUTTONDOWN_API_KEY and
 does nothing without it. A week with nothing notable makes no draft. Running it again in the same
-week makes no second draft.
+week makes no second draft. A correction to one of our own entries goes in the next email, marked with
+its date, even if the entry was in an earlier one.
 
 The items and their order come from post_draft.notable. Their text comes from public sources
 anyone can edit, so it is escaped: Buttondown reads Markdown, HTML and {{ template tags }}.
@@ -27,6 +28,7 @@ import uuid
 from pathlib import Path
 
 from .post_draft import MAX_ITEMS, MIN_SCORE, SITE_URL, campus_url, notable
+from .wording import day as plain_day
 
 API = "https://api.buttondown.com/v1/emails"
 API_VERSION = "2026-11-10"
@@ -81,8 +83,17 @@ def _totals(power: dict | None) -> list[str]:
 
 def compose(changes: dict, site_url: str = SITE_URL, power: dict | None = None) -> tuple[str, str] | None:
     """(subject, Markdown body), or None when the week has nothing worth an email."""
-    runs = week_runs(changes.get("runs") or [])
+    log = changes.get("runs") or []
+    runs = week_runs(log)
     picks, seen = [], set()
+    # An entry of ours that was corrected since the last email comes first: readers had the old text.
+    earlier = log[:len(log) - len(runs)]
+    for run in reversed(earlier):
+        for it in [] if run.get("baseline") else run.get("items") or []:
+            n = notable(it) if (it.get("reworded") or "") > earlier[-1]["date"] else None
+            if n and n[0] >= MIN_SCORE and n[1] not in seen:
+                seen.add(n[1])
+                picks.append((1000 + n[0], f"Update to an earlier item: {n[1]}", it))
     for run in reversed(runs):                      # newest first, so a repeated line keeps its latest place
         if run.get("baseline") or run.get("since") is None:
             continue                                # the first publish: everything only looks new
@@ -102,6 +113,8 @@ def compose(changes: dict, site_url: str = SITE_URL, power: dict | None = None) 
            *_totals(power), "## What moved", ""]
     for _, text, it in picks[:MAX_ITEMS]:
         text = text.replace(" `**`", "").replace(" `†`", "")
+        if it.get("reworded"):
+            text += f" (updated {plain_day(it['reworded'])})"
         sid, entry = it.get("id"), it.get("entry") or (it.get("after") if isinstance(it.get("after"), dict) else {})
         links = []
         if sid and it.get("kind") != "campus_removed" and re.fullmatch(r"(epoch|planned|underwater):[\w./-]+", sid):

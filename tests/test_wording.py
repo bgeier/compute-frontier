@@ -60,11 +60,11 @@ class SentenceTests(unittest.TestCase):
 class FakeExport:
     date = "2026-12-29"
 
-    def __init__(self, *timeline, override=None):
-        self.timeline, self.override, self.history = list(timeline), override, {}
+    def __init__(self, *timeline, override=None, status="operational"):
+        self.timeline, self.override, self.status, self.history = list(timeline), override, status, {}
 
     def dossier(self, _):
-        return {"timeline": self.timeline, "status_override": self.override}
+        return {"timeline": self.timeline, "status_override": self.override, "status": self.status}
 
 
 def ours(text, date="2026-12-09", **kw):
@@ -87,7 +87,9 @@ class RewordedTests(unittest.TestCase):
                          ("Emissions rose after late 2025.", "2026-12-29", "https://example.org/new"))
         self.assertIn("(updated 2026-12-29)", changes.line(it))
         self.assertNotIn("operations began", changes.rss(hist).decode())
-        self.assertIn("after late 2025", newsletter.compose({"runs": hist["runs"][:1]})[1])
+        body = newsletter.compose({"runs": hist["runs"][:1]})[1]
+        self.assertIn("after late 2025", body)
+        self.assertIn("(updated 29 December 2026)", body)
 
     def test_a_different_cut_is_not_a_correction(self):
         it = self.fixed("One whole sentence that is long enough. And then som…",
@@ -111,15 +113,32 @@ class RewordedTests(unittest.TestCase):
             self.assertEqual((it["reworded"], it["after"]["date"], it["after"]["text"], it["source"]),
                              ("2026-12-29", now["date"], now["status"], "https://example.org/new"))
 
-    def status(self, logged, *timeline, override):
+    def test_a_correction_after_its_week_is_in_the_next_email_only(self):
+        kw = {"research_id": "r1"}
+        runs = self.fixed("Wrong.", ours("Right.", **kw), **kw)["runs"]              # logged 28 December, corrected on the 29th
+        runs += [{"date": d, "since": "2026-12-28", "items": [], "totals": TOTALS, "kind": "weekly"} for d in ("2027-01-04", "2027-01-11")]
+        body = newsletter.compose({"runs": runs[:-1]})[1]
+        self.assertIn("Update to an earlier item: A: new timeline entry for 9 December 2026: “Right.”", body)
+        self.assertIsNone(newsletter.compose({"runs": runs}))
+
+    def status(self, logged, *timeline, override, status="operational", **kw):
         it = {"kind": "status", "id": "epoch:a", "name": "A", "before": "unknown", "after": "operational",
-              "source": "https://example.org/new", "entry": {"date": "2026-12-09", "text": logged, "origin": "compute-frontier"}}
-        return changes._reworded([{"items": [it]}], FakeExport(*timeline, override=override))[0]["items"][0]
+              "source": "https://example.org/new", "entry": {"date": "2026-12-09", "text": logged, "origin": "compute-frontier", **kw}}
+        return changes._reworded([{"items": [it]}], FakeExport(*timeline, override=override, status=status))[0]["items"][0]
 
     def test_status_claims_follow_the_status_not_the_timeline(self):
         it = self.status("Handed over in May.", ours("Unrelated."), override=ours("Handed over in June."))
         self.assertEqual((it["entry"]["text"], it["reworded"]), ("Handed over in June.", "2026-12-29"))
         self.assertEqual(self.status("Handed over in May.", ours("Unrelated."), override=None)["entry"]["text"], "Handed over in May.")
+
+    def test_a_corrected_status_does_not_rewrite_the_old_one(self):
+        it = self.status("Building 1 runs.", override=ours("Building 1 is not finished."), status="under construction")
+        self.assertEqual(it["entry"]["text"], "Building 1 runs.")
+
+    def test_a_status_claim_no_longer_in_force_is_found_by_id_only(self):
+        now = ours("Handed over in June.", research_id="r1")
+        self.assertEqual(self.status("Handed over in May.", now, override=None, research_id="r1")["entry"]["text"], "Handed over in June.")
+        self.assertEqual(self.status("Handed over in May.", now, override=None)["entry"]["text"], "Handed over in May.")
 
     def test_a_second_run_the_same_day_changes_nothing_more(self):
         new = FakeExport(ours("Right.", research_id="r1"))

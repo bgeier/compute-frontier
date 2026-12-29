@@ -483,12 +483,19 @@ def _reworded(runs: list[dict], new: Export) -> list[dict]:
         if not it.get("id") or not isinstance(e, dict) or e.get("origin") != "compute-frontier":
             return None
         d = new.dossier(it["id"])
-        # A status claim of ours is kept in status_override, never in the timeline.
-        ours = [d.get("status_override") or {}] if it["kind"] == "status" else d.get("timeline") or []
         # Entries logged before research_id was kept are matched by date, if only one of ours has it.
         key = "research_id" if e.get("research_id") else "date"
-        found = [t for t in ours if t.get("origin") == "compute-frontier" and t.get(key) == e.get(key)]
-        return found[0] if len(found) == 1 else None
+
+        def match(entries):
+            found = [t for t in entries if t.get("origin") == "compute-frontier" and t.get(key) == e.get(key)]
+            return found[0] if len(found) == 1 else None
+        if it["kind"] != "status":
+            return match(d.get("timeline") or [])
+        if d.get("status") != it.get("after"):
+            return None         # the status itself has changed since, which is an item of its own
+        # The claim behind a status is in status_override. One that supersedes a milestone is in the
+        # timeline as well, and stays there when the override goes; only its id finds it there.
+        return match([d.get("status_override") or {}]) or (match(d.get("timeline") or []) if key == "research_id" else None)
 
     def fix(it):
         t = current(it) if it.get("kind") in ("status", "timeline_new", "timeline_past") else None
