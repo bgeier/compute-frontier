@@ -5,7 +5,21 @@
     <link>https://bgeier.github.io/compute-frontier/</link>
     <description>Weekly change log of the AI compute build-out: campuses, status, owners, scalers.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Changes 2026-12-29: no changes</title>
+      <link>https://bgeier.github.io/compute-frontier/</link>
+      <guid isPermaLink="false">compute-atlas-changes-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <description>## Compute Frontier changes, 2026-12-29
+
+No changes since 2026-12-28.
+
+**Totals:** 113 campuses (+0), 12.88 GW operational (+0.00), 17.51M H100e (+0.00M)
+
+Basis marks: cited (no mark), `**` inferred by Epoch, `†` observed (usually imagery).
+</description>
+    </item>
     <item>
       <title>Changes 2026-12-28: 10 changes</title>
       <link>https://bgeier.github.io/compute-frontier/</link>
