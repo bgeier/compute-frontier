@@ -131,7 +131,7 @@ jobs:
         id: changes
         if: steps.checks.outcome == 'success'
         run: |
-          uv run python -m engine.changes --new data/next --old data/published --since-ref "${PREV_REF:-none}" \
+          uv run python -m engine.changes --new data/next --old data/published --since-ref "${PREV_REF:-none}" --kind "$KIND" \
             | tee "$RUNNER_TEMP/changes.md"
           cat "$RUNNER_TEMP/changes.md" >> "$GITHUB_STEP_SUMMARY"
 

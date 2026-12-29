@@ -1,7 +1,12 @@
 """Offline tests for the Monday email: what goes in it, and that it can only ever be a draft."""
+import contextlib
 import io
 import json
+import os
+import tempfile
 import unittest
+from pathlib import Path
+from unittest import mock
 
 from engine import newsletter as nl
 
@@ -27,6 +32,19 @@ class ComposeTests(unittest.TestCase):
         self.assertIn("New", body)
         self.assertNotIn("Late", body)
 
+    def test_a_failed_monday_is_covered_by_the_next_email(self):
+        for recovery in ("manual", "sec"):
+            runs = [run("2026-11-30", "2026-11-23", status("Sent"), kind="weekly"),
+                    run("2026-12-08", "2026-11-30", status("Recovered"), kind=recovery),
+                    run("2026-12-14", "2026-12-08", status("New"), kind="weekly")]
+            body = nl.compose({"runs": runs})[1]
+            self.assertIn("Recovered", body)
+            self.assertNotIn("Sent", body)
+
+    def test_subject_is_the_same_all_week(self):
+        subject = {nl.compose({"runs": [run(d, "2026-12-01", status("A"))]})[0] for d in ("2026-12-07", "2026-12-08", "2026-12-13")}
+        self.assertEqual(subject, {"What moved in AI data centers: week of 7 December 2026"})
+
     def test_uses_the_sites_power_totals(self):
         changes = {"runs": [run("2026-12-07", "2026-12-01", status("A"))]}
         power = {"companies": ["a", "b"], "mw": {"operational": 16800, "building": 30500, "planned": 6200}}
@@ -39,16 +57,21 @@ class ComposeTests(unittest.TestCase):
         self.assertIsNone(nl.compose({"runs": [run("2026-12-07", None, status("A"), baseline=True)]}))
 
     def test_public_text_cannot_format_link_or_template(self):
-        bad = "X](http://evil.example) <img src=x> {{ subscriber.email }} {% if %} **b** https://evil.example"
+        bad = "X](http://evil.example) <img src=x> {{ subscriber.email }} {% if %} **b** https://evil.example www.evil.example"
         it = {**status("X"), "id": "epoch:x) [a](http://evil.example", "name": bad, "source": "javascript:alert(1)"}
         body = nl.compose({"runs": [run("2026-12-07", "2026-12-01", it)]})[1]
         line = next(x for x in body.splitlines() if x.startswith("- "))
-        for s in ("X](", "<img", "{{", "{%", "https://evil", "http://evil", "javascript"):
+        for s in ("X](", "<img", "{{", "{%", "evil.example", "javascript"):
             self.assertNotIn(s, line)
 
     def test_no2_alert_wording(self):
-        it = {"kind": "no2_alert", "id": "epoch:a", "name": "A", "before": None, "after": {"onset": "2026-01-15", "ongoing": True}}
-        self.assertIn("is up since 2026-01-15", nl.compose({"runs": [run("2026-12-07", "2026-12-01", it)]})[1])
+        def mail(verdict):
+            it = {"kind": "no2_alert", "id": "epoch:a", "name": "A", "before": None,
+                  "after": {"onset": "2026-01-15", "ongoing": True, "verdict": verdict}}
+            return nl.compose({"runs": [run("2026-12-07", "2026-12-01", it)]})
+        self.assertNotIn("unclear", mail("campus")[1])
+        self.assertIn("is up since 2026-01-15 (source unclear)", mail("unclear")[1])
+        self.assertIsNone(mail("other-source"))         # not news about this campus
 
 
 class FakeApi:
@@ -68,6 +91,17 @@ class DraftTests(unittest.TestCase):
         self.assertEqual(json.loads(api.calls[-1].data), {"subject": "S", "body": "B", "status": "draft"})
         with self.assertRaises(RuntimeError):
             nl.create("S", "B", "k", "2026-12-07", FakeApi(status="about_to_send"))
+
+    def test_a_malformed_key_is_never_printed(self):
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "changes.json"
+            p.write_text(json.dumps({"runs": [run("2026-12-07", "2026-12-01", status("A"))]}))
+            out, err = io.StringIO(), io.StringIO()
+            with mock.patch.dict(os.environ, {"BUTTONDOWN_API_KEY": "SECRET\nKEY"}), \
+                    mock.patch.object(nl.urllib.request, "urlopen", side_effect=AssertionError("no request expected")), \
+                    contextlib.redirect_stdout(out), contextlib.redirect_stderr(err):
+                self.assertEqual(nl.main(["--changes", str(p), "--create"]), 1)
+        self.assertNotIn("SECRET", out.getvalue() + err.getvalue())
 
     def test_one_draft_a_week(self):
         api = FakeApi(existing=["S"])

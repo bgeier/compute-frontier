@@ -38,26 +38,28 @@ def _week(iso: str) -> tuple[int, int]:
 
 
 def week_runs(runs: list[dict]) -> list[dict]:
-    """The runs since the last weekly one. The refresh also runs in filing season and by hand, so the
-    newest run alone could miss most of the week. A week's first run counts as its weekly run."""
+    """The runs since the last weekly one. Only weekly runs make an email, but the refresh also runs in
+    filing season and by hand, so the newest run alone could miss most of the week, and a week whose
+    Monday run failed has to wait for the next email. Entries from before `kind` was recorded count
+    as weekly when they are the first of their week. (Several runs on one day share an entry, so what
+    a second run adds on a Monday after the email was drafted is only in the change log.)"""
     if not runs:
         return []
     this = _week(runs[-1]["date"])
-    before = [r for r in runs if _week(r["date"]) != this]
-    if not before:
-        return runs
-    last = _week(before[-1]["date"])
-    start = next(i for i, r in enumerate(runs) if _week(r["date"]) == last)
-    return runs[start + 1:]
+    start = 0
+    for i, r in enumerate(runs):
+        first = i == 0 or _week(runs[i - 1]["date"]) != _week(r["date"])
+        if _week(r["date"]) != this and (r.get("kind") == "weekly" or ("kind" not in r and first)):
+            start = i + 1
+    return runs[start:]
 
 
 def _esc(text: str) -> str:
     """Plain text for a Markdown email: no formatting, HTML, links or template tags get through."""
-    text = " ".join(str(text).split())
+    text = re.sub(r"(?i)(?:https?://|www\.)\S+", "(link removed)", " ".join(str(text).split()))
     text = text if len(text) <= MAX_TEXT else text[:MAX_TEXT - 1].rstrip() + "…"
     text = text.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace("{", "&#123;").replace("}", "&#125;")
-    text = re.sub(r"([\\`*_\[\]#|~!])", r"\\\1", text)
-    return re.sub(r"(?i)\b(https?):", r"\1&#58;", text)         # a bare address would become a link
+    return re.sub(r"([\\`*_\[\]#|~!])", r"\\\1", text)
 
 
 def _url(u) -> str | None:
@@ -94,7 +96,7 @@ def compose(changes: dict, site_url: str = SITE_URL, power: dict | None = None) 
     picks.sort(key=lambda p: -p[0])
 
     site = site_url.rstrip("/")
-    date = dt.date.fromisoformat(runs[-1]["date"])
+    date = dt.date.fromisocalendar(*_week(runs[-1]["date"]), 1)     # the Monday, so a late rerun keeps the subject
     day = f"{date.day} {date:%B %Y}"
     out = ["<!-- buttondown-editor-mode: plaintext -->",
            *_totals(power), "## What moved", ""]
@@ -113,7 +115,7 @@ def compose(changes: dict, site_url: str = SITE_URL, power: dict | None = None) 
             "[Send a correction](https://github.com/bgeier/compute-frontier/issues/new)", "",
             "“Cited” entries have a source, listed on the campus page; “inferred” ones are Epoch AI's estimate, and “observed” ones usually come "
             "from imagery. Data: Epoch AI (CC BY 4.0), EIA, EPA, SEC, NASA. Not investment advice.", ""]
-    return f"What moved in AI data centers, {day}", "\n".join(out)
+    return f"What moved in AI data centers: week of {day}", "\n".join(out)
 
 
 def request(subject: str, body: str, key: str, date: str) -> urllib.request.Request:
@@ -128,7 +130,7 @@ def request(subject: str, body: str, key: str, date: str) -> urllib.request.Requ
 
 def exists(subject: str, key: str, opener=urllib.request.urlopen) -> bool:
     """True when an email with this subject is already at Buttondown, in any state."""
-    q = urllib.parse.urlencode([("subject", subject)] + [("status", s) for s in ("draft", "scheduled", "about_to_send", "in_flight", "sent")])
+    q = urllib.parse.urlencode({"subject": subject})       # no status filter: this API version lists them all
     r = urllib.request.Request(f"{API}?{q}", headers={"Authorization": f"Token {key}", "X-API-Version": API_VERSION,
                                                       "User-Agent": "compute-frontier"})
     with opener(r, timeout=30) as f:
@@ -165,13 +167,16 @@ def main(argv: list[str] | None = None) -> int:
     if not key:
         print("BUTTONDOWN_API_KEY isn't set, so no draft was saved.")
         return 0
+    if not re.fullmatch(r"[\w-]+", key):            # http.client would quote a malformed key in its error
+        print("BUTTONDOWN_API_KEY has characters a key can't have, so no draft was saved.", file=sys.stderr)
+        return 1
     try:
         print(create(*mail, key, changes["runs"][-1]["date"]))
     except urllib.error.HTTPError as e:             # its body explains the problem and never holds the key
         print(f"Buttondown refused the draft: HTTP {e.code} {e.read(500).decode(errors='replace')}", file=sys.stderr)
         return 1
     except (OSError, ValueError, RuntimeError) as e:
-        print(f"No draft confirmed: {e}", file=sys.stderr)
+        print(f"No draft confirmed: {e if isinstance(e, RuntimeError) else type(e).__name__}", file=sys.stderr)
         return 1
     return 0
 

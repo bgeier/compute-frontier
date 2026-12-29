@@ -863,7 +863,7 @@ function ChangeLine({ it, open }: { it: any; open: (id: string) => void }) {
     case 'dispute': return <>{name}: {b?.role} {b?.company} is disputed{b?.note ? `: ${b.note}` : ''}{src}</>;
     case 'air_permit': return <>{name}: new air permit nearby, {b?.name} ({b?.km} km{b?.flag ? `, ${b.flag}` : ''})</>;
     case 'no2_year': return <>{name}: NO₂ for {b?.year}{b?.excess_pct != null ? `, ${b.excess_pct > 0 ? '+' : ''}${Number(b.excess_pct).toFixed(1)}% over background` : ''}</>;
-    case 'no2_alert': return <>{name}: satellite NO₂ {b?.ongoing ? (a ? <>is up again, in a rise that began {b?.onset}</> : <>is up since {b?.onset}</>) : a ? <>rise that began {b?.onset} has eased</> : <>rose from {b?.onset}, since eased</>}</>;
+    case 'no2_alert': return <>{name}: satellite NO₂ {b?.ongoing ? (a ? <>is up again, in a rise that began {b?.onset}</> : <>is up since {b?.onset}</>) : a ? <>rise that began {b?.onset} has eased</> : <>rose from {b?.onset}, since eased</>}{b?.verdict === 'other-source' ? ' (likely another source nearby)' : b?.verdict === 'unclear' ? ' (source unclear)' : ''}</>;
     case 'capex_cash': return <>{name}: capex went <b>{it.over ? 'above' : 'back below'}</b> operating cash flow in {b?.q},
       ${Number(b?.capex_bn).toFixed(1)}B vs ${Number(b?.ocf_bn).toFixed(1)}B (was ${Number(a?.capex_bn).toFixed(1)}B vs ${Number(a?.ocf_bn).toFixed(1)}B in {a?.q})</>;
     case 'scaler_quarter': return <>{name} filed {b}{a ? ` (last ${a})` : ''}</>;
