@@ -30,7 +30,7 @@ from .post_draft import MAX_ITEMS, MIN_SCORE, SITE_URL, campus_url, notable
 
 API = "https://api.buttondown.com/v1/emails"
 API_VERSION = "2026-11-10"
-MAX_TEXT = 400
+MAX_TEXT = 600
 
 
 def _week(iso: str) -> tuple[int, int]:
@@ -108,7 +108,7 @@ def compose(changes: dict, site_url: str = SITE_URL, power: dict | None = None) 
             links.append(f"[See the campus]({campus_url(site, sid)})")
         if (src := _url(it.get("source"))) and entry.get("origin") == "compute-frontier":
             links.append(f"[Source]({src})")
-        out.append(f"- {_esc(text)}" + (f" {' · '.join(links)}" if links else ""))
+        out.append(f"- {_esc(text)}" + "".join(f" · {x}" for x in links))
     if len(picks) > MAX_ITEMS:
         out.append(f"- And {len(picks) - MAX_ITEMS} more in \"What moved\" on the map")
     out += ["", f"[Open the map]({site}/) · [How it works]({site}/methodology/) · "

@@ -13,7 +13,8 @@ Standard library only, so the refresh workflow can run it without installing the
 
 Each item in a run is {kind, id?, name, before, after, source?} plus, where it helps, `field`
 (which number or role), `date` (which timeline entry or quarter), `delta`, `km` and `entry` (the
-timeline entry behind a status change: date, text, basis and its mark). Kinds:
+timeline entry behind a status change: date, text, basis and its mark). `reworded` is the date one of
+our own research entries was corrected after it was logged. Kinds:
 
     campus_new, campus_removed, campus_moved          campuses.json
     status                                            status transitions, with the causing entry
@@ -40,6 +41,8 @@ from email.utils import format_datetime
 from datetime import datetime, timezone
 from pathlib import Path
 from xml.etree import ElementTree as ET
+
+from .wording import clip
 
 REPO = "bgeier/compute-frontier"
 SITE_URL = "https://bgeier.github.io/compute-frontier/"
@@ -117,15 +120,13 @@ def _delta(a, b):
 def _entry(t: dict) -> dict:
     """The parts of a timeline entry a reader needs: date, text, basis, its mark, the numbers."""
     basis = t.get("basis") or "observed"
-    return {"date": t.get("date"), "text": _clip(t.get("status") or t.get("notes") or ""),
+    return {"date": t.get("date"), "text": clip(t.get("status") or t.get("notes") or ""),
             "basis": basis, "mark": MARK.get(basis, ""), "projected": bool(t.get("projected")),
             **({"origin": t["origin"]} if t.get("origin") else {}),
+            **({"research_id": t["research_id"]} if t.get("research_id") else {}),
             **{k: t.get(k) for k, _ in ESTIMATES}}
 
 
-def _clip(s: str, n: int = 240) -> str:
-    s = re.sub(r"\s+", " ", s).strip()
-    return s if len(s) <= n else s[: n - 1].rstrip() + "…"
 
 
 NO2_EXCESS_PCT = 10     # a new NO2 year is news only above this campus-over-ring excess
@@ -176,7 +177,7 @@ def _cause(d: dict, new_dates: set[str]) -> dict | None:
         return _entry(pick[1]) | {"source": _first_link(pick[1])}
     if d.get("stage") or d.get("note"):
         basis = "cited" if d.get("sources") else "observed"
-        return {"date": d.get("stage_date") or d.get("as_of"), "text": _clip(d.get("note") or d.get("stage") or ""),
+        return {"date": d.get("stage_date") or d.get("as_of"), "text": clip(d.get("note") or d.get("stage") or ""),
                 "basis": basis, "mark": MARK[basis], "projected": False, "source": _first_source(d)}
     return None
 
@@ -270,7 +271,7 @@ def _links(d: dict) -> dict[tuple, dict]:
             src = (r.get("sources") or [{}])[0].get("url")
             out[(f"reported {r.get('role') or 'user'}", r["company"])] = {
                 "evidence": r.get("evidence"), "strength": r.get("strength"),
-                "disputed": bool(r.get("disputed")), "note": _clip(r.get("note") or ""), "source": src}
+                "disputed": bool(r.get("disputed")), "note": clip(r.get("note") or ""), "source": src}
     return out
 
 
@@ -472,8 +473,41 @@ def _as_baseline(r: dict) -> dict:
     return r
 
 
-def history(old: Export, run: dict) -> dict:
+def _reworded(runs: list[dict], new: Export) -> list[dict]:
+    """The log with our own research entries as they read now. The log keeps each entry's text, so
+    without this a correction would reach the campus page but not the log, the feed or the email.
+    A changed entry gets `reworded`, the date it changed. Epoch's entries stay as they were logged."""
+    def entry(e, sid):
+        if not isinstance(e, dict) or e.get("origin") != "compute-frontier":
+            return None
+        ours = [t for t in new.dossier(sid).get("timeline") or [] if t.get("origin") == "compute-frontier"]
+        # Entries logged before research_id was kept are matched by date, if only one of ours has it.
+        found = [t for t in ours if t.get("research_id") == e["research_id"]] if e.get("research_id") else \
+            [t for t in ours if t.get("date") == e.get("date")]
+        return found[0] if len(found) == 1 else None
+
+    def fix(it):
+        field = "entry" if it.get("kind") == "status" else "after"
+        t = entry(it.get(field), it["id"]) if it.get("id") and it.get("kind") in ("status", "timeline_new", "timeline_past") else None
+        if not t:
+            return it
+        was, full = it[field], " ".join((t.get("status") or t.get("notes") or "").split())
+        now = _entry(t)
+        if not full or was.get("text") == now["text"]:
+            return it
+        out = {**it, field: {**was, **{k: now[k] for k in ("text", "basis", "mark")}}}
+        if not full.startswith((was.get("text") or "").rstrip("…").rstrip()):       # else only cut at another place
+            out["reworded"] = new.date
+            if _first_link(t):
+                out["source"] = _first_link(t)
+        return out
+    return [{**r, "items": [fix(it) for it in r.get("items") or []]} for r in runs]
+
+
+def history(old: Export, run: dict, new: Export | None = None) -> dict:
     runs = [_as_baseline(r) for r in old.history.get("runs") or []]
+    if new:
+        runs = _reworded(runs, new)
     if runs and runs[-1]["date"] == run["date"]:
         prior = runs.pop()
         items = prior["items"] + [item for item in run["items"] if item not in prior["items"]]
@@ -534,6 +568,10 @@ NO2_VERDICT = {"other-source": " (likely another source nearby)", "unclear": " (
 
 
 def line(it: dict) -> str:
+    return _line(it) + (f" (text updated {it['reworded']})" if it.get("reworded") else "")
+
+
+def _line(it: dict) -> str:
     k, name, a, b, f = it["kind"], it.get("name"), it.get("before"), it.get("after"), it.get("field") or ""
     src = it.get("source")
     label = dict(ESTIMATES).get(f) or dict(SCALER_FIGURES).get(f) or f
@@ -675,7 +713,7 @@ def main(argv: list[str] | None = None) -> None:
     run = build_run(old, new, args.since_ref)
     if args.kind:
         run["kind"] = args.kind
-    hist = history(old, run)
+    hist = history(old, run, new)
     (args.new / "changes.json").write_text(json.dumps(hist, ensure_ascii=False, separators=(",", ":"), default=str))
     (args.new / "changes.xml").write_bytes(rss(hist, args.site_url))
     sys.stdout.write(markdown(hist["runs"][-1]))

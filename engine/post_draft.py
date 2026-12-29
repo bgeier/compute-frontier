@@ -20,6 +20,8 @@ import json
 import sys
 from pathlib import Path
 
+from .wording import clip, day, plain_name
+
 SITE_URL = "https://bgeier.github.io/compute-frontier"
 MAX_ITEMS = 5
 MIN_SCORE = 20
@@ -60,8 +62,8 @@ def notable(it: dict) -> tuple[float, str] | None:
         e = it.get("entry") or {}
         mw = _f(e.get("power_mw"))
         s = 100 + (50 if b == "operational" else 0) + min(mw, 2000) / 20
-        detail = f" — {e['text']}" if e.get("origin") == "compute-frontier" and e.get("text") else ""
-        return s, f"{name}: {a} → {b}" + (f", {_mw(mw)}" if mw else "") + detail + _basis(e)
+        detail = f". {clip(e['text'])}" if e.get("origin") == "compute-frontier" and e.get("text") else ""
+        return s, f"{name}: status is now {b}, was {a}" + (f", {_mw(mw)}" if mw else "") + detail + _basis(e)
     if k == "campus_new":
         b = b or {}
         mw = _f(b.get("power_mw"))
@@ -73,16 +75,16 @@ def notable(it: dict) -> tuple[float, str] | None:
         d = _f(it.get("delta"))
         if abs(d) < 50:
             return None
-        return 40 + min(abs(d), 2000) / 20, f"{name}: power estimate {_mw(a)} → {_mw(b)} ({'+' if d >= 0 else '−'}{_mw(abs(d))}, Epoch)"
+        return 40 + min(abs(d), 2000) / 20, f"{name}: {'Epoch AI' if str(it.get('id')).startswith('epoch:') else 'Compute Frontier'} {'raised' if d >= 0 else 'cut'} its power estimate from {_mw(a)} to {_mw(b)}"
     if k == "timeline_past":
         e = b or {}
         return 30 + min(_f(e.get("power_mw")), 2000) / 50, \
-            f"{name}: Epoch's projected {e.get('date')} milestone is now past: “{e.get('text')}”{_basis(e)}"
+            f"{name}: the date Epoch AI projected, {day(e.get('date'))}, has passed. Its entry for that date: “{clip(e.get('text') or '')}”{_basis(e)}"
     if k == "timeline_new":
         e = b or {}
         if e.get("projected"):
             return None
-        return 22, f"{name}, new timeline entry {e.get('date')}: “{e.get('text')}”{_basis(e)}"
+        return 22, f"{name}: new timeline entry for {day(e.get('date'))}: “{clip(e.get('text') or '')}”{_basis(e)}"
     if k == "link_new":
         b = b or {}
         reported = str(b.get("role", "")).startswith("reported")
@@ -97,7 +99,7 @@ def notable(it: dict) -> tuple[float, str] | None:
         b = b or {}
         if b.get("flag") not in ("power plant", "data center"):
             return None
-        return 30, f"{name}: new air permit nearby, {b.get('name')} ({b.get('flag')}, {b.get('km')} km, EPA ECHO)"
+        return 30, f"{name}: the EPA now lists an air permit for {plain_name(b.get('name'))}, a {b.get('flag')} {b.get('km')} km away"
     if k == "no2_year":
         b = b or {}
         if _f(b.get("excess_pct")) <= 10:
@@ -109,8 +111,8 @@ def notable(it: dict) -> tuple[float, str] | None:
             return None
         why = " (source unclear)" if b.get("verdict") != "campus" else ""
         if b.get("ongoing"):
-            return 45, f"{name}: satellite NO₂ is up " + ("again, in a rise that began" if a else "since") + f" {b.get('onset')}{why}"
-        return 30, f"{name}: the satellite NO₂ rise that began {b.get('onset')} has eased{why}"
+            return 45, f"{name}: satellite NO₂ is up " + ("again, in a rise that began on" if a else "since") + f" {day(b.get('onset'))}{why}"
+        return 30, f"{name}: the satellite NO₂ rise that began on {day(b.get('onset'))} has eased{why}"
     if k == "capex_cash":
         b, how = b or {}, "above" if it.get("over") else "back below"
         return (40 if name == "Big five" else 32), (f"{name}: capex went {how} operating cash flow in {b.get('q')} "

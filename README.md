@@ -77,10 +77,14 @@ person reads and sends it. A week with nothing notable makes no draft.
 
 It is off by default. To turn it on:
 
-1. Create a Buttondown newsletter. In its settings, add a postal address (US law requires one in every
-   email), and leave double opt-in on and open and click tracking off.
+1. Create a Buttondown newsletter.
+   - Under Settings → General, set the newsletter's name. The confirmation email uses it.
+   - Under Settings → Email, fill in the author name and mailing address, and add
+     `{{ newsletter.address }}` to the footer, or the address won't show. US law requires a postal
+     address in commercial email. It is public, so a PO box is better than a home address.
+   - Leave double opt-in on, and open and click tracking off.
 2. Add its API key as the repository secret `BUTTONDOWN_API_KEY`. The Monday refresh then saves drafts.
-   Check that your plan includes the API.
+   Saving drafts works on the free plan.
 3. Send yourself a test email, and check that it shows the postal address and an unsubscribe link.
 4. Set the repository variable `ATLAS_BUTTONDOWN` to the newsletter's username, and run the `deploy`
    workflow. The Subscribe button appears.
