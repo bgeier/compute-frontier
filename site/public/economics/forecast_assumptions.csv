@@ -1,0 +1,4 @@
+scenario,lag_quarters,planned_power_on_time_pct,tokens_per_gw_gain_pct_yr,price_per_token_change_pct_yr,revenue_per_gw_change_pct_yr
+low,1,60,75,-60,-30
+base,2,80,100,-50,0
+high,3,100,150,-40,50

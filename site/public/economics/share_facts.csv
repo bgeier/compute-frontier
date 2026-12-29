@@ -1,0 +1,7 @@
+item,value,unit,note,source,url
+Basic shares after IPO,13.367,billion,"13,219,642,276 in the 424B4 plus 147 million overallotment shares","Leverage Shares, ANT shares outstanding (Nov 23, 2026), from the 424B4 prospectus",https://leverageshares.com/us/anthropic-stock-news/anthropic-shares-outstanding-how-many-ant-shares-exist/
+Stock options,1.774,billion,Weighted-average exercise price $2.91,"FourWeekMBA, basic vs fully diluted ANT shares, from the 424B4",https://fourweekmba.com/ai-anthropic-is-worth-1-28t-or-1-8t-how-fully-diluted-works/
+Restricted stock units,1.074,billion,Outstanding Sep 30 plus later grants,"FourWeekMBA, basic vs fully diluted ANT shares, from the 424B4",https://fourweekmba.com/ai-anthropic-is-worth-1-28t-or-1-8t-how-fully-diluted-works/
+Diluted shares used here,16.215,billion,Basic plus options and RSUs; leaves out about 1.55B possible Amazon note conversion shares and about 2B reserved for future awards,Sum of the rows above,
+"Net cash, rough",243.1,$B,"Jun 30 cash and investments ($131.7B) plus IPO proceeds to Anthropic ($91.6B, after underwriting discounts) and the placement ($26.0B) minus $6.2B debt; before other costs and later cash flow","Derived from the cash, IPO, placement and debt rows of the Anthropic figures table",
+Net cash per diluted share,15.0,$,Add to any price in the table if you count cash,Derived,

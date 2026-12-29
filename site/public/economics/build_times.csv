@@ -1,0 +1,81 @@
+campus,first_seen,first_power,months
+Colossus 1,2024-04-24,2024-08-11,3.6
+CoreWeave Chester VA,2023-09-18,2024-01-31,4.4
+QTS Richmond 1,2023-09-01,2024-01-29,4.9
+CoreWeave Denton TX,2024-11-01,2025-05-31,6.9
+Colossus 2,2025-02-28,2025-10-19,7.7
+Anthropic Lake Mariner,2025-06-11,2026-05-31,11.6
+Core42 Lake Mariner,2024-10-01,2025-10-01,12.0
+xAI QTS Atlanta,2024-01-23,2025-02-20,12.9
+Bridge Data Centres MY06,2021-10-01,2022-12-31,15.0
+Envision Galaxy Ulanqab,2025-08-01,2026-11-01,15.0
+VNET Bayin Ulanqab,2024-03-25,2025-07-01,15.2
+OpenAI Stargate Abilene,2024-05-31,2025-09-26,15.9
+Coreweave Helios,2025-05-01,2026-08-30,16.0
+Anthropic-Amazon New Carlisle,2024-02-09,2025-06-23,16.4
+Alibaba Zhangbei,2024-05-01,2025-09-17,16.6
+OpenAI Stargate UAE,2025-06-09,2026-12-01,17.7
+CoreWeave Norway,2024-01-23,2025-07-27,18.1
+DayOne Nusajaya,2023-06-01,2024-12-31,19.0
+Meta Los Lunas,2024-07-24,2026-03-01,19.2
+Google Waltham Cross,2024-01-01,2025-09-01,20.0
+Huawei Horinger,2023-10-08,2025-06-11,20.1
+Google Arcola,2024-10-01,2026-06-16,20.5
+CoreWeave Marble NC,2024-06-25,2026-03-13,20.6
+CoreWeave Dalton 1 & 2,2024-06-03,2026-02-20,20.6
+Amazon Madison Mega Site,2023-10-02,2025-06-23,20.7
+China Unicom Hohhot,2023-03-30,2024-12-31,21.1
+Microsoft Goodyear,2021-06-21,2023-04-24,22.1
+QTS Richmond 3,2024-04-01,2026-02-13,22.4
+Microsoft-Nebius New Jersey,2024-05-31,2026-04-15,22.5
+Google Mesa,2023-08-01,2025-07-01,23.0
+CoreWeave Ellendale ND,2023-10-31,2025-10-27,23.9
+Meta Sarpy,2024-08-01,2026-08-02,24.0
+YTL Johor,2023-11-01,2025-11-03,24.1
+Google The Dalles,2023-03-01,2025-03-07,24.2
+Microsoft Project Osmium,2018-12-18,2021-01-01,24.5
+Huawei Wuhu,2022-12-01,2025-01-01,25.0
+Vantage TX1,2023-12-15,2026-02-15,26.1
+DayOne Kempas,2023-11-11,2026-01-22,26.4
+Google Council Bluffs (East),2022-09-06,2024-11-19,26.4
+Amazon Ridgeland,2024-02-24,2026-05-15,26.6
+Meta Cheyenne,2024-05-01,2026-07-25,26.8
+Google Lancaster,2021-10-01,2024-01-01,27.0
+Meta Montgomery,2024-03-01,2026-06-18,27.6
+Meta-QTS Hillsboro 2,2021-04-01,2023-08-02,28.0
+Meta Jeffersonville,2024-02-01,2026-06-04,28.1
+Meta Eagle Mountain,2023-08-01,2025-12-07,28.2
+Google Omaha,2021-11-25,2024-04-08,28.4
+Microsoft SAT14,2022-02-18,2024-07-01,28.4
+Meta Rosemount,2024-02-01,2026-06-19,28.5
+Google Midlothian,2023-11-28,2026-04-19,28.7
+Meta Aiken,2024-03-01,2026-08-07,29.2
+Google Red Oak,2023-03-01,2025-08-25,29.8
+Google Columbus,2021-10-01,2024-04-01,30.0
+AWS New Albany,2022-06-01,2024-12-01,30.0
+Microsoft Fairwater Atlanta,2023-04-09,2025-10-14,30.2
+Google Kansas City East,2023-12-01,2026-08-01,32.0
+Google Fort Wayne,2024-03-01,2026-12-01,33.0
+Stream Phoenix,2023-08-01,2026-05-01,33.0
+Microsoft Fairwater Wisconsin,2023-07-14,2026-04-16,33.1
+Google Bristow,2021-07-01,2024-04-29,33.9
+QTS Richmond 2,2022-04-01,2025-02-04,34.2
+Oracle Batam,2022-07-01,2025-05-15,34.5
+Google Papillion,2020-03-04,2023-01-23,34.7
+Google Lincoln,2023-06-01,2026-05-12,35.3
+Meta Gallatin,2023-09-11,2026-08-24,35.4
+China Mobile Horinger,2023-03-01,2026-03-05,36.1
+Google New Albany,2021-03-01,2024-04-20,37.6
+Meta Prometheus,2022-04-14,2025-07-01,38.6
+Mistral Bruyères-le-Châtel,2023-04-05,2026-06-30,38.8
+Southgate Melbourne,2022-12-26,2026-08-09,43.4
+Meta Temple,2022-04-01,2025-12-09,44.3
+Nscale Keflavik,2022-07-08,2026-04-23,45.5
+Meta Kuna,2022-07-01,2026-06-01,47.0
+AWS Berwick,2021-07-01,2025-09-09,50.3
+Meta Huntsville,2021-12-13,2026-03-04,50.7
+Start Campus Sines Data Campus,2022-01-01,2026-04-03,51.0
+Google Storey County,2019-03-18,2023-08-30,53.4
+STACK Infrastructure NVA02,2019-10-19,2024-10-01,59.4
+Google Pryor (North),2019-08-01,2024-07-19,59.6
+Microsoft SAT40,2018-12-28,2024-05-24,64.8

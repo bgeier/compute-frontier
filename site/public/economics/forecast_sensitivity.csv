@@ -1,0 +1,7 @@
+view,assumption,low_bn,base_bn,high_bn,spread_bn
+labs,Revenue per GW trend (price vs efficiency),272,608,1517,1245
+labs,Share of planned power on time,524,608,693,169
+labs,Lag from power to revenue,429,608,714,285
+anthropic,Revenue per GW trend (price vs efficiency),175,392,976,801
+anthropic,Share of planned power on time,328,392,455,127
+anthropic,Lag from power to revenue,328,392,502,174
