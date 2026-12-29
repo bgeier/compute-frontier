@@ -69,6 +69,24 @@ It is off by default. The deploy adds GoatCounter's script only when the reposit
 site code, such as `computeatlas` for `computeatlas.goatcounter.com`. Forks and local builds count
 nothing.
 
+## Monday email
+
+Readers can subscribe to a weekly email of what moved. [Buttondown](https://buttondown.com) keeps the
+addresses and sends it. The Monday refresh saves the email as a draft (`engine/newsletter.py`), and a
+person reads and sends it. A week with nothing notable makes no draft.
+
+It is off by default. To turn it on:
+
+1. Create a Buttondown newsletter. In its settings, add a postal address (US law requires one in every
+   email), and leave double opt-in on and open and click tracking off.
+2. Add its API key as the repository secret `BUTTONDOWN_API_KEY`. The Monday refresh then saves drafts.
+   Check that your plan includes the API.
+3. Send yourself a test email, and check that it shows the postal address and an unsubscribe link.
+4. Set the repository variable `ATLAS_BUTTONDOWN` to the newsletter's username, and run the `deploy`
+   workflow. The Subscribe button appears.
+
+To see this week's email without saving it: `python3 -m engine.newsletter --changes <changes.json>`.
+
 ## Run it locally
 
 **The static site** (what GitHub Pages serves). Run this inside the dev container:

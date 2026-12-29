@@ -198,6 +198,9 @@ class FillTests(unittest.TestCase):
         self.assertEqual(self.wrote, [])
 
 
+TOTALS = {"campuses": 1, "operational_gw": 1.0, "h100e": 1, "change": {"campuses": 0, "operational_gw": 0.0, "h100e": 0}}
+
+
 class ChangeLogTests(unittest.TestCase):
     def test_dossier_leaks(self):
         self.assertIsNone(checks.no2_leak({"status": "review", "watch": None}))
@@ -216,6 +219,14 @@ class ChangeLogTests(unittest.TestCase):
         self.assertIn("up again", self.change(eased, up)[0])
         self.assertIn("up since", self.change(eased, {**up, "onset": "2026-11-01"})[0])
         self.assertEqual(self.change(up, {"status": "review"}), [])
+        self.assertIn("(source unclear)", self.change({"status": "review"}, {**up, "review": {"verdict": "unclear"}})[0])
+
+    def test_a_same_day_rerun_keeps_the_weekly_kind(self):
+        def log(before, now):
+            old = mock.Mock(history={"runs": [{"date": "2026-12-07", "since": "2026-12-01", "items": [], "kind": before, "totals": TOTALS}]})
+            return changes.history(old, {"date": "2026-12-07", "since": "2026-12-07", "items": [], "kind": now, "totals": TOTALS})["runs"]
+        self.assertEqual([r["kind"] for r in log("weekly", "manual")], ["weekly"])
+        self.assertEqual([r["kind"] for r in log("manual", "weekly")], ["weekly"])
 
 
 if __name__ == "__main__":

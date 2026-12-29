@@ -322,12 +322,14 @@ def diff_surroundings(sid: str, name: str, do: dict, dn: dict) -> list[dict]:
     # Two-week alerts: news when one starts or stops, not when a campus is first measured.
     no, nn = do.get("no2") or {}, dn.get("no2") or {}
     if no.get("status") in ("none", "single", "small", "sustained", "review") and nn.get("status") == "sustained":
+        # A reviewer may have put it down to something else, or to nothing certain: that goes along.
+        verdict = {"verdict": v} if (v := (nn.get("review") or {}).get("verdict")) else {}
         if no.get("status") != "sustained" or no.get("onset") != nn.get("onset"):
-            items.append(_item("no2_alert", sid, name, None, {"onset": nn.get("onset"), "ongoing": nn.get("ongoing")}, date=nn.get("onset")))
+            items.append(_item("no2_alert", sid, name, None, {"onset": nn.get("onset"), "ongoing": nn.get("ongoing"), **verdict}, date=nn.get("onset")))
         elif no.get("ongoing") and not nn.get("ongoing"):
-            items.append(_item("no2_alert", sid, name, "ongoing", {"onset": nn.get("onset"), "ongoing": False}, date=nn.get("onset")))
+            items.append(_item("no2_alert", sid, name, "ongoing", {"onset": nn.get("onset"), "ongoing": False, **verdict}, date=nn.get("onset")))
         elif nn.get("ongoing") and not no.get("ongoing"):
-            items.append(_item("no2_alert", sid, name, "eased", {"onset": nn.get("onset"), "ongoing": True}, date=nn.get("onset")))
+            items.append(_item("no2_alert", sid, name, "eased", {"onset": nn.get("onset"), "ongoing": True, **verdict}, date=nn.get("onset")))
     return items
 
 
@@ -479,6 +481,8 @@ def history(old: Export, run: dict) -> dict:
                   for k, v in run["totals"]["change"].items()}
         run = {**run, "since": prior["since"], "items": items,
                "totals": {**run["totals"], "change": change}}
+        if "kind" in run and prior.get("kind") == "weekly":
+            run["kind"] = "weekly"      # one entry a day: the weekly run stays the weekly run
         if prior.get("baseline"):
             run["baseline"] = True
     runs.append(run)
@@ -526,6 +530,9 @@ def _link(text: str, url: str | None) -> str:
     return f"[{text}]({url})" if url else text
 
 
+NO2_VERDICT = {"other-source": " (likely another source nearby)", "unclear": " (source unclear)"}
+
+
 def line(it: dict) -> str:
     k, name, a, b, f = it["kind"], it.get("name"), it.get("before"), it.get("after"), it.get("field") or ""
     src = it.get("source")
@@ -563,9 +570,10 @@ def line(it: dict) -> str:
     if k == "no2_year":
         return f"**{name}**: NO₂ for {b.get('year')}" + (f", {b['excess_pct']:+.1f}% over background" if b.get("excess_pct") is not None else "")
     if k == "no2_alert":
+        why = NO2_VERDICT.get(b.get("verdict"), "")
         if b.get("ongoing"):
-            return f"**{name}**: satellite NO₂ is up" + (f" again, in a rise that began {b.get('onset')}" if a else f" since {b.get('onset')}")
-        return f"**{name}**: satellite NO₂ " + (f"rise that began {b.get('onset')} has eased" if a else f"rose from {b.get('onset')}, since eased")
+            return f"**{name}**: satellite NO₂ is up" + (f" again, in a rise that began {b.get('onset')}" if a else f" since {b.get('onset')}") + why
+        return f"**{name}**: satellite NO₂ " + (f"rise that began {b.get('onset')} has eased" if a else f"rose from {b.get('onset')}, since eased") + why
     if k == "capex_cash":
         how = "above" if it.get("over") else "back below"
         return (f"**{name}**: capex went {how} operating cash flow in {b['q']}, ${b['capex_bn']:.1f}B vs ${b['ocf_bn']:.1f}B "
@@ -658,12 +666,15 @@ def main(argv: list[str] | None = None) -> None:
     ap.add_argument("--new", required=True, type=Path, help="this run's export (changes.json and changes.xml go here)")
     ap.add_argument("--old", required=True, type=Path, help="the last published export (its changes.json is the history)")
     ap.add_argument("--since-ref", help="git ref of the last published run, to list PRs merged since")
+    ap.add_argument("--kind", help="what started this run (weekly, sec or manual), kept in the log for engine/newsletter.py")
     ap.add_argument("--site-url", default=SITE_URL, help="link for the RSS channel and items")
     args = ap.parse_args(argv)
     if not (args.new / "campuses.json").exists():
         ap.error(f"{args.new} has no campuses.json")
     old, new = Export(args.old), Export(args.new)
     run = build_run(old, new, args.since_ref)
+    if args.kind:
+        run["kind"] = args.kind
     hist = history(old, run)
     (args.new / "changes.json").write_text(json.dumps(hist, ensure_ascii=False, separators=(",", ":"), default=str))
     (args.new / "changes.xml").write_bytes(rss(hist, args.site_url))
