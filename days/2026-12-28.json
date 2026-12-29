@@ -572,6 +572,10 @@
       {
         "id": "google-global",
         "kind": "rss"
+      },
+      {
+        "id": "google-campus",
+        "kind": "rss"
       }
     ],
     "title": "Tokyo locals sue to block data centers amid global pushback - Investor Junkie",

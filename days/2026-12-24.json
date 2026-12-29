@@ -1739,6 +1739,10 @@
       {
         "id": "google-global",
         "kind": "rss"
+      },
+      {
+        "id": "google-financing",
+        "kind": "rss"
       }
     ],
     "title": "AI infrastructure deals set to accelerate in 2027 despite higher funding costs: Morgan Stanley - The Economic Times",
