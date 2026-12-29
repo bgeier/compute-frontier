@@ -56,7 +56,7 @@ def week_runs(runs: list[dict]) -> list[dict]:
 
 def _esc(text: str) -> str:
     """Plain text for a Markdown email: no formatting, HTML, links or template tags get through."""
-    text = re.sub(r"(?i)(?:https?://|www\.)\S+", "(link removed)", " ".join(str(text).split()))
+    text = re.sub(r"(?i)(?:[a-z][a-z0-9+.-]*://|www\.|mailto:)\S+|\S+@\S+\.\w+|\b[\w-]+(?:\.[\w-]+)*\.[a-z]{2,}/\S*", "(link removed)", " ".join(str(text).split()))
     text = text if len(text) <= MAX_TEXT else text[:MAX_TEXT - 1].rstrip() + "…"
     text = text.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace("{", "&#123;").replace("}", "&#125;")
     return re.sub(r"([\\`*_\[\]#|~!])", r"\\\1", text)
@@ -104,7 +104,7 @@ def compose(changes: dict, site_url: str = SITE_URL, power: dict | None = None) 
         text = text.replace(" `**`", "").replace(" `†`", "")
         sid, entry = it.get("id"), it.get("entry") or (it.get("after") if isinstance(it.get("after"), dict) else {})
         links = []
-        if sid and re.fullmatch(r"(epoch|planned|underwater):[\w./-]+", sid):
+        if sid and it.get("kind") != "campus_removed" and re.fullmatch(r"(epoch|planned|underwater):[\w./-]+", sid):
             links.append(f"[See the campus]({campus_url(site, sid)})")
         if (src := _url(it.get("source"))) and entry.get("origin") == "compute-frontier":
             links.append(f"[Source]({src})")
@@ -120,7 +120,7 @@ def compose(changes: dict, site_url: str = SITE_URL, power: dict | None = None) 
 
 def request(subject: str, body: str, key: str, date: str) -> urllib.request.Request:
     """The call that saves the draft. The same week always sends the same idempotency key, so a rerun
-    gets the first draft back instead of making another."""
+    gets the first draft back instead of making another, even if that draft was deleted since."""
     week = "compute-frontier-email-%d-%d" % _week(date)
     return urllib.request.Request(API, method="POST", data=json.dumps({
         "subject": subject, "body": body, "status": "draft"}).encode(), headers={
@@ -144,7 +144,7 @@ def create(subject: str, body: str, key: str, date: str, opener=urllib.request.u
         status = json.load(f).get("status")
     if status != "draft":
         raise RuntimeError(f"Buttondown answered with status {status!r} instead of a draft: check it now")
-    return "Draft saved. Read it and send it at https://buttondown.com/emails"
+    return "Draft saved, now or earlier this week. Read it and send it at https://buttondown.com/emails"
 
 
 def main(argv: list[str] | None = None) -> int:

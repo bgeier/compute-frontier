@@ -57,12 +57,18 @@ class ComposeTests(unittest.TestCase):
         self.assertIsNone(nl.compose({"runs": [run("2026-12-07", None, status("A"), baseline=True)]}))
 
     def test_public_text_cannot_format_link_or_template(self):
-        bad = "X](http://evil.example) <img src=x> {{ subscriber.email }} {% if %} **b** https://evil.example www.evil.example"
+        bad = "X](http://evil.example) <img src=x> {{ subscriber.email }} {% if %} **b** https://evil.example www.evil.example evil.example/x a@evil.example ftp://evil.example"
         it = {**status("X"), "id": "epoch:x) [a](http://evil.example", "name": bad, "source": "javascript:alert(1)"}
         body = nl.compose({"runs": [run("2026-12-07", "2026-12-01", it)]})[1]
         line = next(x for x in body.splitlines() if x.startswith("- "))
         for s in ("X](", "<img", "{{", "{%", "evil.example", "javascript"):
             self.assertNotIn(s, line)
+
+    def test_plain_names_and_removed_campuses(self):
+        it = {"kind": "campus_removed", "id": "epoch:a", "name": "Character.AI (12.5 MW/hall)", "before": {"status": "planned"}, "after": None}
+        body = nl.compose({"runs": [run("2026-12-07", "2026-12-01", it)]})[1]
+        self.assertIn("Character.AI (12.5 MW/hall)", body)
+        self.assertNotIn("See the campus", body)            # its page is gone
 
     def test_no2_alert_wording(self):
         def mail(verdict):
