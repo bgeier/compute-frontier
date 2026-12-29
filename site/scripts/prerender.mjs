@@ -4,13 +4,14 @@
 //                                          canonical and og/twitter tags, and its main facts as
 //                                          HTML inside #root (the app replaces them when it starts)
 //   dist/sitemap.xml, dist/robots.txt
+//   dist/pulse/index.html                 a copy of the newest dated issue in site/public/pulse/<date>/
 //   dist/404.html                          the app, so a deep link without a page still opens
 //   dist/og/default.png, dist/og/<source>/<slug>.png   link preview images (scripts/cards.mjs, #44)
 //
 // <source> is the id's prefix ('epoch:x' -> site/epoch/x/, 'planned:y' -> site/planned/y/), the
 // rule campusPath in src/Atlas.tsx follows. Reads the data vite copied into dist/data/.
 // Env: ATLAS_BASE (as vite.config.ts), ATLAS_SITE_URL (the public URL of the base).
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { renderCards } from './cards.mjs';
@@ -143,6 +144,20 @@ export function publishedSites() {
     });
 }
 
+/** Fills the site's address into each pulse issue, and serves the newest at pulse/. Returns the dates. */
+function pulseIssues() {
+  const dir = join(DIST, 'pulse');
+  const dates = existsSync(dir) ? readdirSync(dir).filter((d) => /^\d{4}-\d{2}-\d{2}$/.test(d)).sort() : [];
+  for (const d of dates) {
+    const file = join(dir, d, 'index.html');
+    const html = readFileSync(file, 'utf8').replaceAll('__ATLAS_SITE_URL__', SITE_URL).replaceAll('__ATLAS_BASE__', BASE);
+    if (html.includes('__ATLAS_')) throw new Error(`pulse/${d}: unfilled placeholder`);
+    writeFileSync(file, html);
+    if (d === dates.at(-1)) writeFileSync(join(dir, 'index.html'), html);
+  }
+  return dates;
+}
+
 async function main() {
   const t0 = Date.now();
   const template = readFileSync(join(DIST, 'index.html'), 'utf8');
@@ -164,20 +179,21 @@ async function main() {
     writeFileSync(join(DIST, 'site', dir, slug, 'index.html'), html);
   }
 
+  const pulse = pulseIssues();
   // The home page links every campus page, so crawlers find them without the sitemap too.
   if (sites.length) {
     const list = [...sites].sort((a, b) => a.name.localeCompare(b.name))
       .map((s) => `<li><a href="${esc(BASE + pagePath(s.id))}">${esc(s.name)}</a>${s.status ? `: ${esc(s.status)}` : ''}</li>`).join('');
     writeFileSync(join(DIST, 'index.html'), withRoot(template, `<article class="prerendered" style="max-width:720px;margin:0 auto;padding:24px 16px;color:#e6e9ef">
 <h1>Compute Frontier</h1><p>Every known AI data center on one map, with a dossier per campus and how fast the scalers build.</p>
-<h2>Data centers</h2><ul>${list}</ul></article>`));
+${pulse.length ? `<p><a href="${esc(BASE)}pulse/">Pulse report, ${esc(pulse.at(-1))}: what moved the build-out</a></p>\n` : ''}<h2>Data centers</h2><ul>${list}</ul></article>`));
   }
 
-  const urls = [SITE_URL, ...sites.map((s) => SITE_URL + pagePath(s.id))];
+  const urls = [SITE_URL, ...pulse.map((d) => `${SITE_URL}pulse/${d}/`), ...sites.map((s) => SITE_URL + pagePath(s.id))];
   writeFileSync(join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n`
     + urls.map((u) => `  <url><loc>${esc(u)}</loc><lastmod>${lastmod}</lastmod></url>\n`).join('') + '</urlset>\n');
   writeFileSync(join(DIST, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${SITE_URL}sitemap.xml\n`);
-  console.log(`prerender: ${sites.length} campus pages, ${Object.keys(images).length} preview images, sitemap with ${urls.length} URLs (${((Date.now() - t0) / 1000).toFixed(1)}s)`);
+  console.log(`prerender: ${sites.length} campus pages, ${pulse.length} pulse issues, ${Object.keys(images).length} preview images, sitemap with ${urls.length} URLs (${((Date.now() - t0) / 1000).toFixed(1)}s)`);
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) await main();

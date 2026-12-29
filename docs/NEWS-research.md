@@ -23,6 +23,7 @@ requires no API key or LLM and never updates main, the data branch, or Pages.
   or deferred minutes are retried across runs for at most 48 hours. A run attempts up
   to 1,440 minutes (one day) within a bounded time budget and prioritizes recent minutes, so a
   run after a long gap can catch up before minutes expire.
+- Google News searches in Chinese (mainland and Taiwan), Portuguese and English follow Chinese operators and their overseas sites. See "China-linked projects" in the evidence standards before using them.
 - DCD, Data Center Knowledge, Utility Dive, Canary Media and Google News RSS continue
   alongside GDELT. Utility Dive and Canary Media filter headlines for data centers and
   related power coverage. Verify the publisher behind Google News redirect URLs during

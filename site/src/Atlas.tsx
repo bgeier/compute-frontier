@@ -941,6 +941,9 @@ function ChangesPanel({ changes, delayed, open, onClose }: { changes: any; delay
         What changed in the data at each weekly refresh: campuses, status, timeline entries, owners and users, filings. Follow it by {rss}.
       </p>
       <Subscribe />
+      <p style={{ fontSize: 13, margin: '0 0 10px' }}>
+        <a href={`${BASE}pulse/`} style={{ color: '#4fb3ff' }}>Read the latest pulse report</a>: the money, power, chip and permit news behind these changes.
+      </p>
       {!runs.length && <p style={{ fontSize: 12, color: INK2 }}>No change log in this build yet.</p>}
       {shown.map((run: any) => {
         const items = run.items || [];
@@ -1542,6 +1545,7 @@ export default function Atlas() {
           {' '}with a better source. How it works:{' '}
           <a href={`${BASE}methodology/`} style={{ color: '#9aa4b2' }}>Methodology</a>,{' '}
           <a href="https://github.com/bgeier/compute-frontier#readme" target="_blank" rel="noopener noreferrer" style={{ color: '#9aa4b2' }}>README</a>.
+          News behind the changes: <a href={`${BASE}pulse/`} style={{ color: '#9aa4b2' }}>Pulse report</a>.
           Weekly changes: <a href={`${DATA}changes.xml`} target="_blank" rel="noopener noreferrer" style={{ color: '#9aa4b2' }}>RSS feed</a>.
           Not investment advice.
         </div>

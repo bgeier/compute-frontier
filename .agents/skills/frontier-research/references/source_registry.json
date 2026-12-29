@@ -78,6 +78,31 @@
       "id": "google-global",
       "url": "https://news.google.com/rss/search?q=%28%22data+centre%22+OR+%22AI+campus%22%29+%28construction+OR+power+OR+investment+OR+delay%29+when%3A7d&hl=en-GB&gl=GB&ceid=GB%3Aen",
       "fallback": true
+    },
+    {
+      "id": "google-china-filings",
+      "url": "https://news.google.com/rss/search?q=%28%E6%99%BA%E7%AE%97%E4%B8%AD%E5%BF%83+OR+%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83+OR+%E7%AE%97%E5%8A%9B%E4%B8%AD%E5%BF%83%29+%28%E5%85%AC%E5%91%8A+OR+%E4%B8%AD%E6%A0%87+OR+%E6%8B%9B%E6%A0%87+OR+%E8%8A%82%E8%83%BD%E5%AE%A1%E6%9F%A5+OR+%E5%8B%9F%E9%9B%86%E8%B5%84%E9%87%91%29+when%3A7d&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
+      "fallback": true
+    },
+    {
+      "id": "google-china-operators",
+      "url": "https://news.google.com/rss/search?q=%28%E6%B6%A6%E6%B3%BD%E7%A7%91%E6%8A%80+OR+%E4%B8%87%E5%9B%BD%E6%95%B0%E6%8D%AE+OR+%E4%B8%96%E7%BA%AA%E4%BA%92%E8%81%94+OR+%E7%A7%A6%E6%B7%AE%E6%95%B0%E6%8D%AE+OR+%E5%85%89%E7%8E%AF%E6%96%B0%E7%BD%91+OR+%E5%AD%97%E8%8A%82%E8%B7%B3%E5%8A%A8%29+%28%E6%95%B0%E6%8D%AE%E4%B8%AD%E5%BF%83+OR+%E6%99%BA%E7%AE%97+OR+%E7%AE%97%E5%8A%9B%29+when%3A7d&hl=zh-CN&gl=CN&ceid=CN%3Azh-Hans",
+      "fallback": true
+    },
+    {
+      "id": "google-taiwan",
+      "url": "https://news.google.com/rss/search?q=%28%E8%B3%87%E6%96%99%E4%B8%AD%E5%BF%83+OR+%E7%AE%97%E5%8A%9B%29+%28%E5%AD%97%E7%AF%80%E8%B7%B3%E5%8B%95+OR+%E9%98%BF%E9%87%8C%E5%B7%B4%E5%B7%B4+OR+%E9%A8%B0%E8%A8%8A+OR+%E8%8F%AF%E7%82%BA+OR+%E4%B8%AD%E5%9C%8B%29+%28%E6%99%B6%E7%89%87+OR+%E6%B5%B7%E5%A4%96+OR+%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6%29+when%3A7d&hl=zh-TW&gl=TW&ceid=TW%3Azh-Hant",
+      "fallback": true
+    },
+    {
+      "id": "google-china-overseas",
+      "url": "https://news.google.com/rss/search?q=%28ByteDance+OR+TikTok+OR+Alibaba+OR+Tencent+OR+Huawei+OR+GDS+OR+DayOne%29+%28%22data+center%22+OR+%22data+centre%22%29+%28Malaysia+OR+Thailand+OR+Indonesia+OR+Brazil+OR+Finland+OR+Norway+OR+lease+OR+loan+OR+license%29+when%3A7d&hl=en-US&gl=US&ceid=US%3Aen",
+      "fallback": true
+    },
+    {
+      "id": "google-brazil",
+      "url": "https://news.google.com/rss/search?q=%28%22data+center%22+OR+datacenter%29+%28TikTok+OR+ByteDance+OR+Pec%C3%A9m+OR+Omnia%29+when%3A7d&hl=pt-BR&gl=BR&ceid=BR%3Apt-419",
+      "fallback": true
     }
   ]
 }

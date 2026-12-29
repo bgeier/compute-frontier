@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from engine.campus_research import apply
+from engine.campus_research import apply, not_built
 from engine.changes import Export, build_run, history, markdown, rss, site_path
 from engine.post_draft import draft
 
@@ -55,6 +55,14 @@ class ResearchTests(unittest.TestCase):
             self.assertEqual(rerun["runs"][-1], run)
             self.assertIn(URL, draft(rerun))
             self.assertIn(b"stalled", rss(rerun))
+
+    def test_zero_counts_are_not_operational(self):
+        zero = {**ROW, "status": "No buildings operational yet.", "buildings": 0}
+        site = {**CAMPUS, "status": "operational", "timeline": [zero, {**zero, "date": "2027-06-01", "power_mw": 90}]}
+        self.assertEqual(not_built(site, DAY)["status"], "under construction")
+        for known in ({"buildings": 1}, {"power_mw": 20}, {"buildings": None}):
+            running = {**site, "timeline": [{**zero, **known}]}
+            self.assertEqual(not_built(running, DAY), running)
 
     def test_newer_upstream_status_takes_precedence(self):
         epoch = {**CAMPUS, "timeline": [ROW, {**ROW, "date": "2026-12-13", "status": "Work resumed"}]}

@@ -69,6 +69,14 @@ def load(path=DATA):
     return data["sites"]
 
 
+def not_built(site, today):
+    """Epoch notes such as "No buildings operational yet" read as operational; its zero counts say otherwise."""
+    past = [row for row in site.get("timeline") or [] if row.get("date") and row["date"] <= today]
+    if site["status"] == "operational" and past and past[-1].get("buildings") == 0 and past[-1].get("power_mw") == 0:
+        return {**site, "status": "under construction"}
+    return site
+
+
 def apply(site, events, today, classify):
     upstream = site.get("timeline") or []
     effective_timeline = list(upstream)
