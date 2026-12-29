@@ -837,7 +837,11 @@ function runSummary(run: any): string {
 }
 const runWhen = (run: any) => (Date.now() - Date.parse(run.date) < 8 * 864e5 ? 'This week' : run.date);
 
-function ChangeLine({ it, open }: { it: any; open: (id: string) => void }) {
+/** A change, and a note when one of our own entries was corrected after it was logged. */
+const ChangeLine = (p: { it: any; open: (id: string) => void }) => (
+  <><ChangeText {...p} />{p.it.reworded ? ` (updated ${p.it.reworded})` : ''}</>
+);
+function ChangeText({ it, open }: { it: any; open: (id: string) => void }) {
   const a = it.before, b = it.after, f = it.field || '';
   const label = FIELD_LABEL[f] || f;
   // The campus name links to its page and opens it here; scalers and methods have no page.
@@ -846,7 +850,7 @@ function ChangeLine({ it, open }: { it: any; open: (id: string) => void }) {
     : <b>{it.name}</b>;
   const src = it.source && /^https?:\/\//.test(it.source)
     ? <> (<a href={it.source} target="_blank" rel="noopener noreferrer nofollow" style={{ color: '#9aa4b2' }}>source</a>)</> : null;
-  const clipped = (t: any) => (String(t).length > 220 ? String(t).slice(0, 219) + '…' : String(t));
+  const clipped = (t: any) => (String(t).length > 430 ? String(t).slice(0, 429) + '…' : String(t));
   const quote = (e: any) => (e?.text ? <>: {e.date} “<Linked text={clipped(e.text)} />”{MARK[e.basis] ? ` ${MARK[e.basis]}` : ''}{e.origin === 'compute-frontier' ? ' (Compute Frontier research)' : ''}</> : null);
   switch (it.kind) {
     case 'campus_new': return <>New: {name} ({[b?.operator, b?.country, b?.status].filter(Boolean).join(', ')}{b?.power_mw ? `, ${changeNum('power_mw', b.power_mw)} MW` : ''}){src}</>;

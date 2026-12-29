@@ -76,7 +76,7 @@ class ComposeTests(unittest.TestCase):
                   "after": {"onset": "2026-01-15", "ongoing": True, "verdict": verdict}}
             return nl.compose({"runs": [run("2026-12-07", "2026-12-01", it)]})
         self.assertNotIn("unclear", mail("campus")[1])
-        self.assertIn("is up since 2026-01-15 (source unclear)", mail("unclear")[1])
+        self.assertIn("is up since 15 January 2026 (source unclear)", mail("unclear")[1])
         self.assertIsNone(mail("other-source"))         # not news about this campus
 
 
