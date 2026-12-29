@@ -38,6 +38,7 @@ INTERVALS = {
     "surroundings/air.json": 7 + 3,
     "power/plants.json": 31 + 5,
     "surroundings/no2.json": 31 + 5,
+    "no2 (latest window ends)": 16 + 6 + 7 + 5,   # half a month, the data lag, a weekly run, grace
     "osm (oldest region)": 31 + 5,     # monthly, a few regions per weekly run
 }
 

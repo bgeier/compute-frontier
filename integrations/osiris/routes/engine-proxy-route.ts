@@ -1,7 +1,7 @@
 import { NextRequest } from 'next/server';
 
 /**
- * Osiris -> compute-atlas engine proxy.
+ * Osiris -> Compute Frontier engine proxy.
  * Same-origin passthrough so the browser avoids CORS.
  * /api/engine/<path>  ->  ${ENGINE_URL}/<path>
  */

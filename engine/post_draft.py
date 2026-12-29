@@ -131,7 +131,7 @@ def draft(changes: dict, site_url: str = SITE_URL) -> str:
 
     totals = (f"{t.get('campuses', 0)} campuses, {_f(t.get('operational_gw')):.2f} GW operational, "
               f"{_f(t.get('h100e')) / 1e6:.2f}M H100e")
-    out = [f"### Compute atlas, week of {date}", ""]
+    out = [f"### Compute Frontier, week of {date}", ""]
     if first:
         out += [f"First publish: {totals}. Nothing notable this week: the change log starts here, "
                 "so every campus counts as new.", "", f"Map: {site_url.rstrip('/')}/", ""]

@@ -12,6 +12,23 @@ STAGES = {"announced","land acquired","rezoning filed","rezoning approved","perm
           "interconnection requested","under construction","stalled","cancelled"}
 OUTCOMES = {"accepted","duplicate","irrelevant","rejected","deferred"}
 
+def validate_no2(path):
+    """Verdicts on satellite NO2 alerts. engine/no2.py ignores a file it can't read, which would hide
+    every reviewed alert, so mistakes have to show up here."""
+    seen = set()
+    for r in json.loads(path.read_text())["reviews"]:
+        site = r["site"]
+        require(isinstance(site, str) and site and site not in seen, f"{site}: invalid/duplicate NO2 review")
+        seen.add(site)
+        require(r["status"] in ("sustained", "small"), f"{site}: NO2 status")
+        require(r["verdict"] in ("campus", "other-source", "unclear"), f"{site}: NO2 verdict")
+        require(iso_day(r["onset"]).day in (1, 15), f"{site}: NO2 onset is not the start of a window")
+        require(iso_day(r["onset"]) <= iso_day(r["date"]), f"{site}: NO2 review before the alert")
+        require(isinstance(r["note"], str) and r["note"].strip(), f"{site}: NO2 note")
+        if r["verdict"] != "unclear" or r.get("sources"):
+            validate_sources(r["sources"], site)
+    return len(seen)
+
 def validate(root=Path(".")):
     projects = json.loads((root/"engine/data/planned.json").read_text())["projects"]
     ids, matched = set(), set()
@@ -54,6 +71,7 @@ def validate(root=Path(".")):
             require("disputed" not in entry or type(entry["disputed"]) is bool, f"{site_id}: disputed flag")
             iso_day(entry["as_of"])
             validate_sources(entry["sources"], site_id)
+    validate_no2(root / "engine/data/no2_reviews.json")
     updates = load(root / "engine/data/epoch_research.json")
     print(f"Validated research for {len(updates)} Epoch campuses and reported users for {len(reported)}")
     print(f"Validated {len(projects)} projects and {len(ledger['decisions'])} news decisions")

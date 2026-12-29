@@ -20,7 +20,7 @@ import re
 import sys
 from pathlib import Path
 
-SITE_URL = "https://bgeier.github.io/compute-atlas"
+SITE_URL = "https://bgeier.github.io/compute-frontier"
 
 # Regional papers, named only where the paper of record for the place is obvious. Anything not
 # here is written as "local paper for <county>": look it up before pitching. No contact details.

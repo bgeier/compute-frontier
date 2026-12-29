@@ -1,7 +1,7 @@
 'use client';
 
 /**
- * compute-atlas — /atlas
+ * Compute Frontier — /atlas
  * Every known data center on one map (Epoch AI campuses, OpenStreetMap, PeeringDB), and a dossier
  * per site with yearly Sentinel-2 cloudless imagery to watch construction. Data comes from the
  * engine (engine/datacenters.py) through the /api/engine proxy. See docs/SPEC-poc.md.
@@ -10,6 +10,7 @@
  */
 import { Fragment, useEffect, useMemo, useRef, useState } from 'react';
 import 'maplibre-gl/dist/maplibre-gl.css';
+import { addNo2Layer, no2Features, No2Line, No2Panel, No2Section, showNo2Area } from '@/components/No2';
 
 const E = (p: string) => `/api/engine${p}`;
 const YEARS = [2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025];
@@ -148,7 +149,7 @@ function Surroundings({ s }: { s: any }) {
       {note('EPA ECHO. On-site turbines and backup generators are usually permitted under the campus’s or a power company’s name; “Synthetic minor” means the operator accepted limits to stay under major-source thresholds.')}
     </>)}
 
-    {h3('NO₂ from orbit')}
+    {h3('NO₂ from orbit, yearly average')}
     {no2.configured === false && <p style={{ fontSize: 12, color: '#9aa4b2' }}>
       Off: add a free NASA Earthdata token as <code>EARTHDATA_TOKEN</code> in <code>.devcontainer/.env</code> and restart the app.</p>}
     {no2.error && <p style={{ fontSize: 12, color: '#ff7a59' }}>{no2.error}</p>}
@@ -304,7 +305,7 @@ function PowerNearby({ p, u }: { p: any; u?: any }) {
   </>);
 }
 
-function Dossier({ id, onClose }: { id: string; onClose: () => void }) {
+function Dossier({ id, open, onClose }: { id: string; open: (id: string) => void; onClose: () => void }) {
   const [s, setS] = useState<any>(null);
   const [err, setErr] = useState('');
   const [big, setBig] = useState<number | 'esri' | null>(null);
@@ -330,6 +331,7 @@ function Dossier({ id, onClose }: { id: string; onClose: () => void }) {
         {row(s.source === 'epoch' ? 'Owner' : 'Operator', s.source === 'epoch' && s.owners?.length ? names(s.owners) : s.operator || '—')}
         {s.users && row('Users', names(s.users))}
         {row('Country', s.country || '—')}
+        <No2Line d={s.no2} />
         {row('Address', s.address || '—')}
         {s.source === 'epoch' && row('Location', s.geocode_quality === 'epoch' ? "Epoch AI's map"
           : s.geocode_quality === 'exact' ? 'geocoded from address'
@@ -370,7 +372,7 @@ function Dossier({ id, onClose }: { id: string; onClose: () => void }) {
         {s.part_of && row('Part of', s.part_of.replace(/^epoch:/, '') + ' (Epoch AI campus)')}
         {s.reported_users?.length > 0 && (<>
           <h3 style={{ fontSize: 13, fontWeight: 600, margin: '14px 0 2px' }}>Reported users</h3>
-          <div style={{ fontSize: 10, color: '#6b7280', marginBottom: 6 }}>Not in Epoch's data: researched by compute-atlas from the sources linked.</div>
+          <div style={{ fontSize: 10, color: '#6b7280', marginBottom: 6 }}>Not in Epoch's data: researched by Compute Frontier from the sources linked.</div>
           {s.reported_users.map((r: any, i: number) => (
             <div key={i} style={{ fontSize: 12, padding: '6px 0', borderTop: '1px solid #1c212c' }}>
               <div style={{ display: 'flex', gap: 6, alignItems: 'baseline', flexWrap: 'wrap' }}>
@@ -450,6 +452,7 @@ function Dossier({ id, onClose }: { id: string; onClose: () => void }) {
             <div>Source: <a href="https://epoch.ai/data/ai-data-centers" target="_blank" rel="noopener noreferrer" style={{ color: '#4fb3ff' }}>Epoch AI, AI data centers</a> (CC BY 4.0){s.retrieved ? `, retrieved ${s.retrieved}` : ''}.</div>
           </div>
         </>)}
+        <No2Section key={s.id} d={s.no2} open={open} />
         {s.source === 'epoch' && <Surroundings s={s} />}
         {s.power && <PowerNearby p={s.power} u={s.utility} />}
         {s.sources?.length > 0 && (<>
@@ -748,6 +751,34 @@ function GrowthPanel({ onClose }: { onClose: () => void }) {
   );
 }
 
+const gw = (mw: number) => (mw >= 1000 ? `${(mw / 1000).toFixed(1)} GW` : `${Math.round(mw)} MW`);
+
+/** Power online, on the way and planned for the tracked companies (engine/scalers.py power_totals). */
+function PowerTotals({ t }: { t: any }) {
+  const cells = [['Operational', 'operational', STATUS_COLOR.operational],
+    ['Building', 'building', STATUS_COLOR['under construction']], ['Planned', 'planned', STATUS_COLOR.planned]];
+  return (
+    <section aria-label="Hyperscaler power" style={{ marginBottom: 8, padding: '6px 8px', borderRadius: 6, background: '#151924', border: '1px solid #262b36' }}>
+      <dl style={{ display: 'flex', gap: 8, margin: 0 }}>
+        {cells.map(([label, key, color]) => (
+          <div key={key} style={{ flex: 1, minWidth: 0 }}>
+            <dt style={{ fontSize: 11, color: INK2 }}><span style={{ color }}>●</span> {label}</dt>
+            <dd style={{ margin: 0, fontSize: 17, fontWeight: 700, whiteSpace: 'nowrap' }}>{gw(t.mw[key])}</dd>
+          </div>))}
+      </dl>
+      <details style={{ fontSize: 11, color: '#6b7280', marginTop: 2 }}>
+        <summary style={{ cursor: 'pointer' }}>AI campuses of {t.companies.length} hyperscalers and AI labs</summary>
+        <p style={{ marginTop: 4 }}>{t.companies.join(', ')}. Shared campuses count once.</p>
+        <p style={{ marginTop: 4 }}><b>Operational</b>: online now, by Epoch AI's estimates. <b>Building</b>: still to come at campuses
+          already under way, as Epoch projects through {t.through}, plus researched projects under construction. <b>Planned</b>:
+          announced or in permitting{t.mw.paused > 0 && `; another ${gw(t.mw.paused)} is stalled and not counted`}.</p>
+        <p style={{ marginTop: 4 }}>Epoch's figures are total site power, cooling included; other projects are as announced. Covers the AI
+          campuses tracked here, not these companies' whole fleets. Not changed by the filters below. <a href="https://bgeier.github.io/compute-frontier/methodology/#power-totals" target="_blank" rel="noopener noreferrer" style={{ color: '#9aa4b2' }}>How it's counted</a></p>
+      </details>
+    </section>
+  );
+}
+
 export default function AtlasPage() {
   const el = useRef<HTMLDivElement>(null);
   const map = useRef<any>(null);
@@ -769,6 +800,13 @@ export default function AtlasPage() {
   const [showParts, setShowParts] = useState(false);
   const [plants, setPlants] = useState(false);
   const [plantData, setPlantData] = useState<any>(null);
+  const [no2, setNo2] = useState(false);              // two-week NO2 rings (engine/no2.py)
+  const [no2Data, setNo2Data] = useState<any>(null);
+  const [no2Err, setNo2Err] = useState('');
+  const [no2Win, setNo2Win] = useState<number | null>(null);   // null = overall result, else one window
+  const [no2Panel, setNo2Panel] = useState(false);
+  const no2Early = useRef(false);                    // turned on before the map loaded: move there once it has
+  const openNo2 = () => { if (!no2) { no2Early.current = !map.current; showNo2Area(map.current); } setNo2(true); setNo2Panel(true); setGrowth(false); };
 
   // data
   useEffect(() => {
@@ -795,6 +833,7 @@ export default function AtlasPage() {
         transformRequest: (url: string) => url.includes('cartocdn.com')
           ? { url: `${window.location.origin}/api/proxy-tiles?url=${encodeURIComponent(url)}` } : { url },
       });
+      m.on('style.load', () => m.setProjection({ type: 'globe' }));
       m.addControl(new maplibregl.NavigationControl({ showCompass: false }), 'bottom-right');
       m.on('load', () => {
         const first = m.getStyle().layers.find((l: any) => l.type === 'symbol')?.id;   // keep labels above imagery
@@ -826,6 +865,7 @@ export default function AtlasPage() {
         m.addLayer({ id: 'links-hq', type: 'circle', source: 'links', layout: { visibility: 'none' },
           filter: ['==', ['get', 'kind'], 'hq'],
           paint: { 'circle-radius': 4, 'circle-color': '#e6e9ef', 'circle-stroke-color': '#000', 'circle-stroke-width': 1 } });
+        addNo2Layer(m);
         m.addSource('dc', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
         m.addLayer({ id: 'peeringdb', type: 'circle', source: 'dc', filter: ['==', ['get', 'source'], 'peeringdb'],
           paint: { 'circle-radius': ['interpolate', ['linear'], ['zoom'], 2, 1.5, 10, 4], 'circle-color': '#9b8cff', 'circle-opacity': 0.7 } });
@@ -860,9 +900,18 @@ export default function AtlasPage() {
           });
           m.on('mouseleave', layer, () => popup.remove());
         }
+        m.on('mousemove', 'no2', (e: any) => {
+          const div = document.createElement('div');
+          div.style.cssText = 'color:#111;font-size:12px;background:#fff;padding:3px 6px;border-radius:4px;max-width:280px';
+          div.textContent = `NO₂ · ${e.features[0].properties.label}`;
+          popup.setLngLat(e.lngLat).setDOMContent(div).addTo(m);
+          m.getCanvas().style.cursor = 'pointer';
+        });
+        m.on('mouseleave', 'no2', () => { popup.remove(); m.getCanvas().style.cursor = ''; });
+        m.on('click', 'no2', (e: any) => { if (!e.defaultPrevented) setSel(e.features[0].properties.id); });
         const linkLabel = (p: any) => p.kind === 'hq' ? `${p.company} headquarters, ${p.hq}`
-          : p.role === 'parent' ? `${p.company} → parent ${p.parent} (${p.origin === 'override' ? 'compute-atlas' : 'Wikidata'})`
-          : `${p.company} → ${p.site}: ${p.role}, ${p.evidence}${p.origin === 'reported' ? ' (compute-atlas research)' : ' (Epoch AI)'}${p.disputed === true || p.disputed === 'true' ? ', denied by the operator' : ''}`;
+          : p.role === 'parent' ? `${p.company} → parent ${p.parent} (${p.origin === 'override' ? 'Compute Frontier' : 'Wikidata'})`
+          : `${p.company} → ${p.site}: ${p.role}, ${p.evidence}${p.origin === 'reported' ? ' (Compute Frontier research)' : ' (Epoch AI)'}${p.disputed === true || p.disputed === 'true' ? ', denied by the operator' : ''}`;
         m.on('mousemove', 'plants', (e: any) => {
           const p = e.features[0].properties;
           const div = document.createElement('div');
@@ -884,6 +933,7 @@ export default function AtlasPage() {
           m.on('click', id, (e: any) => { const p = e.features[0].properties; if (p.site_id) { e.preventDefault(); setSel(p.site_id); } });
         }
         map.current = m;
+        if (no2Early.current) showNo2Area(m);
         setFeatures((f) => [...f]);   // trigger the data effect now that the source exists
       });
     })();
@@ -915,6 +965,14 @@ export default function AtlasPage() {
     if (src && plantData) src.setData(plantData);
     if (m.getLayer('plants')) m.setLayoutProperty('plants', 'visibility', plants ? 'visible' : 'none');
   }, [plants, plantData, features]);
+  useEffect(() => {
+    if (no2 && !no2Data) fetch(E('/datacenters/no2')).then((r) => (r.ok ? r.json() : Promise.reject(r.status))).then((d) => { setNo2Data(d); setNo2Err(''); }).catch(() => setNo2Err('Could not load the NO₂ data.'));
+  }, [no2, no2Data]);
+  useEffect(() => {
+    const m = map.current; if (!m?.getLayer('no2')) return;
+    if (no2Data) m.getSource('no2').setData(no2Features(no2Data, no2Win));
+    m.setLayoutProperty('no2', 'visibility', no2 ? 'visible' : 'none');
+  }, [no2, no2Data, no2Win, features]);
   useEffect(() => {
     if (links && !linkData) fetch(E('/datacenters/connections')).then((r) => r.json()).then(setLinkData).catch(() => {});
   }, [links, linkData]);
@@ -958,13 +1016,23 @@ export default function AtlasPage() {
     setSel(f.properties.id); setQ('');
   };
 
+  // Open a campus from the NO2 list or a campus panel, without zooming past its surroundings.
+  const openSite = (id: string) => {
+    const f = features.find((x) => x.properties.id === id);
+    if (f) map.current?.flyTo({ center: f.geometry.coordinates, zoom: 9 });
+    if (window.innerWidth < 980) setNo2Panel(false);   // no room for both panels
+    setSel(id);
+  };
+
   return (
     <main style={{ position: 'fixed', inset: 0, background: '#0b0d12', color: '#e6e9ef', fontFamily: 'system-ui, sans-serif' }}>
       <div ref={el} style={{ position: 'absolute', inset: 0 }} />
       <div style={{ position: 'absolute', top: 12, left: 12, width: 300, maxWidth: 'calc(100% - 24px)', zIndex: 5,
+                    maxHeight: 'calc(100% - 24px)', overflowY: 'auto',
                     background: 'rgba(12,14,20,0.92)', border: '1px solid #262b36', borderRadius: 8, padding: 12 }}>
-        <div style={{ fontWeight: 700, letterSpacing: 1 }}>COMPUTE ATLAS</div>
+        <div style={{ fontWeight: 700, letterSpacing: 1 }}>COMPUTE FRONTIER</div>
         <div style={{ fontSize: 11, color: '#9aa4b2', marginBottom: 8 }}>Known data centers, and how they grow</div>
+        {status?.power_totals && <PowerTotals t={status.power_totals} />}
         <input value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search name, operator, country"
           style={{ width: '100%', padding: '6px 8px', borderRadius: 6, background: '#151924', border: '1px solid #262b36', fontSize: 13 }} />
         {matches.length > 0 && (
@@ -1015,7 +1083,7 @@ export default function AtlasPage() {
               </label>))}
             <div style={{ fontSize: 10, color: '#6b7280', marginTop: 2 }}>
               Lines run to company headquarters, not to where the compute is used. Epoch AI's owners and users, plus users
-              compute-atlas researched (open a campus for sources). Hover a line for its evidence.
+              Compute Frontier researched (open a campus for sources). Hover a line for its evidence.
               {linkData?.no_hq?.length > 0 && ` No headquarters set for: ${linkData.no_hq.join(', ')}.`}
             </div>
           </div>)}
@@ -1028,11 +1096,15 @@ export default function AtlasPage() {
               <option value="wr">only high overall water risk</option>
             </select>
           </label>
+          <label style={{ display: 'flex', alignItems: 'center', gap: 6, fontSize: 12, padding: '6px 0 0' }}>
+            <input type="checkbox" checked={no2} onChange={() => (no2 ? setNo2(false) : openNo2())} /> NO₂ change (satellite, North America)
+            {no2 && !no2Panel && <button onClick={openNo2} style={{ marginLeft: 'auto', color: '#4fb3ff' }}>list</button>}
+          </label>
           {water && <div style={{ fontSize: 10, color: '#6b7280', marginTop: 2 }}>
             High or extremely high in WRI Aqueduct 4.0 ({water === 'ws' ? 'baseline water stress, 1979–2019' : 'overall water risk: quantity, quality and regulatory risk'}).
             Where sites are, not their effect. Counts above are filtered.</div>}
         </div>
-        <button onClick={() => setGrowth(true)} style={{ marginTop: 10, width: '100%', padding: '6px 8px', borderRadius: 6, fontSize: 12,
+        <button onClick={() => { setGrowth(true); setNo2Panel(false); }} style={{ marginTop: 10, width: '100%', padding: '6px 8px', borderRadius: 6, fontSize: 12,
                   background: '#151924', border: '1px solid #262b36', textAlign: 'left' }}>
           📈 Scaler growth vs borrowing →
         </button>
@@ -1051,7 +1123,9 @@ export default function AtlasPage() {
           Data: Epoch AI “AI data centers” (CC-BY 4.0) · © OpenStreetMap contributors (ODbL) · PeeringDB · WRI Aqueduct 4.0 (CC-BY 4.0) · EPA ECHO · SEC EDGAR · NASA HAQAST / Copernicus Sentinel-5P
         </div>
       </div>
-      {sel && <Dossier id={sel} onClose={() => setSel(null)} />}
+      {sel && <Dossier id={sel} open={openSite} onClose={() => setSel(null)} />}
+      {no2Panel && no2 && <No2Panel data={no2Data} err={no2Err} win={no2Win} setWin={setNo2Win} sel={sel} onClose={() => setNo2Panel(false)}
+        open={openSite} />}
       {growth && <GrowthPanel onClose={() => setGrowth(false)} />}
     </main>
   );

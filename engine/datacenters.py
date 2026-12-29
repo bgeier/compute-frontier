@@ -33,9 +33,9 @@ log = logging.getLogger("atlas.datacenters")
 # ATLAS_CACHE_DIR lets the GitHub Actions refresh keep its caches on the data branch checkout.
 DIR: Path = Path(os.environ["ATLAS_CACHE_DIR"]) if os.environ.get("ATLAS_CACHE_DIR") else CONFIG.runs_dir / "datacenters"
 # SEC fair access asks for a contact in the User-Agent: a project address, never a personal one.
-UA = f"compute-atlas/0.1 (+https://github.com/bgeier/compute-atlas{'; ' + os.environ['ATLAS_CONTACT'] if os.environ.get('ATLAS_CONTACT') else ''})"
+UA = f"compute-frontier/0.1 (+https://github.com/bgeier/compute-frontier{'; ' + os.environ['ATLAS_CONTACT'] if os.environ.get('ATLAS_CONTACT') else ''})"
 # SEC refuses a User-Agent with a URL in it (403), and wants "Name contact" as in its examples.
-SEC_UA = f"Compute Atlas {os.environ.get('ATLAS_CONTACT', '')}".strip()
+SEC_UA = f"Compute Frontier {os.environ.get('ATLAS_CONTACT', '')}".strip()
 # PUBLIC=1 leaves out sources not cleared for republishing (PeeringDB, Yahoo prices): see docs/PLAN-public.md.
 PUBLIC = os.environ.get("PUBLIC") == "1"
 MAX_AGE = 7 * 86400
@@ -484,6 +484,10 @@ def dossier(site_id: str) -> dict | None:
         from . import connections, power, utility
         s = {**s, "surroundings": surroundings.for_site(site_id), "reported_users": connections.reported_for(site_id),
              "power": power.for_site(s), "utility": utility.for_site(s)}
+    if s and s["source"] in ("epoch", "pipeline", "osm"):
+        from . import no2
+        if s["source"] != "osm" or site_id in no2.points():
+            s = {**s, "no2": no2.for_site(site_id)}
     return s
 
 
@@ -549,6 +553,12 @@ async def refresh(force: bool = False) -> None:
                 log.warning("wikidata companies refresh failed (%s: %s); keeping last cache", type(e).__name__, e)
             await _fetch_osm(c)
             _load()
+    # Outside the lock: the first fill takes hours, and nothing above should wait for it.
+    from . import no2
+    try:
+        await no2.refresh(minutes=float(os.environ.get("NO2_MINUTES") or 300))
+    except Exception as e:  # noqa: BLE001
+        log.warning("no2 refresh failed (%s: %s); keeping last cache", type(e).__name__, e)
 
 
 async def _loop() -> None:

@@ -1,5 +1,5 @@
 /**
- * compute-atlas, the static site (issue #15).
+ * Compute Frontier, the static site (issue #15).
  * Every known data center on one map (Epoch AI campuses, researched pipeline projects,
  * OpenStreetMap), and a dossier per campus. Ported from integrations/osiris/atlas-page.tsx: the
  * engine endpoints it fetched are now files under data/, written by engine/export.py.
@@ -7,6 +7,7 @@
  * Site names, tags and links come from public sources: render them as text, never as HTML.
  */
 import { Fragment, useEffect, useMemo, useRef, useState, type CSSProperties, type KeyboardEvent as ReactKeyboardEvent } from 'react';
+import { addNo2Layer, no2Features, No2Line, No2Panel, No2Section, showNo2Area } from './No2';
 import 'maplibre-gl/dist/maplibre-gl.css';
 
 // Data files sit next to the page, under the base path (ATLAS_BASE, default /compute-frontier/).
@@ -210,7 +211,7 @@ function Surroundings({ s }: { s: any }) {
       {note('EPA ECHO. On-site turbines and backup generators are usually permitted under the campus’s or a power company’s name; “Synthetic minor” means the operator accepted limits to stay under major-source thresholds.')}
     </>)}
 
-    {h3('NO₂ from orbit')}
+    {h3('NO₂ from orbit, yearly average')}
     {no2.configured === false && <p style={{ fontSize: 12, color: '#9aa4b2' }}>Not in this build.</p>}
     {no2.error && <p style={{ fontSize: 12, color: '#ff7a59' }}>{no2.error}</p>}
     {no2.configured && !no2.error && yrs.length === 0 && <p style={{ fontSize: 12, color: '#9aa4b2' }}>
@@ -342,7 +343,7 @@ function fromMap(f: Feature): any {
   return { ...p, lat, lon, sources, from_map: true };
 }
 
-function Dossier({ id, feature, onClose }: { id: string; feature?: Feature; onClose: () => void }) {
+function Dossier({ id, feature, open, onClose }: { id: string; feature?: Feature; open: (id: string) => void; onClose: () => void }) {
   const [s, setS] = useState<any>(null);
   const [err, setErr] = useState('');
   useEffect(() => {
@@ -373,6 +374,7 @@ function Dossier({ id, feature, onClose }: { id: string; feature?: Feature; onCl
         {row(s.source === 'epoch' ? 'Owner' : 'Operator', s.source === 'epoch' && s.owners?.length ? names(s.owners) : s.operator || '—')}
         {s.users && row('Users', names(s.users))}
         {row('Country', s.country || '—')}
+        <No2Line d={s.no2} />
         {row('Address', s.address || '—')}
         {s.source === 'epoch' && row('Location', s.geocode_quality === 'epoch' ? "Epoch AI's map"
           : s.geocode_quality === 'exact' ? 'geocoded from address'
@@ -484,6 +486,7 @@ function Dossier({ id, feature, onClose }: { id: string; feature?: Feature; onCl
             <div>Source: <a href="https://epoch.ai/data/ai-data-centers" target="_blank" rel="noopener noreferrer" style={{ color: '#4fb3ff' }}>Epoch AI, AI data centers</a> (CC BY 4.0){s.retrieved ? `, retrieved ${s.retrieved}` : ''}.</div>
           </div>
         </>)}
+        <No2Section key={s.id} d={s.no2} open={open} />
         {s.source === 'epoch' && <Surroundings s={s} />}
         {s.power && <PowerNearby p={s.power} />}
         {s.sources?.length > 0 && (<>
@@ -792,7 +795,7 @@ const CHANGE_SECTIONS: [string, string[]][] = [
   ['Status', ['status']],
   ['Timeline', ['timeline_new', 'timeline_past', 'estimate']],
   ['Owners and users', ['link_new', 'link_removed', 'link_evidence', 'dispute']],
-  ['Surroundings', ['air_permit', 'no2_year']],
+  ['Surroundings', ['air_permit', 'no2_year', 'no2_alert']],
   ['Scalers', ['capex_cash', 'scaler_quarter', 'scaler_figure', 'scorecard_rank']],
   ['Methodology', ['method']],
   ["What's new in the view", ['view']],
@@ -859,6 +862,7 @@ function ChangeLine({ it, open }: { it: any; open: (id: string) => void }) {
     case 'dispute': return <>{name}: {b?.role} {b?.company} is disputed{b?.note ? `: ${b.note}` : ''}{src}</>;
     case 'air_permit': return <>{name}: new air permit nearby, {b?.name} ({b?.km} km{b?.flag ? `, ${b.flag}` : ''})</>;
     case 'no2_year': return <>{name}: NO₂ for {b?.year}{b?.excess_pct != null ? `, ${b.excess_pct > 0 ? '+' : ''}${Number(b.excess_pct).toFixed(1)}% over background` : ''}</>;
+    case 'no2_alert': return <>{name}: satellite NO₂ {b?.ongoing ? (a ? <>is up again, in a rise that began {b?.onset}</> : <>is up since {b?.onset}</>) : a ? <>rise that began {b?.onset} has eased</> : <>rose from {b?.onset}, since eased</>}</>;
     case 'capex_cash': return <>{name}: capex went <b>{it.over ? 'above' : 'back below'}</b> operating cash flow in {b?.q},
       ${Number(b?.capex_bn).toFixed(1)}B vs ${Number(b?.ocf_bn).toFixed(1)}B (was ${Number(a?.capex_bn).toFixed(1)}B vs ${Number(a?.ocf_bn).toFixed(1)}B in {a?.q})</>;
     case 'scaler_quarter': return <>{name} filed {b}{a ? ` (last ${a})` : ''}</>;
@@ -1109,6 +1113,12 @@ export default function Atlas() {
   const [showParts, setShowParts] = useState(false);
   const [plants, setPlants] = useState(false);
   const [plantData, setPlantData] = useState<any>(null);
+  const [no2, setNo2] = useState(false);              // two-week NO2 rings (engine/no2.py)
+  const [no2Data, setNo2Data] = useState<any>(null);
+  const [no2Err, setNo2Err] = useState('');
+  const [no2Win, setNo2Win] = useState<number | null>(null);   // null = overall result, else one window
+  const [no2Panel, setNo2Panel] = useState(false);
+  const openNo2 = () => { if (!no2) showNo2Area(map.current); setNo2(true); setNo2Panel(true); setGrowth(false); setMoved(false); setFront('side'); };
 
   // data
   useEffect(() => {
@@ -1164,6 +1174,7 @@ export default function Atlas() {
         m.addLayer({ id: 'links-hq', type: 'circle', source: 'links', layout: { visibility: 'none' },
           filter: ['==', ['get', 'kind'], 'hq'],
           paint: { 'circle-radius': 4, 'circle-color': '#e6e9ef', 'circle-stroke-color': '#000', 'circle-stroke-width': 1 } });
+        addNo2Layer(m);
         m.addSource('dc', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
         m.addLayer({ id: 'peeringdb', type: 'circle', source: 'dc', filter: ['==', ['get', 'source'], 'peeringdb'],
           paint: { 'circle-radius': ['interpolate', ['linear'], ['zoom'], 2, 1.5, 10, 4], 'circle-color': '#9b8cff', 'circle-opacity': 0.7 } });
@@ -1198,6 +1209,15 @@ export default function Atlas() {
           });
           m.on('mouseleave', layer, () => popup.remove());
         }
+        m.on('mousemove', 'no2', (e: any) => {
+          const div = document.createElement('div');
+          div.style.cssText = 'color:#111;font-size:12px;background:#fff;padding:3px 6px;border-radius:4px;max-width:280px';
+          div.textContent = `NO₂ · ${e.features[0].properties.label}`;
+          popup.setLngLat(e.lngLat).setDOMContent(div).addTo(m);
+          m.getCanvas().style.cursor = 'pointer';
+        });
+        m.on('mouseleave', 'no2', () => { popup.remove(); m.getCanvas().style.cursor = ''; });
+        m.on('click', 'no2', (e: any) => { if (!e.defaultPrevented) setSel(e.features[0].properties.id); });
         const linkLabel = (p: any) => p.kind === 'hq' ? `${p.company} headquarters, ${p.hq}`
           : `${p.company} → ${p.site}: ${p.role}, ${p.evidence}${p.origin === 'reported' ? ' (Compute Frontier research)' : ' (Epoch AI)'}${p.disputed === true || p.disputed === 'true' ? ', denied by the operator' : ''}`;
         m.on('mousemove', 'plants', (e: any) => {
@@ -1251,6 +1271,14 @@ export default function Atlas() {
     if (src && plantData) src.setData(plantData);
     if (m.getLayer('plants')) m.setLayoutProperty('plants', 'visibility', plants ? 'visible' : 'none');
   }, [plants, plantData, ready]);
+  useEffect(() => {
+    if (no2 && !no2Data) getJSON('no2.json').then((d) => { setNo2Data(d); setNo2Err(''); }).catch(() => setNo2Err('Could not load the NO₂ data.'));
+  }, [no2, no2Data]);
+  useEffect(() => {
+    const m = map.current; if (!m?.getLayer('no2')) return;
+    if (no2Data) m.getSource('no2').setData(no2Features(no2Data, no2Win));
+    m.setLayoutProperty('no2', 'visibility', no2 ? 'visible' : 'none');
+  }, [no2, no2Data, no2Win, ready]);
   useEffect(() => {
     // Owner and user lines plus HQ points. Parent and operator lines (no site_id) wait for their own toggles.
     if (links && !linkData) getJSON('connections.json').then((d: any) => setLinkData({
@@ -1325,18 +1353,18 @@ export default function Atlas() {
     return () => window.removeEventListener('popstate', onPop);
   }, []);
   const selFeature = sel ? find(sel) : undefined;
-  const openSite = (id: string) => { setSel(id); setFlyReq(id); };
+  const openSite = (id: string) => { setSel(id); setFlyReq(id); setFront('site'); };
   useEffect(() => { if (sel) setFront('site'); }, [sel]);
   useEffect(() => {
     const onResize = () => setVw(window.innerWidth);
     window.addEventListener('resize', onResize);
     return () => window.removeEventListener('resize', onResize);
   }, []);
-  const side = growth || moved;
-  const bothFit = vw >= (growth ? 600 : 480) + 420 + 160;   // side panel + site panel + some map
+  const side = growth || moved || (no2 && no2Panel);
+  const bothFit = vw >= (growth ? 600 : moved ? 480 : 400) + 420 + 160;   // side panel + site panel + some map
   const showSite = !!sel && (!side || bothFit || front === 'site');
   const showSide = side && (!sel || bothFit || front === 'side');
-  const closeSide = () => { setGrowth(false); setMoved(false); setFront('site'); };
+  const closeSide = () => { setGrowth(false); setMoved(false); setNo2Panel(false); setFront('site'); };
   // Escape closes the panel in front.
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -1371,7 +1399,7 @@ export default function Atlas() {
         </div>
         <div style={{ fontSize: 11, color: '#9aa4b2', marginBottom: 8 }}>Known data centers, and how they grow</div>
         {(latestRun || delayed) && (
-          <button onClick={() => { setMoved(true); setGrowth(false); setFront('side'); }} style={{ display: 'block', width: '100%', textAlign: 'left', fontSize: 12,
+          <button onClick={() => { setMoved(true); setGrowth(false); setNo2Panel(false); setFront('side'); }} style={{ display: 'block', width: '100%', textAlign: 'left', fontSize: 12,
                     marginBottom: 8, padding: '5px 8px', borderRadius: 6, background: '#151924', border: '1px solid #262b36' }}>
             <span style={{ color: '#f5b83d', fontWeight: 600 }}>What moved</span>{' '}
             {delayed && <RefreshDelay date={delayed} />}
@@ -1445,11 +1473,15 @@ export default function Atlas() {
               <option value="wr">only high overall water risk</option>
             </select>
           </label>
+          <label style={{ display: 'flex', alignItems: 'center', gap: 6, fontSize: 12, padding: '6px 0 0' }}>
+            <input type="checkbox" checked={no2} onChange={() => (no2 ? setNo2(false) : openNo2())} /> NO₂ change (satellite, North America)
+            {no2 && !no2Panel && <button onClick={openNo2} style={{ marginLeft: 'auto', color: '#4fb3ff' }}>list</button>}
+          </label>
           {water && <div style={{ fontSize: 11, color: MUTED, marginTop: 2 }}>
             High or extremely high in WRI Aqueduct 4.0 ({water === 'ws' ? 'baseline water stress, 1979–2019' : 'overall water risk: quantity, quality and regulatory risk'}).
             Where sites are, not their effect. Counts above are filtered.</div>}
         </div>
-        <button onClick={() => { setGrowth(true); setMoved(false); setFront('side'); }} style={{ marginTop: 10, width: '100%', padding: '6px 8px', borderRadius: 6, fontSize: 12,
+        <button onClick={() => { setGrowth(true); setMoved(false); setNo2Panel(false); setFront('side'); }} style={{ marginTop: 10, width: '100%', padding: '6px 8px', borderRadius: 6, fontSize: 12,
                   background: '#151924', border: '1px solid #262b36', textAlign: 'left' }}>
           📈 Scaler growth vs borrowing →
         </button>
@@ -1466,7 +1498,7 @@ export default function Atlas() {
           </div>)}
         <div style={{ fontSize: 11, color: MUTED, marginTop: 8 }}>
           Data: Epoch AI “AI data centers” (CC-BY 4.0) · © OpenStreetMap contributors (ODbL){sources.some((x) => x.key === 'peeringdb') ? ' · PeeringDB' : ''} · WRI
-          Aqueduct 4.0 (CC-BY 4.0) · EPA ECHO · EIA-860M, EIA-861 · SEC EDGAR · Wikidata (CC0) · FCC · Copernicus Sentinel-2 (modified), via Microsoft Planetary Computer · NASA HAQAST / Copernicus Sentinel-5P NO₂: Goldberg (GWU), 2024, NASA
+          Aqueduct 4.0 (CC-BY 4.0) · EPA ECHO · EIA-860M, EIA-861 · SEC EDGAR · Wikidata (CC0) · FCC · Copernicus Sentinel-2 (modified), via Microsoft Planetary Computer · NASA TEMPO NO₂ · ERA5 via Open-Meteo.com (CC-BY 4.0) · NASA HAQAST / Copernicus Sentinel-5P NO₂: Goldberg (GWU), 2024, NASA
           GES DISC, doi:<a href="https://doi.org/10.5067/ACADNS5UBWPQ" target="_blank" rel="noopener noreferrer" style={{ color: MUTED }}>10.5067/ACADNS5UBWPQ</a> ·
           Basemap: <a href="https://openfreemap.org" target="_blank" rel="noopener noreferrer" style={{ color: MUTED }}>OpenFreeMap</a>, OpenMapTiles.
           {exported && !isNaN(+exported) && <> Data exported {exported.toISOString().slice(0, 10)}.</>}
@@ -1484,7 +1516,8 @@ export default function Atlas() {
         </div>
         </div>
       </div>
-      {showSite && <Dossier id={sel!} feature={selFeature} onClose={() => setSel(null)} />}
+      {showSite && <Dossier open={openSite} id={sel!} feature={selFeature} onClose={() => setSel(null)} />}
+      {showSide && no2 && no2Panel && <No2Panel data={no2Data} err={no2Err} win={no2Win} setWin={setNo2Win} sel={sel} open={openSite} onClose={closeSide} />}
       {showSide && growth && <GrowthPanel onClose={closeSide} />}
       {showSide && moved && <ChangesPanel changes={changes} delayed={delayed} open={openSite} onClose={closeSide} />}
     </main>

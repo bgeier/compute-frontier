@@ -1,0 +1,33 @@
+{
+ "_about": "Where a campus's NO2 is measured when its on-site power plant isn't at the campus point the atlas maps (engine/no2.py). site: atlas id; name: the plant; lat, lon; sources.",
+ "points": [
+  {
+   "site": "epoch:colossus-2",
+   "name": "Southaven permanent plant",
+   "lat": 34.9853,
+   "lon": -90.0372,
+   "sources": [
+    {
+     "title": "Gauld et al., PNAS 2026 (arXiv 2608.22153)",
+     "url": "https://arxiv.org/abs/2608.22153"
+    },
+    {
+     "title": "Environmental Integrity Project: proposed behind-the-meter gas plants for data centers",
+     "url": "https://environmentalintegrity.org/reports/the-power-behind-ai/"
+    }
+   ]
+  },
+  {
+   "site": "epoch:goodnight",
+   "name": "Goodnight plant",
+   "lat": 35.01752,
+   "lon": -101.31175,
+   "sources": [
+    {
+     "title": "Environmental Integrity Project: proposed behind-the-meter gas plants for data centers",
+     "url": "https://environmentalintegrity.org/reports/the-power-behind-ai/"
+    }
+   ]
+  }
+ ]
+}

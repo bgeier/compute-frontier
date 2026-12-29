@@ -1,4 +1,4 @@
-# compute-atlas = the engine in this repo (FastAPI, :8088) + an Osiris checkout with the atlas
+# Compute Frontier = the engine in this repo (FastAPI, :8088) + an Osiris checkout with the atlas
 # overlay (Next.js, :3000 inside the container). Osiris is cloned into vendor/osiris (gitignored)
 # by install-deps.sh, so nothing is installed on the Mac.
 

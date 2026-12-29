@@ -1,4 +1,4 @@
-# compute-atlas: plan for a public site
+# Compute Frontier: plan for a public site
 
 Status: draft, November 2026; hosting moved to GitHub Pages on 28 November 2026. Builds on `docs/SPEC-poc.md` (what exists) and issue #1 (intent).
 Tracked on GitHub as one north star issue (#10), one issue per milestone (M1–M7 below), and task
@@ -134,6 +134,7 @@ plus about $30 per viral day.
 | SEC filings (capex, debt, cash flow) | Quarterly | Daily in filing season, else weekly | Companies switching XBRL tags |
 | EPA ECHO air permits | Weekly | Weekly | — |
 | WRI Aqueduct water stress | Every few years | On new version | Carto table names |
+| NASA TEMPO NO2 (two-week change) | Hourly scans; a window closes twice a month | Weekly (30 min cap). First fill: run `refresh` with `only: no2` until nothing is left (about 2 hours in all, 140 min cap per run). New alerts wait for a review in `engine/data/no2_reviews.json` | Earthdata token expiry; Open-Meteo free tier (non-commercial use) |
 | NASA HAQAST NO2 (annual) | Yearly (~March) | Monthly check | Earthdata token expiry (60 days; a repository secret) |
 | Sentinel-2 yearly chips | Yearly | Yearly, plus new campuses | — |
 

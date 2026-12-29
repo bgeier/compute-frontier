@@ -1,4 +1,4 @@
-"""compute-atlas API: the data center atlas (sites, dossiers, scalers, connections, power plants)."""
+"""Compute Frontier API: the data center atlas (sites, dossiers, scalers, connections, power plants)."""
 from __future__ import annotations
 
 import asyncio
@@ -21,11 +21,11 @@ log = logging.getLogger("atlas.server")
 async def lifespan(app: FastAPI):
     from . import datacenters
     datacenters.start()  # the data center atlas: Epoch AI, OpenStreetMap, PeeringDB (weekly)
-    log.info("compute-atlas engine up on %s:%s", CONFIG.engine_host, CONFIG.engine_port)
+    log.info("Compute Frontier engine up on %s:%s", CONFIG.engine_host, CONFIG.engine_port)
     yield
 
 
-app = FastAPI(title="compute-atlas engine", version=__version__, lifespan=lifespan)
+app = FastAPI(title="Compute Frontier engine", version=__version__, lifespan=lifespan)
 app.add_middleware(CORSMiddleware, allow_origins=CONFIG.cors_origins, allow_methods=["*"], allow_headers=["*"])
 
 
@@ -65,9 +65,10 @@ async def datacenters_list():
 
 @app.get("/datacenters/status")
 async def datacenters_status():
-    """Per-source counts, which OSM regions are cached, and whether a refresh is running."""
-    from . import datacenters
-    return datacenters.status()
+    """Per-source counts, which OSM regions are cached, whether a refresh is running, and the tracked
+    companies' power totals (the public build has them in status.json, from engine/export.py)."""
+    from . import datacenters, scalers
+    return {**datacenters.status(), "power_totals": await asyncio.to_thread(scalers.power_totals)}
 
 
 @app.post("/datacenters/refresh")
@@ -98,6 +99,13 @@ async def datacenters_power():
     """US power plants of 20 MW or more (operating or planned), from EIA-860M."""
     from . import power
     return await asyncio.to_thread(power.geojson)
+
+
+@app.get("/datacenters/no2")
+async def datacenters_no2():
+    """Two-week satellite NO2 change at every covered campus, on one time axis (engine/no2.py)."""
+    from . import no2
+    return await asyncio.to_thread(no2.summary)
 
 
 @app.get("/datacenters/site/{site_id:path}")

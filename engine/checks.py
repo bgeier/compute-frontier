@@ -209,6 +209,19 @@ def _fields(p: Problems, where: str, obj, spec: dict, optional: dict | None = No
             p.add(f"{where} has a bad `{k}`: {json.dumps(obj[k], default=str)[:80]}")
 
 
+def no2_leak(no2) -> str | None:
+    """What a public dossier's two-week NO2 part shows that is still waiting for a review."""
+    if not isinstance(no2, dict):
+        return None
+    if no2.get("status") in ("sustained", "small") and not no2.get("review"):
+        return "an unreviewed NO2 alert"
+    if no2.get("status") == "review" and any(v for k, v in no2.items() if k != "status"):
+        return "the result of an NO2 alert awaiting review"
+    if no2.get("watch") and no2["watch"].get("reviewed") is not True:
+        return "an unreviewed watch list entry"
+    return None
+
+
 def check_schema(rep: Report, d: Path) -> dict:
     """Validate every file and return the parsed data for the comparison checks."""
     data: dict = {}
@@ -272,6 +285,8 @@ def check_schema(rep: Report, d: Path) -> dict:
             _fields(p, rel, dos, DOSSIER, DOSSIER_OPTIONAL)
             if isinstance(dos, dict) and dos.get("id") != sid:
                 p.add(f"`{rel}` has id {dos.get('id')!r}, expected {sid!r}")
+            if public and isinstance(dos, dict) and (why := no2_leak(dos.get("no2"))):
+                p.add(f"`{rel}`: {why} in a public build")
     p.close()
     data["dossier_files"] = sum(1 for _ in (d / "sites").glob("*/*.json")) if (d / "sites").is_dir() else 0
 
@@ -293,6 +308,28 @@ def check_schema(rep: Report, d: Path) -> dict:
                 _fields(p, f"scaler {name!r} quarter {q.get('q') if isinstance(q, dict) else q!r}", q, QUARTER, QUARTER_OPTIONAL)
         data["scalers.json"] = sc
     p.close()
+
+    if (d / "no2.json").exists():              # exports before this was added don't have it
+        p = Problems(rep, "no2.json")
+        no2 = _load(d / "no2.json")
+        n += 1
+        if "__error__" in no2:
+            p.add("unreadable")
+        else:
+            _fields(p, "top level", no2, {"windows": lambda v: isinstance(v, list) and bool(v),
+                                          "sites": lambda v: isinstance(v, list), "controls": lambda v: isinstance(v, dict)})
+            size = len(no2.get("windows") or [])
+            for s in no2.get("sites") or []:
+                n += 1
+                line = lambda v: isinstance(v, list) and len(v) == size and all(map(_opt_num, v))   # noqa: E731
+                _fields(p, f"site {s.get('id')}", s, {"id": _str, "name": _str, "lat": _num, "lon": _num, "status": _str,
+                                                      "z": line, "rise": line})
+                if public and s.get("status") in ("sustained", "small") and s.get("reviewed") is not True:
+                    p.add(f"{s.get('id')} has an unreviewed alert in a public build")
+                if public and s.get("status") == "review" and (any(s.get(k) for k in ("onset", "ongoing", "peak", "latest", "season", "tier"))
+                                                               or any(v is not None for k in ("z", "rise") for v in s.get(k) or [])):
+                    p.add(f"{s.get('id')} is awaiting review but shows its result in a public build")
+        p.close()
 
     p = Problems(rep, "status.json")
     n += 1

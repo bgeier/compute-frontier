@@ -1,4 +1,4 @@
-# compute-atlas
+# Compute Frontier
 
 - Read [CLAUDE.md](CLAUDE.md) for what this is, the layout, commands, and dev container conventions.
 - Work on a branch and push to `origin`.

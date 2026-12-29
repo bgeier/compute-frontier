@@ -53,7 +53,7 @@ index 92617e5..815e156 100644
 -  event.waitUntil(Promise.all([pageView, ipEvent]));
 +import type { NextRequest } from 'next/server';
  
-+// compute-atlas: upstream Osiris posted every page view (with the visitor's IP and user agent)
++// Compute Frontier: upstream Osiris posted every page view (with the visitor's IP and user agent)
 +// to its author's Umami analytics host. Disabled. The atlas is the app, so / goes to /atlas.
 +export function middleware(request: NextRequest) {
 +  if (request.nextUrl.pathname === '/') {

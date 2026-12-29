@@ -1,0 +1,4 @@
+{
+ "_about": "A person's verdict on each two-week NO2 alert (engine/no2.py). The public build holds an alert back until it is listed here. One entry per campus: site (atlas id), onset and status (copied from `python -m engine.no2 --report`; a new episode or a stronger status needs a new review), verdict (campus | other-source | unclear), note (one or two sentences shown to readers, worded as what the satellite saw, never as a violation), sources (list of {title, url}), date.",
+ "reviews": []
+}
