@@ -11,6 +11,9 @@ that makes them is MIT-licensed; the data stays under each source's own terms:
 - WRI Aqueduct 4.0: CC BY 4.0
 - NASA HAQAST / Copernicus Sentinel-5P NO2: Goldberg (GWU), 2024, NASA GES DISC,
   doi:10.5067/ACADNS5UBWPQ (contains modified Copernicus Sentinel data)
+- NASA TEMPO NO2 (L3 V04), NASA ASDC, doi:10.5067/IS-40E/TEMPO/NO2_L3.004: free to use with attribution.
+  Turned to the wind with ERA5 (contains modified Copernicus Climate Change Service information;
+  neither the European Commission nor ECMWF is responsible for this use) from Open-Meteo.com, CC BY 4.0
 - `imagery/` (on the data branch and the site): our yearly chips of each campus, made from
   Copernicus Sentinel-2 Level-2A data; contains modified Copernicus Sentinel data (year as in each
   image), free to use with this attribution
