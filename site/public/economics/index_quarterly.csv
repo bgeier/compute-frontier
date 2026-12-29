@@ -45,7 +45,7 @@ quarter,date,measure,name,index,value,unit,kind
 2025 Q4,2025-12-31,users,Active users (ChatGPT),258.98,858.3006,millions,interpolated
 2026 Q1,2026-03-31,users,Active users (ChatGPT),278.28,922.2591,millions,interpolated
 2026 Q2,2026-06-30,users,Active users (ChatGPT),298.3,988.6131,millions,interpolated
-2026 Q3,2026-09-30,users,Active users (ChatGPT),362.09,1200,millions,reported
+2026 Q3,2026-09-30,users,Active users (ChatGPT),362.09,1200,millions,scope change
 2023 Q1,2023-03-31,price,Price per token (GPT-4 level),8311.44,35.1145,$ per million tokens,interpolated
 2023 Q2,2023-06-30,price,Price per token (GPT-4 level),5846.3,24.6997,$ per million tokens,interpolated
 2023 Q3,2023-09-30,price,Price per token (GPT-4 level),4096.44,17.3068,$ per million tokens,interpolated
@@ -68,11 +68,6 @@ quarter,date,measure,name,index,value,unit,kind
 2024 Q3,2024-09-30,energy,Energy per query,154.08,0.5631,Wh per query,estimate
 2024 Q4,2024-12-31,energy,Energy per query,100.0,0.3655,Wh per query,estimate
 2025 Q1,2025-03-31,energy,Energy per query,74.41,0.2719,Wh per query,estimate
-2025 Q2,2025-06-30,energy,Energy per query,67.16,0.2454,Wh per query,interpolated
-2025 Q3,2025-09-30,energy,Energy per query,71.94,0.2629,Wh per query,interpolated
-2025 Q4,2025-12-31,energy,Energy per query,77.06,0.2816,Wh per query,interpolated
-2026 Q1,2026-03-31,energy,Energy per query,82.43,0.3012,Wh per query,interpolated
-2026 Q2,2026-06-30,energy,Energy per query,88.23,0.3224,Wh per query,interpolated
 2024 Q4,2024-12-31,revenue,AI lab revenue,100.0,7,$B per year,reported
 2025 Q1,2025-03-31,revenue,AI lab revenue,141.29,9.89,$B per year,interpolated
 2025 Q2,2025-06-30,revenue,AI lab revenue,203.14,14.22,$B per year,interpolated

@@ -53,7 +53,7 @@ for name in ['microsoft', 'alphabet', 'amazon', 'meta', 'oracle']:
     cap[name] = {q: v / 1e9 for q, v in f.items() if q >= '2019Q1'}
 qend = {1: '03-31', 2: '06-30', 3: '09-30', 4: '12-31'}
 for q in sorted(cap['microsoft']):
-    if q < '2022Q1' or q > '2026Q3': continue
+    if q < '2022Q1': continue
     vals = [cap[n].get(q) for n in cap]
     if any(v is None for v in vals): continue
     add('capex', 'Big 5 hyperscaler cash capex', f"{q[:4]}-{qend[int(q[-1])]}", round(sum(vals), 1), '$B per quarter', 'reported',
@@ -88,7 +88,7 @@ for d, v, k, n, s in [
     ('2025-08-04', 700, 'reported', 'OpenAI', SEL), ('2025-10-06', 800, 'reported', 'Sam Altman at DevDay', TC900),
     ('2026-02-27', 900, 'reported', 'OpenAI blog post', TC900),
     ('2026-07-15', 1000, 'reported', 'Near 1B per OpenAI internal figures reported by The Information; not an official figure', TNW),
-    ('2026-09-30', 1200, 'reported', 'All OpenAI products, not ChatGPT alone, as of Sep 2026 (first public benefit report)', PRINT)]:
+    ('2026-09-30', 1200, 'scope change', 'All OpenAI products, not ChatGPT alone, as of Sep 2026 (first public benefit report)', PRINT)]:
     add('users', 'ChatGPT weekly active users', d, v, 'millions', k, n, s)
 for d, v, n, s in [('2025-05-20', 400, 'Pichai at I/O 2026, looking back a year', DIGIT), ('2025-10-29', 650, '"over 650 million"', G325),
                    ('2026-02-04', 750, 'after Q4 2025', TR), ('2026-05-19', 900, '"surpassed 900 million"', DIGIT),
@@ -128,7 +128,7 @@ for d, v, k, n, s in [
     ('2023-10-10', 3.0, 'estimate', 'Commonly cited 2023 estimate (~3 Wh), assumed older, less efficient chips', TCE),
     ('2025-02-11', 0.3, 'estimate', 'Epoch AI estimate for a GPT-4o query', TCE),
     ('2025-05-31', 0.24, 'reported', 'Google, median Gemini Apps text prompt, measured May 2025 (not third-party verified)', GCE),
-    ('2026-07-31', 0.33, 'reported', 'OpenAI, median ChatGPT and Codex query, July 2026 logs', LDS)]:
+    ('2026-07-31', 0.33, 'reported', 'OpenAI, median ChatGPT and Codex query, July 2026 logs; a different company and method, so the chart shows it as a dot, not joined to the line', LDS)]:
     add('energy', 'Energy per typical (median) text query', d, v, 'Wh per query', k, n, s)
 for d, v, k, n, s in [
     ('2024-05-31', round(0.24 * 33, 1), 'derived', 'Derived: Google says median prompt energy fell 33x from May 2024 to May 2025', GCE),
@@ -160,7 +160,10 @@ for d, v, n, s in [('2024-12-31', 1, '"approximately $1 billion" at the beginnin
     add('revenue_anthropic', 'Anthropic annualized revenue', d, v, '$B per year', 'reported', n, s)
 
 # Quarterly index, 2024 Q4 = 100, log-linear interpolation between observations, no extrapolation
-def series(m): return sorted([(D(o['date']), o['value'], o['kind']) for o in obs if o['measure'] == m])
+# The energy line joins only the 2023 estimate, Epoch's estimate and Google's measurement; OpenAI's 2026 figure
+# uses another company's method, so it is a dot on the chart rather than the end of the line.
+LINE_UNTIL = {'energy': D('2025-05-31')}
+def series(m, line=False): return sorted([(D(o['date']), o['value'], o['kind']) for o in obs if o['measure'] == m and not (line and m in LINE_UNTIL and D(o['date']) > LINE_UNTIL[m])])
 def interp(pts, day):
     for (d0, v0, k0), (d1, v1, k1) in zip(pts, pts[1:]):
         if d0 <= day <= d1:
@@ -187,14 +190,14 @@ NAMES = {'capex': 'Capex', 'gw_added': 'GW added (12 mo)', 'users': 'Active user
          'energy': 'Energy per query', 'revenue': 'AI lab revenue', 'tokens': 'Tokens served (Google)'}
 idx = []
 for m in NAMES:
-    pts = series(m)
+    pts = series(m, line=True)
     b, _ = interp(pts, BASE)
     for label, day in qdays:
         v, k = interp(pts, day)
         if v is None: continue
         exact = any(p[0] == day for p in pts)
         idx.append(dict(quarter=label, date=day.isoformat(), measure=m, name=NAMES[m], index=round(100 * v / b, 2),
-                        value=round(v, 4), unit=pts[0][1] and next(o['unit'] for o in obs if o['measure'] == m),
+                        value=round(v, 4), unit=next(o['unit'] for o in obs if o['measure'] == m),
                         kind=(k if exact else (k or 'reported'))))
 # capex is quarterly exact; mark observed points for others separately
 obs_idx = []
@@ -226,7 +229,6 @@ for i in range(3, len(cd)):
     if rv: ratio.append(dict(quarter=f"{d[:4]} Q{(int(d[5:7]) + 2) // 3}", date=d, ttm_capex_bn=round(ttm, 1), lab_revenue_bn=rv, ratio=round(ttm / rv, 1)))
 print('ratio', [(r['quarter'], r['ttm_capex_bn'], r['lab_revenue_bn'], r['ratio']) for r in ratio])
 
-meta = None
 OUTD = {}
 OUTD['index'] = idx
 OUTD['points'] = obs_idx
@@ -274,9 +276,11 @@ A('Revenue', 'Revenue, second half', 'H2 2025', round(4.585 - 1.163, 3), '$B', '
 A('Revenue', 'Revenue, first half', 'H1 2026', 16.286, '$B', 'filed', 'From the S-1; about 14x H1 2025', HN)
 A('Revenue', 'Revenue, quarter', 'Q2 2026', 11.6, '$B', 'filed', 'Up from about $4.7B in Q1 2026', FOOL)
 A('Revenue', 'Revenue, quarter', 'Q3 2026', 16.8, '$B', 'reported', 'WSJ report, up 45% from Q2; left blank in the first public S-1', HN)
-for d, v, n, s in [('2024-12-31', 1, 'run rate', ANF), ('2025-08-31', 5, 'run rate', ANF), ('2025-12-31', 9, 'run rate', PYM),
-                   ('2026-04-06', 30, 'run rate', GBC), ('2026-07-31', 65, 'run rate, press report', DEC), ('2026-10-31', 81, 'run rate, gross of cloud partners, S-1/A', FWM)]:
-    A('Revenue', 'Annualized run rate', d, v, '$B per year', 'reported' if 'press' in n else 'filed' if 'S-1' in n else 'company', n, s)
+for d, v, k, n, s in [('2024-12-31', 1, 'company', 'run rate', ANF), ('2025-08-31', 5, 'company', 'run rate', ANF),
+                      ('2025-12-31', 9, 'company', 'run rate, about $9B at end of 2025, per its Apr 2026 announcement', GBC),
+                      ('2026-04-06', 30, 'company', 'run rate', GBC), ('2026-07-31', 65, 'reported', 'run rate, press report', DEC),
+                      ('2026-10-31', 81, 'filed', 'run rate, gross of cloud partners, S-1/A', FWM)]:
+    A('Revenue', 'Annualized run rate', d, v, '$B per year', k, n, s)
 # Costs and cash
 A('Costs', 'Compute and infrastructure expense', '2024', round(7.33 / 3, 2), '$B', 'estimate', 'Reuters says 2025 was about three times 2024', TNWA)
 A('Costs', 'Compute and infrastructure expense', '2025', 7.33, '$B', 'reported', 'Reuters, from the draft S-1', TNWA)
@@ -287,6 +291,7 @@ A('Costs', 'Operating loss', '2024', 2.98, '$B', 'reported', 'Reuters, draft S-1
 A('Costs', 'Operating loss', '2025', 8.06, '$B', 'reported', 'Reuters, draft S-1; net loss was $42B, mostly a non-cash charge on convertible financing', TNWA)
 A('Costs', 'Operating loss', 'H1 2026', 0.693, '$B', 'filed', 'Down from $2.14B in H1 2025; adjusted operating income $1.62B', VB)
 A('Costs', 'Operating cash flow', 'H1 2026', 3.93, '$B', 'filed', 'Positive, versus a $1.5B outflow in H1 2025', VB)
+A('Costs', 'Debt', '2026-10-26', 6.2, '$B', 'filed', 'Debt as stated in the S-1, as reported by DCD', DCD)
 A('Costs', 'Cash and short-term investments', '2026-06-30', 131.7, '$B', 'filed', '$112.4B cash plus $19.3B short-term investments, before the IPO', HN)
 # Commitments
 A('Compute commitments', 'Lease and commercial obligations', '2025-12-31', 417, '$B', 'filed', 'Aggregate future minimum payments; terms under 1 to 20 years', DCD)
@@ -351,7 +356,8 @@ def lin(pts, day):
         if d0 <= day <= d1: return v0 + (v1 - v0) * (day - d0).days / (d1 - d0).days
     return pts[-1][1] if day > pts[-1][0] else pts[0][1]
 an_gw = {lab: lin(plan_pts, day) for lab, day in fq}
-# Labs view: OpenAI's Epoch-tracked campuses plus Anthropic's stated plan (which includes Google TPU sites Epoch doesn't list)
+# Labs view: OpenAI's Epoch-tracked campuses plus Anthropic's stated plan. The plan is press-reported capacity; the
+# Anthropic chart instead counts whole Epoch campuses it uses (all of shared Colossus 2), so the two differ.
 lab_gw = {lab: epoch_gw(oa_sites, day) + an_gw[lab] for lab, day in fq}
 SCEN = {  # rpg_growth = (1 + efficiency gain in tokens per GW) * (1 + change in average price per token) - 1
     'low':  dict(lag=1, deliver=0.6, eff=0.75, price=-0.60),
@@ -360,13 +366,13 @@ SCEN = {  # rpg_growth = (1 + efficiency gain in tokens per GW) * (1 + change in
 }
 for k, v in SCEN.items(): v['rpg'] = round((1 + v['eff']) * (1 + v['price']) - 1, 3)
 labels = [l for l, _ in fq]
-T0 = '2026 Q3'; NOWD = D(TODAY)
+# Start from the latest quarter that has both capex and lab revenue
+T0 = max(r['quarter'] for r in ratio); NOWD = D(TODAY)
 def run(gw, rev0, sc):
     i0 = labels.index(T0)
     def eff_gw(i):
         lab, day = fq[i]
         if day <= NOWD: return gw[lab]
-        cur = gw['2026 Q4'] if False else gw[labels[i0 + 1]] if False else gw[T0]
         base_now = lin([(fq[i0][1], gw[T0]), (D('2026-12-31'), gw['2026 Q4'])], NOWD) if day > fq[i0][1] else gw[lab]
         return base_now + sc['deliver'] * (gw[lab] - base_now)
     g0 = eff_gw(i0 - sc['lag'])
@@ -414,7 +420,7 @@ LS = ('Leverage Shares, ANT shares outstanding (Nov 23, 2026), from the 424B4 pr
 FD = ('FourWeekMBA, basic vs fully diluted ANT shares, from the 424B4', 'https://fourweekmba.com/ai-anthropic-is-worth-1-28t-or-1-8t-how-fully-diluted-works/')
 basic = 13.367; options = 1.774; rsus = 1.074
 diluted = round(basic + options + rsus, 3)
-net_cash = round(131.7 + 91.6 + 26.0 - 6.2, 1)   # Jun 30 cash and investments + IPO and placement proceeds - debt; before fees and H2 cash flow
+net_cash = round(131.7 + 91.6 + 26.0 - 6.2, 1)   # Jun 30 cash and investments + IPO (after discounts) and placement proceeds - debt
 MULTS = [5, 10, 15, 20, 30, 40]
 imp = []
 for r in fc:
@@ -429,7 +435,7 @@ share_facts = [
     dict(item='Stock options', value=options, unit='billion', note='Weighted-average exercise price $2.91', source=FD[0], url=FD[1]),
     dict(item='Restricted stock units', value=rsus, unit='billion', note='Outstanding Sep 30 plus later grants', source=FD[0], url=FD[1]),
     dict(item='Diluted shares used here', value=diluted, unit='billion', note='Basic plus options and RSUs; leaves out about 1.55B possible Amazon note conversion shares and about 2B reserved for future awards', source='Sum of the rows above', url=''),
-    dict(item='Net cash, rough', value=net_cash, unit='$B', note='Jun 30 cash and investments ($131.7B) plus IPO ($91.6B) and placement ($26.0B) proceeds minus $6.2B debt; before fees and later cash flow', source='Derived from the Anthropic figures table', url=''),
+    dict(item='Net cash, rough', value=net_cash, unit='$B', note='Jun 30 cash and investments ($131.7B) plus IPO proceeds to Anthropic ($91.6B, after underwriting discounts) and the placement ($26.0B) minus $6.2B debt; before other costs and later cash flow', source='Derived from the cash, IPO, placement and debt rows of the Anthropic figures table', url=''),
     dict(item='Net cash per diluted share', value=round(net_cash / diluted, 1), unit='$', note='Add to any price in the table if you count cash', source='Derived', url=''),
 ]
 print(imp); print(share_facts)
@@ -497,7 +503,7 @@ LEADLAG = [
   "lags": "Anthropic revenue",
   "gap": "About 2 to 3 quarters",
   "strength": "Suggested",
-  "evidence": "Power at Epoch-tracked campuses Anthropic uses rose from 0.18 GW (end 2024) to 1.9 GW (end 2025) while run-rate revenue per GW stayed near $5B. In 2026 revenue caught up: about $20B of run rate per GW by Q3 2026."
+  "evidence": "Power at Epoch-tracked campuses Anthropic uses (counting all of shared Colossus 2) rose from 0.18 GW (end 2024) to 1.9 GW (end 2025) while run-rate revenue per GW stayed near $5B. In 2026 revenue caught up: about $20B of run rate per GW by Q3 2026."
  }
 ]
 OUTD['leadlag'] = LEADLAG

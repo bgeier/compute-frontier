@@ -1,5 +1,7 @@
 // The economics page: draws data.json (made by scripts/economics.py) with plain SVG, no libraries.
 // Values from data.json go in with textContent only; links only when they start with https:// or http://.
+// Hand-written: the KPI context strings below, the headings and notes in index.html, and the lead and lag wording
+// in scripts/economics.py. Check them against the new figures whenever data.json is rebuilt.
 (function () {
   'use strict';
   const NS = 'http://www.w3.org/2000/svg';
@@ -70,7 +72,7 @@
     o.series.forEach((sr) => {
       const pts = sr.pts.filter((p) => p.v > 0).sort((a, b) => a.d - b.d);
       for (let i = 0; i < pts.length - 1; i++) {
-        const est = sr.dash || pts[i].kind === 'estimate' || pts[i + 1].kind === 'estimate';
+        const est = sr.dash || ['estimate', 'scope change'].includes(pts[i].kind) || ['estimate', 'scope change'].includes(pts[i + 1].kind);
         svg.appendChild(s('path', { class: `line m-${sr.key}`, style: `stroke:${sr.color}`, 'stroke-dasharray': est ? '2 4' : null, d: `M${x(+pts[i].d)},${y(pts[i].v)}L${x(+pts[i + 1].d)},${y(pts[i + 1].v)}` }));
       }
       (sr.dots || []).filter((p) => p.v > 0).forEach((p) => {
