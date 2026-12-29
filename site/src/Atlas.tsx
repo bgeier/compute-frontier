@@ -1478,6 +1478,7 @@ export default function Atlas() {
           <a href="https://github.com/bgeier/compute-frontier/issues/new" target="_blank" rel="noopener noreferrer" style={{ color: '#9aa4b2' }}>Send a correction</a>
           {' '}with a better source. How it works:{' '}
           <a href={`${BASE}methodology/`} style={{ color: '#9aa4b2' }}>Methodology</a>,{' '}
+          <a href={`${BASE}economics/`} style={{ color: '#9aa4b2' }}>Economics</a>,{' '}
           <a href="https://github.com/bgeier/compute-frontier#readme" target="_blank" rel="noopener noreferrer" style={{ color: '#9aa4b2' }}>README</a>.
           Weekly changes: <a href={`${DATA}changes.xml`} target="_blank" rel="noopener noreferrer" style={{ color: '#9aa4b2' }}>RSS feed</a>.
           Not investment advice.

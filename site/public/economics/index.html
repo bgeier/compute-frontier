@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="AI build-out economics: hyperscaler capex, data center power, users, price per token, energy per query and AI lab revenue on one time axis, with Anthropic's public disclosures and revenue scenarios to 2028.">
+<title>Compute Frontier: the economics of the build-out</title>
+<style>
+  :root { --bg: #0b0d12; --panel: #151924; --line: #262b36; --ink: #e5e7eb; --muted: #9aa4b2; --link: #4fb3ff; --mark: #f5b83d;
+          --s1: #338ced; --s2: #e76624; --s3: #00a888; --s4: #d28e05; --s5: #e24d8b; --s6: #0aac23; --s7: #9887ef; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font-family: system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: 16px; line-height: 1.6; }
+  main { max-width: 960px; margin: 0 auto; padding: 24px 16px 48px; }
+  a { color: var(--link); }
+  nav { font-size: 14px; color: var(--muted); }
+  h1 { font-size: 28px; line-height: 1.25; margin: 16px 0 8px; }
+  h2 { font-size: 20px; margin: 36px 0 8px; padding-top: 12px; border-top: 1px solid var(--line); }
+  h3 { font-size: 16px; margin: 24px 0 4px; }
+  .lede, .muted, .note { color: var(--muted); }
+  .note { font-size: 14px; }
+  .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin: 16px 0; }
+  .card { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; }
+  .card .lab, .card .ctx { font-size: 13px; color: var(--muted); }
+  .card .num { font-size: 26px; font-variant-numeric: tabular-nums; margin: 2px 0; }
+  .legend { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 8px 0; }
+  .legend button { display: inline-flex; align-items: center; gap: 6px; background: none; border: 0; color: var(--ink);
+                   font: inherit; font-size: 13px; cursor: pointer; padding: 2px 4px; border-radius: 4px; }
+  .legend button:focus-visible { outline: 2px solid var(--ink); }
+  .legend button[aria-pressed="true"] { text-decoration: underline; text-underline-offset: 3px; }
+  .legend .sw { width: 14px; height: 3px; border-radius: 2px; display: inline-block; }
+  .chart { position: relative; min-height: 260px; }
+  .chart svg { display: block; width: 100%; overflow: visible; }
+  .chart text { fill: var(--muted); font-size: 12px; font-family: inherit; }
+  .chart text.ink { fill: var(--ink); }
+  .grid { stroke: #1f2430; }
+  .axis { stroke: #3a4150; }
+  .ref { stroke: #5b6475; stroke-dasharray: 3 3; fill: none; }
+  .line { fill: none; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; transition: opacity .15s; }
+  .dot { stroke: var(--bg); stroke-width: 2; transition: opacity .15s; }
+  .chart.hl .line, .chart.hl .dot { opacity: .18; }
+  .chart.hl .on { opacity: 1; }
+  .chart.hl .line.on { stroke-width: 3; }
+  .tip { position: absolute; pointer-events: none; background: #1b2030; border: 1px solid var(--line); border-radius: 8px;
+         box-shadow: 0 6px 20px rgba(0,0,0,.4); padding: 8px 10px; font-size: 13px; min-width: 200px; max-width: 320px; z-index: 2; }
+  .tip .h { font-weight: 600; margin-bottom: 4px; }
+  .tip .r { display: flex; justify-content: space-between; gap: 10px; font-variant-numeric: tabular-nums; }
+  .tip .k { color: var(--muted); }
+  .tip i { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; }
+  .table { overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  th, td { text-align: left; vertical-align: top; padding: 6px 8px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; }
+  td.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  select { background: var(--panel); color: var(--ink); border: 1px solid var(--line); border-radius: 6px; padding: 4px 8px; font: inherit; font-size: 14px; }
+  .row { display: flex; gap: 8px; align-items: center; margin: 8px 0; font-size: 14px; color: var(--muted); }
+  .warn { border-left: 3px solid var(--mark); padding: 6px 12px; background: var(--panel); border-radius: 4px; }
+  footer { margin-top: 40px; font-size: 14px; color: var(--muted); }
+  .err { color: #ff8080; }
+</style>
+</head>
+<body>
+<main>
+<nav><a href="../">&larr; Back to the map</a> &middot; <a href="../methodology/">Methodology</a></nav>
+
+<h1>The economics of the build-out</h1>
+<p class="lede">Hyperscaler capex, AI campus power, users, price per token, energy per query and AI lab revenue on one
+time axis, what leads what, Anthropic's disclosures from going public, and revenue scenarios to 2028. Every figure
+links its source in the tables below. Data as of <span id="built">—</span>.</p>
+
+<p id="takeaway">Demand moved first, money followed within about three quarters, and power for new campuses arrives about two years
+after ground is broken. Price and energy per token kept falling, but token use grew faster than either fell, so the
+build-out keeps climbing. AI lab revenue has grown faster than capex since 2025.</p>
+
+<div class="kpis" id="kpis"></div>
+
+<h2 id="together">All measures on one scale</h2>
+<p class="note">Each line is divided by its own value at the end of 2024 (2024 Q4 = 100), on a log scale, so equal slopes
+mean equal growth rates. Dots are reported figures, lines between them are interpolated, and dotted lines are estimates.
+Pick a name to highlight its line.</p>
+<div class="legend" id="legend"></div>
+<div class="chart" id="main-chart"></div>
+
+<h2 id="capex-revenue">Capex per dollar of AI lab revenue</h2>
+<p class="note">Big 5 capex over the past 12 months divided by OpenAI plus Anthropic annualized revenue at quarter end.
+Lower means revenue is catching up with spending. Lab revenue is only part of AI revenue, so the level overstates
+the gap; the trend is the point. OpenAI reports revenue net of cloud partners and Anthropic gross, so the sum runs a little high.</p>
+<div class="chart" id="ratio-chart"></div>
+
+<h2 id="leadlag">Which measures lead and which lag</h2>
+<div class="table"><table><thead><tr><th>Leads</th><th>Lags</th><th>Gap</th><th>Evidence</th><th>What shows it</th></tr></thead><tbody id="leadlag-body"></tbody></table></div>
+<p class="note">With about 15 quarters of data and every series rising, a correlation test can't separate the lags: capex and
+GW correlate near 0.99 at every lag from 0 to 9 quarters. The lags here come from dated events and from Epoch's
+construction timelines.</p>
+
+<h3>Why power lags money: campuses take about two years</h3>
+<p class="note">Months from the first sign of construction to first power, for the 80 Epoch campuses seen before they
+were powered and powered by now. Campuses started in 2025 that aren't powered yet are left out, so recent build times look shorter than they will turn out.</p>
+<div class="chart" id="build-chart"></div>
+
+<h2 id="anthropic">Anthropic: what it disclosed going public</h2>
+<p>Anthropic filed its S-1 on Oct 26, 2026, priced its IPO on Nov 18 and began trading on Nasdaq as ANT on Nov 19,
+raising about $93.5B plus a $26.0B private placement. The figures here come from that filing, Anthropic's own
+announcements and press reports of the draft, each marked in the table.</p>
+<div class="kpis" id="ant-kpis"></div>
+<h3>Capacity came first, revenue caught up</h3>
+<p class="note">Power at the Epoch-tracked campuses Anthropic uses (Colossus 2 is shared; Google's own TPU sites aren't
+in Epoch's list) and Anthropic's annualized revenue, each indexed to end of 2024 = 100, log scale.</p>
+<div class="chart" id="ant-chart"></div>
+<h3>Revenue against compute spending</h3>
+<p class="note">Revenue and compute and infrastructure expense by period, in $B. The 2024 compute figure is an estimate from
+Reuters' "about three times" comparison; H2 2025 compute is derived from Reuters' 2025 total.</p>
+<div class="chart" id="ant-halves"></div>
+<h3>Every Anthropic figure</h3>
+<div class="row"><label for="ant-pick">Show</label><select id="ant-pick"><option value="">All categories</option>
+<option>IPO</option><option>Revenue</option><option>Costs</option><option>Compute commitments</option><option>Capacity</option><option>Customers</option><option>Prices</option></select></div>
+<div class="table"><table><thead><tr><th>Category</th><th>Figure</th><th>When</th><th>Value</th><th>Unit</th><th>Kind</th><th>Note</th><th>Source</th></tr></thead><tbody id="ant-body"></tbody></table></div>
+<p class="note">Kind: filed means the S-1 or its amendment; company means Anthropic's own announcement; reported means press
+reports of drafts or sources; derived and estimate are worked out here. Commitment totals differ because each counts
+different things (fixed minimums, expected usage, deals not yet final).</p>
+
+<h2 id="forecast">Revenue from planned power, 2027 and 2028</h2>
+<p class="warn">A scenario model built on stated plans, not a prediction. Revenue at each quarter end is the Q3 2026
+annualized revenue scaled by how much power is online a few quarters earlier, times a yearly change in revenue per GW.</p>
+<p id="fc-words">—</p>
+<div class="table"><table><thead><tr><th>Case</th><th>Tokens per GW, % a year</th><th>Price per token, % a year</th><th>Revenue per GW, % a year</th><th>Planned power on time, %</th><th>Power-to-revenue lag, quarters</th></tr></thead><tbody id="assume-body"></tbody></table></div>
+<p class="note">Revenue per GW is the product of the first two columns. A longer lag raises the result, because more of
+today's power hasn't started earning yet. Power: OpenAI's campuses in Epoch's data plus Anthropic's stated plan (about
+1.4 GW at end of 2025, 3.5 GW at end of 2026, about 10 GW at end of 2027, as reported; 2028 assumes the same growth as
+Anthropic's Epoch campuses). It ignores competition between labs, funding limits and demand shocks.</p>
+<h3>OpenAI plus Anthropic</h3>
+<div class="chart" id="fc-labs"></div>
+<h3>Anthropic</h3>
+<div class="chart" id="fc-anth"></div>
+<h3>Which assumption moves the answer most</h3>
+<p class="note">End-2028 annualized revenue when one assumption moves to its low or high case and the rest stay in the middle, $B.</p>
+<div class="table"><table><thead><tr><th>View</th><th>Assumption</th><th>Low</th><th>Middle</th><th>High</th><th>Spread</th></tr></thead><tbody id="sens-body"></tbody></table></div>
+
+<h2 id="implied">Anthropic: implied share price arithmetic</h2>
+<p class="warn">Each cell is a scenario's annualized revenue times a revenue multiple, divided by <span id="dil">—</span> billion
+diluted shares. It is arithmetic, not a forecast, a price target or a judgment of value, and no multiple is singled out.
+Not investment advice.</p>
+<div class="table"><table><thead><tr><th>Year end</th><th>Case</th><th>Revenue, $B a year</th><th>5&times;</th><th>10&times;</th><th>15&times;</th><th>20&times;</th><th>30&times;</th><th>40&times;</th></tr></thead><tbody id="implied-body"></tbody></table></div>
+<p class="note">$ per share. Counting net cash would add about $<span id="cashps">—</span> a share (rough, below). The share
+count leaves out a possible Amazon note conversion and shares reserved for future awards, which would lower every cell.</p>
+<div class="table"><table><thead><tr><th>Item</th><th>Value</th><th>Unit</th><th>Note</th><th>Source</th></tr></thead><tbody id="shares-body"></tbody></table></div>
+
+<h2 id="figures">Every figure and its source</h2>
+<div class="row"><label for="measure-pick">Show</label><select id="measure-pick"><option value="">All measures</option></select></div>
+<div class="table"><table><thead><tr><th>Series</th><th>Date</th><th>Value</th><th>Unit</th><th>Kind</th><th>Note</th><th>Source</th></tr></thead><tbody id="obs-body"></tbody></table></div>
+
+<h2 id="definitions">Definitions and caveats</h2>
+<ul>
+<li><b>Capex:</b> cash spent on property and equipment by Microsoft, Alphabet, Amazon, Meta and Oracle, per their SEC
+  filings, the measure Epoch AI uses. It leaves out finance leases and off-balance-sheet deals, so true spending is higher.</li>
+<li><b>GW added:</b> the change in facility power over the previous 12 months at the frontier AI campuses Epoch AI tracks,
+  not all data centers. Coverage is thin before 2023, and some recent dates are Epoch's expected dates.</li>
+<li><b>Active users:</b> ChatGPT weekly active users as OpenAI stated them. The Jul 2026 figure is a press report and
+  Sep 2026 counts all OpenAI products.</li>
+<li><b>Price per token:</b> the cheapest list price for a model at least as capable as the original GPT-4, blending 3 input
+  tokens to 1 output token. After Feb 2025 the line applies Epoch AI's measured decline for a capability level two years
+  after it led (4.7&times; a year), an estimate. Frontier prices did not fall this way.</li>
+<li><b>Energy:</b> no company publishes energy per token, so this uses energy per median text query; queries have grown longer.</li>
+<li><b>AI lab revenue:</b> OpenAI plus Anthropic annualized run rates as each company stated or the press reported,
+  interpolated between reports. A Sep 2026 report of nearly $70B for OpenAI is in the table but not the line, because
+  later FT reporting on a comparable basis put it near $50B.</li>
+<li><b>Forecast:</b> revenue is annualized run rate at year end, not calendar-year revenue. It assumes revenue scales with
+  power and that each lab's share of compute in these power figures stays steady.</li>
+</ul>
+<p>Built by <code>scripts/economics.py</code> from the data branch's SEC and Epoch caches plus the dated figures it lists.
+CSVs: <a href="observations.csv">all figures</a>, <a href="index_quarterly.csv">quarterly index</a>,
+<a href="anthropic_figures.csv">Anthropic</a>, <a href="forecast.csv">forecast</a>.</p>
+
+<footer>Epoch AI data is CC-BY 4.0. Figures from company filings and press reports are cited row by row. <b>Not investment advice.</b>
+Nothing here is a recommendation to buy or sell anything.</footer>
+</main>
+<script src="economics.js"></script>
+</body>
+</html>
