@@ -103,6 +103,11 @@ def notable(it: dict) -> tuple[float, str] | None:
         if _f(b.get("excess_pct")) <= 10:
             return None
         return 15, f"{name}: NO₂ for {b.get('year')} is {_f(b.get('excess_pct')):+.1f}% over the surrounding ring"
+    if k == "no2_alert":                         # a public build only has the reviewed ones
+        b = b or {}
+        if b.get("ongoing"):
+            return 45, f"{name}: satellite NO₂ is up " + ("again, in a rise that began" if a else "since") + f" {b.get('onset')}"
+        return 30, f"{name}: the satellite NO₂ rise that began {b.get('onset')} has eased"
     if k == "capex_cash":
         b, how = b or {}, "above" if it.get("over") else "back below"
         return (40 if name == "Big five" else 32), (f"{name}: capex went {how} operating cash flow in {b.get('q')} "

@@ -14,6 +14,10 @@ if (goatcounter && !/^[a-z0-9][a-z0-9-]*$/i.test(goatcounter)) throw new Error(`
 const goatcounterTag = goatcounter
   ? `    <script data-goatcounter="https://${goatcounter}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>\n` : '';
 
+// The Subscribe button is off unless ATLAS_BUTTONDOWN names a Buttondown newsletter (README, "Monday email").
+const buttondown = (process.env.ATLAS_BUTTONDOWN || '').trim();
+if (buttondown && !/^[a-z0-9][a-z0-9_-]*$/i.test(buttondown)) throw new Error(`ATLAS_BUTTONDOWN is not a Buttondown username: ${buttondown}`);
+
 /** Fills __ATLAS_SITE_URL__ and __ATLAS_BASE__ in index.html, and adds GoatCounter when it's on. */
 const atlasHtml = (): Plugin => ({
   name: 'atlas-html',
@@ -25,6 +29,7 @@ const atlasHtml = (): Plugin => ({
 
 export default defineConfig({
   base,
+  define: { __BUTTONDOWN__: JSON.stringify(buttondown) },
   plugins: [react(), atlasHtml()],
   // MapLibre alone is ~1 MB minified; it loads after the panel, in its own chunk.
   build: { outDir: 'dist', emptyOutDir: true, chunkSizeWarningLimit: 1200 },

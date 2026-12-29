@@ -20,6 +20,7 @@ const sitePath = (id: string) => {
 };
 const DOSSIER_PREFIXES = ['epoch:', 'planned:', 'underwater:'];
 const BASE = import.meta.env.BASE_URL;
+declare const __BUTTONDOWN__: string;   // the newsletter's username, or '' (vite.config.ts)
 // Fine print on the dark panels: about 6:1 contrast, above WCAG AA's 4.5:1 (#6b7280 was about 4:1; issue #77).
 const MUTED = '#8b93a1';
 const hasPage = (id: string) => DOSSIER_PREFIXES.some((x) => id.startsWith(x));
@@ -896,6 +897,34 @@ function RefreshDelay({ date }: { date: string }) {
   </span>;
 }
 
+/** Sign-up for the Monday email. A plain form post to Buttondown in a new tab, not fetch: it may ask
+ *  for a CAPTCHA, and it emails a link the reader has to click before being added. */
+function Subscribe() {
+  const [open, setOpen] = useState(false);
+  if (!__BUTTONDOWN__) return null;
+  return (
+    <div style={{ marginBottom: 8 }}>
+      <button onClick={() => setOpen(!open)} aria-expanded={open} style={{ display: 'block', width: '100%', textAlign: 'left', fontSize: 12,
+                padding: '5px 8px', borderRadius: 6, background: '#151924', border: '1px solid #262b36' }}>
+        <span style={{ color: '#f5b83d', fontWeight: 600 }}>Subscribe</span> <span style={{ color: '#c3c9d4' }}>to the Monday email {open ? '▴' : '▾'}</span>
+      </button>
+      {open && (
+        <form action={`https://buttondown.com/api/emails/embed-subscribe/${__BUTTONDOWN__}`} method="post" target="_blank" rel="noopener"
+          style={{ marginTop: 6 }}>
+          <div style={{ display: 'flex', gap: 6 }}>
+            <input type="email" name="email" required autoFocus autoComplete="email" placeholder="you@example.com" aria-label="Email address"
+              style={{ flex: 1, minWidth: 0, padding: '6px 8px', borderRadius: 6, background: '#151924', border: '1px solid #262b36', fontSize: 13 }} />
+            <input type="hidden" name="embed" value="1" />
+            <button type="submit" style={{ padding: '6px 10px', borderRadius: 6, background: '#f5b83d', color: '#0b0d12', fontSize: 12, fontWeight: 600 }}>Subscribe</button>
+          </div>
+          <p style={{ fontSize: 11, color: MUTED, marginTop: 4 }}>
+            What moved that week, and nothing in quiet weeks. You’ll get a link to confirm, and can unsubscribe at any time. Buttondown stores
+            your address and sends the email. <a href={`${BASE}methodology/#email`} style={{ color: '#9aa4b2' }}>Privacy</a>
+          </p>
+        </form>)}
+    </div>);
+}
+
 function ChangesPanel({ changes, delayed, open, onClose }: { changes: any; delayed: string | null; open: (id: string) => void; onClose: () => void }) {
   const [all, setAll] = useState(false);
   const runs = [...(changes?.runs || [])].reverse();   // the file keeps them oldest first
@@ -911,6 +940,7 @@ function ChangesPanel({ changes, delayed, open, onClose }: { changes: any; delay
       <p style={{ fontSize: 12, color: INK2, margin: '2px 0 10px' }}>
         What changed in the data at each weekly refresh: campuses, status, timeline entries, owners and users, filings. Follow it by {rss}.
       </p>
+      <Subscribe />
       {!runs.length && <p style={{ fontSize: 12, color: INK2 }}>No change log in this build yet.</p>}
       {shown.map((run: any) => {
         const items = run.items || [];
@@ -1405,6 +1435,7 @@ export default function Atlas() {
             {delayed && <RefreshDelay date={delayed} />}
             {latestRun && <span style={{ color: '#c3c9d4' }}>{delayed ? latestRun.date : runWhen(latestRun)}: {runSummary(latestRun)} →</span>}
           </button>)}
+        <Subscribe />
         {status?.power_totals && <PowerTotals t={status.power_totals} />}
         <input value={q} onChange={(e) => setQ(e.target.value)} onKeyDown={onSearchKey} placeholder="Search name, operator, country" aria-label="Search sites"
           role="combobox" aria-autocomplete="list" aria-expanded={matches.length > 0} aria-controls="search-results"

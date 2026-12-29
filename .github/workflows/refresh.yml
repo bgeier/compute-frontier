@@ -191,6 +191,20 @@ jobs:
           [ -s "$notes" ] || { echo "No changes." > "$notes"; }
           gh release create "$tag" --target data --title "Data $(date -u +%Y-%m-%d)" --notes-file "$notes"
 
+      # Saves the Monday email as a draft for a person to read and send. It never sends. Does nothing
+      # until the secret is set, and never fails the run.
+      - name: Monday email draft
+        if: steps.publish.outcome == 'success' && steps.commit.outcome == 'success' && env.KIND == 'weekly'
+        continue-on-error: true
+        env:
+          BUTTONDOWN_API_KEY: ${{ secrets.BUTTONDOWN_API_KEY }}
+        run: |
+          { echo; echo "## Monday email"; echo; } >> "$GITHUB_STEP_SUMMARY"
+          python3 -m engine.newsletter --create \
+            --changes data/published/changes.json --status data/published/status.json \
+            --site-url https://bgeier.github.io/compute-frontier 2>&1 | tee -a "$GITHUB_STEP_SUMMARY" \
+            || { echo "::warning::The Monday email draft was not saved; see the run summary."; exit 1; }
+
       - name: Alerts
         if: always()
         env:

@@ -78,6 +78,8 @@ jobs:
           ATLAS_SITE_URL: ${{ vars.ATLAS_SITE_URL || 'https://bgeier.github.io/compute-frontier/' }}
           # A GoatCounter site code turns on cookieless analytics (README, "Analytics"); unset, none.
           ATLAS_GOATCOUNTER: ${{ vars.ATLAS_GOATCOUNTER }}
+          # A Buttondown newsletter's username turns on the Subscribe button (README, "Monday email").
+          ATLAS_BUTTONDOWN: ${{ vars.ATLAS_BUTTONDOWN }}
         # vite build, then scripts/prerender.mjs: a page per campus, sitemap.xml, robots.txt, 404.html.
         run: npm run build
 
