@@ -7,7 +7,7 @@ dossiers: the site's data folder, or `published/` on the `data` branch) and prin
 list of the campuses a local reporter is most likely to care about: big power figures, planned
 generation nearby, power plants next to the campus that came online (or are planned) since work
 on it began, high water stress, the operator's own major-source air permits, and status changes
-in the change log. Each row gives the town and county, a one-line hook built from the dossier's
+in the change log. Cancelled campuses are named but not ranked. Each row gives the town and county, a one-line hook built from the dossier's
 own numbers, an outlet and the campus link.
 
 Standard library only. Every number comes from the export; nothing is looked up elsewhere.
@@ -44,6 +44,10 @@ OUTLETS = {
     ("Sarpy County", "NE"): "Omaha World-Herald",
     ("Laramie County", "WY"): "Wyoming Tribune Eagle",
 }
+
+# How far along a campus is. A real campus only moves up this list, so a step down in the change log
+# is a wrong label being corrected.
+STAGES = {"planned": 0, "under construction": 1, "operational": 2}
 
 STATE_SEG = re.compile(r"^([A-Z]{2})(\s+\d{5}(-\d{4})?)?$")
 
@@ -171,6 +175,39 @@ def hook(d: dict, f: dict) -> str:
     return "; ".join(parts) or "—"
 
 
+def steps_back(before: str | None, after: str | None) -> bool:
+    return before in STAGES and after in STAGES and STAGES[after] < STAGES[before]
+
+
+def real_changes(items: list[dict]) -> list[dict]:
+    """One campus's status changes, oldest first, without the ones that only fix our label.
+
+    "unknown" means the latest note didn't say, so it's skipped and the next known status is compared
+    with the last known one. A step back is a correction: it also undoes the changes it corrects.
+    """
+    out: list[dict] = []
+    known = None
+    for it in items:
+        before, after = it.get("before"), it.get("after")
+        if known is None and before != "unknown":
+            known = before
+        if after == "unknown":
+            continue
+        last, known = known, after
+        if last == after or (last is None and after in STAGES):
+            continue   # nothing changed, or a first label for a campus we had none for
+        change = {"before": last or "unknown", "after": after, "run": it.get("run")}
+        if steps_back(last, after):
+            wrong = [c for c in out if steps_back(c["after"], after)]
+            out = [c for c in out if c not in wrong]
+            # What was logged as "planned -> operational" may still have been "planned -> under construction".
+            if not wrong or wrong[0]["before"] == after or steps_back(wrong[0]["before"], after):
+                continue
+            change = {**wrong[0], "after": after}
+        out.append(change)
+    return out
+
+
 def status_changes(changes: dict) -> dict[str, list[dict]]:
     out: dict[str, list[dict]] = {}
     for r in changes.get("runs") or []:
@@ -179,7 +216,7 @@ def status_changes(changes: dict) -> dict[str, list[dict]]:
         for it in r.get("items") or []:
             if it.get("kind") == "status" and it.get("id"):
                 out.setdefault(it["id"], []).append({"before": it.get("before"), "after": it.get("after"), "run": r.get("date")})
-    return out
+    return {sid: real for sid, items in out.items() if (real := real_changes(items))}
 
 
 def rank(root: Path) -> list[dict]:
@@ -218,8 +255,10 @@ def where(r: dict) -> str:
 def markdown(rows: list[dict], top: int, site_url: str, root: Path) -> str:
     status = _read(root / "status.json", {}) or {}
     exported = (status.get("exported_at") or "")[:10] or "unknown"
-    us = [r for r in rows if r["country"] == "United States"][:top]
-    rest = [r for r in rows if r["country"] != "United States"][:max(5, top // 3)]
+    live = [r for r in rows if r["status"] != "cancelled"]
+    cancelled = sorted(r["name"] for r in rows if r["status"] == "cancelled")
+    us = [r for r in live if r["country"] == "United States"][:top]
+    rest = [r for r in live if r["country"] != "United States"][:max(5, top // 3)]
     out = [
         "# Campuses with the most local interest",
         "",
@@ -234,9 +273,10 @@ def markdown(rows: list[dict], top: int, site_url: str, root: Path) -> str:
         "**Score:** power (Epoch's current figure and the largest timeline figure, capped at 3 GW), planned",
         "generation within 50 km (EIA-860M), plants next to the campus that came online or are planned since",
         "campus work began, gas within 10 km, basin water stress (WRI Aqueduct), major-source air permits",
-        "held by the data center (EPA ECHO), and status changes in the change log. It ranks what a local",
-        "reader would notice, not importance.",
+        "held by the data center (EPA ECHO), and status changes in the change log, except ones that only",
+        "correct a label. It ranks what a local reader would notice, not importance.",
         "",
+        *([f"**Cancelled, so not ranked:** {', '.join(cancelled)}.", ""] if cancelled else []),
         "**Reading the hooks.** \"Now (Epoch estimate)\" is Epoch AI's current power figure. The later",
         "\"facility power\" figure is the largest in Epoch's timeline: *projected* is dated after today, *inferred*",
         "is Epoch's judgment, *observed* is Epoch's own reading (usually imagery), *cited* is what a linked",
@@ -267,7 +307,7 @@ def main(argv: list[str] | None = None) -> None:
     ap.add_argument("--data", required=True, type=Path, help="a published export (with campuses.json and sites/)")
     ap.add_argument("--top", type=int, default=25, help="how many US campuses to list (default 25)")
     ap.add_argument("--site-url", default=SITE_URL, help="base URL for campus links")
-    ap.add_argument("--json", action="store_true", help="print the whole ranking as JSON instead")
+    ap.add_argument("--json", action="store_true", help="print every campus as JSON instead, cancelled ones included")
     args = ap.parse_args(argv)
     if not (args.data / "campuses.json").exists():
         ap.error(f"{args.data} has no campuses.json")
