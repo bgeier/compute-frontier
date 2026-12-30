@@ -1,0 +1,104 @@
+{
+  "canary-media": {
+    "entries": 100,
+    "kind": "rss",
+    "matched": 8,
+    "new": 0,
+    "ok": true
+  },
+  "dcd": {
+    "entries": 20,
+    "kind": "rss",
+    "matched": 20,
+    "new": 1,
+    "ok": true
+  },
+  "dck": {
+    "entries": 50,
+    "kind": "rss",
+    "matched": 50,
+    "new": 0,
+    "ok": true
+  },
+  "gdelt-headlines": {
+    "coverage": "available",
+    "documents": 111574,
+    "downloaded_bytes": 16275675,
+    "entries": 82,
+    "expired_retry_minutes": 0,
+    "kind": "gdelt-headlines",
+    "matched": 82,
+    "new": 72,
+    "next_minute": "2026-12-30T11:35:00+00:00",
+    "ok": true,
+    "outcomes": {
+      "published": 62,
+      "unpublished": 438
+    },
+    "requested": 500,
+    "retry_minutes": []
+  },
+  "google-brazil": {
+    "entries": 20,
+    "kind": "rss",
+    "matched": 20,
+    "new": 1,
+    "ok": true
+  },
+  "google-campus": {
+    "entries": 100,
+    "kind": "rss",
+    "matched": 100,
+    "new": 8,
+    "ok": true
+  },
+  "google-china-filings": {
+    "entries": 51,
+    "kind": "rss",
+    "matched": 51,
+    "new": 22,
+    "ok": true
+  },
+  "google-china-operators": {
+    "entries": 36,
+    "kind": "rss",
+    "matched": 36,
+    "new": 11,
+    "ok": true
+  },
+  "google-china-overseas": {
+    "entries": 100,
+    "kind": "rss",
+    "matched": 100,
+    "new": 24,
+    "ok": true
+  },
+  "google-financing": {
+    "entries": 69,
+    "kind": "rss",
+    "matched": 69,
+    "new": 8,
+    "ok": true
+  },
+  "google-global": {
+    "entries": 100,
+    "kind": "rss",
+    "matched": 100,
+    "new": 22,
+    "ok": true
+  },
+  "google-taiwan": {
+    "entries": 43,
+    "kind": "rss",
+    "matched": 43,
+    "new": 10,
+    "ok": true
+  },
+  "utility-dive": {
+    "entries": 10,
+    "kind": "rss",
+    "matched": 1,
+    "new": 0,
+    "ok": true
+  }
+}
