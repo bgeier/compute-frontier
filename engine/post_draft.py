@@ -113,6 +113,8 @@ def notable(it: dict) -> tuple[float, str] | None:
         b = b or {}
         if b.get("verdict") == "other-source":   # not news about this campus
             return None
+        if not a and not b.get("ongoing"):       # over before it was first shown, such as after a late review
+            return None
         why = " (source unclear)" if b.get("verdict") != "campus" else ""
         if b.get("ongoing"):
             return 45, f"{name}: satellite NO₂ is up " + ("again, in a rise that began on" if a else "since") + f" {day(b.get('onset'))}{why}"

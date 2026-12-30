@@ -232,7 +232,9 @@ export function No2Section({ d, open }: { d: any; open?: (id: string) => void })
         {d.onset && <span style={{ fontSize: 12 }}>from {month(d.onset)}{d.ongoing ? ', still up' : ', since eased'}</span>}
       </div>
       <p style={{ fontSize: 12, color: '#c3c9d4', margin: '6px 0 0' }}>{k.line}</p>
-      {d.review && <p style={{ fontSize: 12, margin: '6px 0 0' }}><b>Reviewed {d.review.date}, {VERDICT[d.review.verdict] || 'source unclear'}:</b> {d.review.note}</p>}
+      {d.review && <p style={{ fontSize: 12, margin: '6px 0 0' }}><b>Reviewed {d.review.date}, {VERDICT[d.review.verdict] || 'source unclear'}:</b> {d.review.note}
+        {(d.review.sources || []).map((x: any, i: number) => /^https?:\/\//.test(x.url) &&
+          <span key={i}> <a href={x.url} target="_blank" rel="noopener noreferrer nofollow" style={{ color: LINK }}>{x.title}</a></span>)}</p>}
       {['sustained', 'small'].includes(d.status) && !d.review && <p style={{ fontSize: 11, color: '#f5b83d', margin: '6px 0 0' }}>
         Automatic result, not reviewed yet. The satellite shows a change near here, not what caused it.</p>}
       {thinSeason(d) && <p style={{ fontSize: 12, color: '#f5b83d', margin: '6px 0 0' }}>
