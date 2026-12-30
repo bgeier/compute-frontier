@@ -11,6 +11,10 @@
     {
      "title": "Gauld, Varon, Balasus and Cusworth, \"Quantifying AI data center nitrogen oxide (NOx) emissions from space,\" PNAS (Dec. 2026)",
      "url": "https://www.pnas.org/doi/10.1073/pnas.2629795123"
+    },
+    {
+     "title": "EIA-860M, monthly inventory of US power plants (capacity, location, start year)",
+     "url": "https://www.eia.gov/electricity/data/eia860m/"
     }
    ],
    "date": "2026-12-30"
@@ -30,7 +34,12 @@
    "status": "small",
    "verdict": "unclear",
    "note": "A small rise since mid-November 2026. A 528 MW gas plant that opened in 2025 is about 5 km away and another tracked campus is about 3 km away, so the satellite can't say which source, if any of these, is behind it.",
-   "sources": [],
+   "sources": [
+    {
+     "title": "EIA-860M, monthly inventory of US power plants (capacity, location, start year)",
+     "url": "https://www.eia.gov/electricity/data/eia860m/"
+    }
+   ],
    "date": "2026-12-30"
   }
  ]
