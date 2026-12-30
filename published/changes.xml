@@ -5,7 +5,42 @@
     <link>https://bgeier.github.io/compute-frontier/</link>
     <description>Weekly change log of the AI compute build-out: campuses, status, owners, scalers.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <item>
+      <title>Changes 2026-12-30: 11 changes</title>
+      <link>https://bgeier.github.io/compute-frontier/</link>
+      <guid isPermaLink="false">compute-atlas-changes-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>## Compute Frontier changes, 2026-12-30
+
+### Campuses
+
+- New campus: **PORTS-Pike Technology Campus** (SB Energy (SoftBank Group), United States, planned, 8,000 MW) ([source](https://openai.com/index/openai-joins-ports-pike-project/))
+- New campus: **TeraWulf Justified Data Campus (Hawesville)** (TeraWulf (Raylan Data LLC), United States, under construction, 401 MW) ([source](https://www.sec.gov/Archives/edgar/data/0001083301/000162828026079803/wulf-20261216.htm))
+
+### Status
+
+- **CoreWeave Lancaster Greenfield site**: operational → **under construction**: 2026-07-13 “Cooling install continues on the roof, satellite imagery indicates that not all units have been completed. Continued presence of construction vehicles and unfinished land on the campus suggests that the building is not operational yet.” (inferred `**`)
+- **CoreWeave Muskogee OK**: operational → **under construction**: 2026-06-13 “Based on satellite imagery, Building 1 has completed construction, with adjacent land cleared for what we're assuming will have power substations/generators. We can assume Building 1 is not operational from all the yard work directly surrounding it, and the lack of a parking lot. Building 2 (The one not leased to CoreWeave) is still in land clearing phase.” (inferred `**`)
+- **Microsoft Narvik Norway**: operational → **under construction**: 2026-07-05 “Building 1 cooling looks complete. Backup generator install continues adjacent to B1. Building 2 cooling install continues. Backup generator concrete pads are there, but no equipment install visible. Cooling install appears to continue on Building 3. Construction equipment present all around site. We believe no buildings are operational at this time.” (inferred `**`)
+- **OpenAI Stargate New Mexico**: operational → **under construction**: 2026-06-22 “Construction has advanced significantly since February 2026. We observe extensive earthworks and multiple graded building pads across the campus, with structural work underway on the main data center buildings. A large solar array and water storage basins are visible on site, and two cleared areas on the western side of the campus, likely for on-site power generation. […]” (inferred `**`)
+- **QTS Cedar Rapids**: operational → **under construction**: 2026-10-23 “Buildings 1–3 look externally complete, with the air-cooled chillers fully installed, and surrounding yard work cleared. The many cars and trucks parked beside the buildings suggest commissioning is still underway, so we’re not counting any buildings operational yet. Buildings 4-6 shells appear complete, and Building 7 is nearly 90% roofed. This is based on high-resolution satellite imagery from this date.” (inferred `**`)
+
+### Timeline
+
+- **Colossus 2**, new entry 2026-11-06: “MZX Tech, the SpaceX subsidiary that runs the Southaven power plant, told Mississippi's environment agency that one turbine had intermittently exceeded its permitted NOx limits from 31 October to 5 November, reaching nearly five times the limit for several hours on 4 November. It cited a potential malfunction with no cause yet found. […]” (Compute Frontier research) ([source](https://www.desmog.com/2026/12/14/elon-musk-spacexsi-air-pollution-violations-colossus2-ai-data-center/))
+- **OpenAI Stargate New Mexico**, new entry 2026-12-18: “Energy Transfer moved the start of its Green Chile gas pipeline, which will supply this campus, from 1 February to 17 May 2027, a day after federal regulators approved the 17.8-mile line. Construction is due to run from 28 January to 10 May 2027. No new opening date for the campus was given.” (Compute Frontier research) ([source](https://pgjonline.com/news/2026/december/may-17-2027-green-chile-lateral-to-project-jupiter-data-center-delayed-again-filing-shows))
+
+### Surroundings
+
+- **Colossus 2**: satellite NO₂ is up since 2026-01-15
+- **Meta-QTS Hillsboro 2**: satellite NO₂ rose from 2025-01-15, since eased (source unclear)
+
+**Totals:** 115 campuses (+2), 12.88 GW operational (+0.00), 17.51M H100e (+0.00M)
+
+Basis marks: cited (no mark), `**` inferred by Epoch, `†` observed (usually imagery).
+</description>
+    </item>
     <item>
       <title>Changes 2026-12-29: no changes</title>
       <link>https://bgeier.github.io/compute-frontier/</link>
@@ -29,7 +64,7 @@ Basis marks: cited (no mark), `**` inferred by Epoch, `†` observed (usually im
 
 ### Timeline
 
-- **Colossus 2**, new entry 2026-12-09: “A PNAS study by MIT and Carbon Mapper used NASA TEMPO satellite data to estimate NOx from the gas turbines powering Colossus 2, at a generating site about a mile south of the campus. Emissions rose after operations began in January 2026, a…” (Compute Frontier research) ([source](https://www.pnas.org/doi/10.1073/pnas.2629795123))
+- **Colossus 2**, new entry 2026-12-09: “A PNAS study by MIT and Carbon Mapper used NASA TEMPO satellite data to estimate NOx from the gas turbines powering Colossus 2, at a plant in Southaven, Mississippi, about a mile from the campus. The turbines began running in late 2025, and the satellite first detected their plume in December 2025, at about 530 kg/h. Emissions averaged about 870 kg/h after February 2026 and peaked near 1,250 kg/h in August 2026. […]” (Compute Frontier research) ([source](https://www.pnas.org/doi/10.1073/pnas.2629795123)) (updated 2026-12-30)
 - **Huawei Horinger**, projected entry now past 2026-12-22: “In the West Zone, Building 2 is operational (estimate). A local government announcement said a "completion acceptance filing" was completed for Building 2 around September 23, 2026, "marking a critical step toward the project's entry into…” (inferred `**`); 270 MW, 104k H100e
 - **Huawei Horinger** MW: 170 → 216 (+46)
 - **Huawei Horinger** H100e: 81k → 104k (+23k)
@@ -61,11 +96,11 @@ Basis marks: cited (no mark), `**` inferred by Epoch, `†` observed (usually im
 
 ### Status
 
-- **OpenAI Stargate Lordstown**: operational → **cancelled**: 2026-12-16 “SoftBank said it is "done pursuing a proof-of-concept data center at Lordstown", is winding down the work with an order to its builder SkyVault, and is evaluating options for the site. SkyVault had planned a 42 MW demonstration data center…” (Compute Frontier research) ([source](https://www.wfmj.com/news/local-news/lordstown/softbank-issues-cease-and-desist-on-lordstown-data-center-project/article_29b506f2-53fc-4726-9f6d-f9f75c88c185.html))
+- **OpenAI Stargate Lordstown**: operational → **cancelled**: 2026-12-16 “SoftBank said it is "done pursuing a proof-of-concept data center at Lordstown", is winding down the work with an order to its builder SkyVault, and is evaluating options for the site. SkyVault had planned a 42 MW demonstration data center, due in service in 2027. No source shows operating capacity here. […]” (Compute Frontier research) ([source](https://www.wfmj.com/news/local-news/lordstown/softbank-issues-cease-and-desist-on-lordstown-data-center-project/article_29b506f2-53fc-4726-9f6d-f9f75c88c185.html))
 
 ### Timeline
 
-- **OpenAI Stargate Abilene**, new entry 2026-12-14: “On its Q2 FY27 earnings call, Oracle said Abilene is now fully delivered, with 455,000 GB200s across 832 MW of IT load, and called the campus complete ahead of schedule. 832 MW is IT load as Oracle reports it, not the campus's roughly 1.2…” (Compute Frontier research) ([source](https://s23.q4cdn.com/440135859/files/content_files/Oracle_Q2_FY2027_Transcript.pdf))
+- **OpenAI Stargate Abilene**, new entry 2026-12-14: “On its Q2 FY27 earnings call, Oracle said Abilene is now fully delivered, with 455,000 GB200s across 832 MW of IT load, and called the campus complete ahead of schedule. 832 MW is IT load as Oracle reports it, not the campus's roughly 1.2 GW total power. Oracle gave no per-building operating dates.” (Compute Frontier research) ([source](https://s23.q4cdn.com/440135859/files/content_files/Oracle_Q2_FY2027_Transcript.pdf))
 
 ### Surroundings
 
