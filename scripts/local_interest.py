@@ -175,11 +175,37 @@ def hook(d: dict, f: dict) -> str:
     return "; ".join(parts) or "—"
 
 
-def is_news(before: str | None, after: str | None) -> bool:
-    """False when a status change only fixes our label: a step back, or a change to or from "unknown"."""
-    if "unknown" in (before, after):
-        return False
-    return not (before in STAGES and after in STAGES and STAGES[after] < STAGES[before])
+def steps_back(before: str | None, after: str | None) -> bool:
+    return before in STAGES and after in STAGES and STAGES[after] < STAGES[before]
+
+
+def real_changes(items: list[dict]) -> list[dict]:
+    """One campus's status changes, oldest first, without the ones that only fix our label.
+
+    "unknown" means the latest note didn't say, so it's skipped and the next known status is compared
+    with the last known one. A step back is a correction: it also undoes the changes it corrects.
+    """
+    out: list[dict] = []
+    known = None
+    for it in items:
+        before, after = it.get("before"), it.get("after")
+        if known is None and before != "unknown":
+            known = before
+        if after == "unknown":
+            continue
+        last, known = known, after
+        if last == after or (last is None and after in STAGES):
+            continue   # nothing changed, or a first label for a campus we had none for
+        change = {"before": last or "unknown", "after": after, "run": it.get("run")}
+        if steps_back(last, after):
+            wrong = [c for c in out if steps_back(c["after"], after)]
+            out = [c for c in out if c not in wrong]
+            # What was logged as "planned -> operational" may still have been "planned -> under construction".
+            if not wrong or wrong[0]["before"] == after or steps_back(wrong[0]["before"], after):
+                continue
+            change = {**wrong[0], "after": after}
+        out.append(change)
+    return out
 
 
 def status_changes(changes: dict) -> dict[str, list[dict]]:
@@ -188,9 +214,9 @@ def status_changes(changes: dict) -> dict[str, list[dict]]:
         if r.get("baseline") or r.get("since") is None:
             continue   # a first publish lists every campus as new and has no transitions
         for it in r.get("items") or []:
-            if it.get("kind") == "status" and it.get("id") and is_news(it.get("before"), it.get("after")):
+            if it.get("kind") == "status" and it.get("id"):
                 out.setdefault(it["id"], []).append({"before": it.get("before"), "after": it.get("after"), "run": r.get("date")})
-    return out
+    return {sid: real for sid, items in out.items() if (real := real_changes(items))}
 
 
 def rank(root: Path) -> list[dict]:

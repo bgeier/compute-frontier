@@ -9,27 +9,37 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import local_interest as li  # noqa: E402
 
 
+P, U, O, S, X = "planned", "under construction", "operational", "stalled", "unknown"
+
+
 class StatusChangeTests(unittest.TestCase):
     def test_only_real_changes_are_news(self):
-        for before, after, news in [
-            ("planned", "under construction", True),
-            ("under construction", "operational", True),
-            ("planned", "stalled", True),
-            ("stalled", "under construction", True),
-            ("operational", "under construction", False),
-            ("under construction", "planned", False),
-            ("unknown", "operational", False),
-            ("under construction", "unknown", False),
+        for path, news in [
+            ([P, U], [(P, U)]),
+            ([U, O], [(U, O)]),
+            ([P, S, U], [(P, S), (S, U)]),
+            ([O, U], []),                       # a wrong label corrected
+            ([U, O, U], []),                    # the wrong change goes too
+            ([P, O, U], [(P, U)]),              # it did start, it just hadn't opened
+            ([P, U, O, U], [(P, U)]),
+            ([U, O, U, O], [(U, O)]),           # it opened later
+            ([X, O], []),                       # a first label
+            ([U, X], []),
+            ([U, X, U], []),
+            ([U, X, O], [(U, O)]),              # opened after a note that didn't say
+            ([X, S], [(X, S)]),
         ]:
-            with self.subTest(before=before, after=after):
-                self.assertEqual(li.is_news(before, after), news)
+            items = [{"before": a, "after": b, "run": str(i)} for i, (a, b) in enumerate(zip(path, path[1:]))]
+            with self.subTest(path=path):
+                self.assertEqual([(c["before"], c["after"]) for c in li.real_changes(items)], news)
 
-    def test_label_corrections_are_left_out(self):
-        def item(sid, before, after):
-            return {"kind": "status", "id": sid, "before": before, "after": after}
-        changes = {"runs": [{"date": "2026-12-30", "since": "2026-12-28", "items": [
-            item("epoch:a", "operational", "under construction"), item("epoch:b", "planned", "stalled")]}]}
-        self.assertEqual(list(li.status_changes(changes)), ["epoch:b"])
+    def test_changes_are_joined_across_runs(self):
+        def run(date, before, after):
+            return {"date": date, "since": "2026-12-01", "items": [
+                {"kind": "status", "id": "epoch:a", "before": before, "after": after}]}
+        got = li.status_changes({"runs": [run("2026-12-15", U, X), run("2026-12-30", X, O)]})
+        self.assertEqual(got, {"epoch:a": [{"before": U, "after": O, "run": "2026-12-30"}]})
+        self.assertEqual(li.status_changes({"runs": [run("2026-12-30", O, U)]}), {})
 
 
 class CancelledTests(unittest.TestCase):
