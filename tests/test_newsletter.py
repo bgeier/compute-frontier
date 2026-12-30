@@ -79,6 +79,14 @@ class ComposeTests(unittest.TestCase):
         self.assertIn("is up since 15 January 2026 (source unclear)", mail("unclear")[1])
         self.assertIsNone(mail("other-source"))         # not news about this campus
 
+    def test_no2_rise_that_ended_before_it_was_shown_is_not_news(self):
+        def mail(before):
+            it = {"kind": "no2_alert", "id": "epoch:a", "name": "A", "before": before,
+                  "after": {"onset": "2025-01-15", "ongoing": False, "verdict": "unclear"}}
+            return nl.compose({"runs": [run("2026-12-07", "2026-12-01", it)]})
+        self.assertIsNone(mail(None))
+        self.assertIn("has eased", mail("ongoing")[1])
+
 
 class FakeApi:
     def __init__(self, existing=(), status="draft"):

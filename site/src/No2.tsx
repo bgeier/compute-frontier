@@ -17,6 +17,7 @@ type Kind = { label: string; color: string; icon: string; line: string };
 export const NO2_STATUS: Record<string, Kind> = {
   sustained: { label: 'Sustained rise', color: '#ff4d6d', icon: '▲', line: 'NO₂ downwind of this site rose well above its earlier level, and stayed up for at least a month.' },
   small: { label: 'Small rise', color: '#f5b83d', icon: '△', line: 'NO₂ passed the score for an alert, but the rise is small. This can happen where the air was very steady before.' },
+  past: { label: 'Past rise', color: '#9aa4b2', icon: '▽', line: 'NO₂ passed the alert level in the past, then dropped back below it.' },
   single: { label: 'One high reading', color: '#c9a45c', icon: '◇', line: 'One two-week reading was high and the next was not, so this isn’t an alert.' },
   none: { label: 'No alert', color: '#7f8a99', icon: '○', line: 'No rise big enough to stand out. A smaller or well-controlled source could still be here.' },
   short: { label: 'Too few clear readings', color: '#5b6472', icon: '–', line: 'Too many cloudy or calm weeks to judge this site.' },
@@ -25,12 +26,14 @@ export const NO2_STATUS: Record<string, Kind> = {
   uncovered: { label: 'Not covered', color: '#5b6472', icon: '–', line: 'NASA’s TEMPO satellite only watches North America.' },
   approximate: { label: 'Not measured', color: '#5b6472', icon: '–', line: 'This site’s position is only known roughly (its city, county or area), which is too rough for this test.' },
 };
-const ORDER = ['sustained', 'small', 'single', 'none', 'short', 'pending', 'review'];
+const ORDER = ['sustained', 'small', 'past', 'single', 'none', 'short', 'pending', 'review'];
 const TIER: Record<string, { label: string; color: string }> = {
   confirmed: { label: 'Confirmed signal', color: '#ff4d6d' }, elevated: { label: 'Elevated', color: '#ff7a59' },
   watch: { label: 'Watch', color: '#f5b83d' }, track: { label: 'Track', color: '#9aa4b2' },
 };
 const kind = (s?: string) => NO2_STATUS[s || ''] || NO2_STATUS.pending;
+/** What to call a result: an alert that has eased is a past rise, whatever its size was. */
+const shown = (x: any): string => (['sustained', 'small'].includes(x.status) && !x.ongoing ? 'past' : x.status);
 const signed = (v: number | null | undefined, d = 2) => (v == null ? '—' : `${v > 0 ? '+' : v < 0 ? '−' : ''}${Math.abs(v).toFixed(d)}`);
 const month = (iso: string) => new Date(iso + 'T00:00:00Z').toLocaleDateString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' });
 const dayBefore = (iso: string) => new Date(Date.parse(iso + 'T00:00:00Z') - 864e5).toISOString().slice(0, 10);
@@ -49,15 +52,15 @@ const riseColor = (v: number | null | undefined) => (v == null ? FLAT : v >= 0.5
 export function no2Features(data: any, win: number | null) {
   return { type: 'FeatureCollection', features: (data?.sites || []).map((s: any) => {
     const rise = win == null ? null : s.rise[win];
-    const k = kind(s.status);
-    const r = win == null ? ({ sustained: 24, small: 18, single: 14 } as any)[s.status] || 11
+    const st = shown(s), k = kind(st);
+    const r = win == null ? ({ sustained: 24, small: 18, past: 14, single: 14 } as any)[st] || 11
       : rise == null ? 8 : 9 + Math.min(24, Math.abs(rise) * 8);
     return { type: 'Feature', geometry: { type: 'Point', coordinates: [s.lon, s.lat] },
       properties: { id: s.id, r, color: win == null ? k.color : riseColor(rise),
-        fill: win == null ? (s.status === 'sustained' ? 0.22 : s.status === 'small' ? 0.12 : 0) : rise == null ? 0 : 0.25,
-        width: win == null && !['sustained', 'small', 'single'].includes(s.status) ? 1 : 2,
+        fill: win == null ? (st === 'sustained' ? 0.22 : st === 'small' ? 0.12 : 0) : rise == null ? 0 : 0.25,
+        width: win == null && !['sustained', 'small', 'past', 'single'].includes(st) ? 1 : 2,
         opacity: win != null && rise == null ? 0.3 : 0.95,
-        label: win == null ? `${s.name}: ${k.label}${s.onset ? `, from ${month(s.onset)}` : ''}`
+        label: win == null ? `${s.name}: ${k.label}${s.onset ? `, from ${month(s.onset)}${s.ongoing ? '' : ', since eased'}` : ''}`
           : `${s.name}: ${rise == null ? 'no usable reading' : `${signed(rise)} vs before (score ${signed(s.z[win], 1)})`}` } };
   }) };
 }
@@ -118,7 +121,7 @@ function ChangeChart({ d }: { d: any }) {
           : <>Change from this site’s own earlier level, 10¹⁵ molecules/cm².<br />Hover or tap a bar for its dates.</>}
       </figcaption>
       <svg width="100%" viewBox={`0 0 ${W} ${H}`} tabIndex={0} role="img" style={{ display: 'block', touchAction: 'pan-y' }}
-           aria-label={`NO2 change every two weeks, ${rows[0].start} to ${rows[rows.length - 1].end}. ${kind(d.status).label}.`}
+           aria-label={`NO2 change every two weeks, ${rows[0].start} to ${rows[rows.length - 1].end}. ${kind(shown(d)).label}.`}
            onPointerLeave={() => setAt(null)} onBlur={() => setAt(null)}
            onKeyDown={(e) => {
              const step = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
@@ -211,17 +214,17 @@ const VERDICT: Record<string, string> = { campus: 'likely this campus', 'other-s
 /** One line near the top of a campus panel, with a jump to the section. */
 export function No2Line({ d }: { d: any }) {
   if (!d || d.status === 'uncovered') return null;
-  const k = kind(d.status);
+  const k = kind(shown(d));
   return (<div style={{ display: 'flex', gap: 8, fontSize: 12, padding: '2px 0' }}>
     <span style={{ color: INK2, minWidth: 110 }}>NO₂ change</span>
     <button onClick={() => document.getElementById('no2-change')?.scrollIntoView({ behavior: 'smooth' })} style={{ textAlign: 'left' }}>
-      <span style={{ color: k.color }}>{k.icon} {k.label}</span>{d.onset ? ` from ${month(d.onset)}` : ''} <span style={{ color: LINK }}>details ↓</span></button></div>);
+      <span style={{ color: k.color }}>{k.icon} {k.label}</span>{d.onset ? ` from ${month(d.onset)}${d.ongoing ? '' : ', since eased'}` : ''} <span style={{ color: LINK }}>details ↓</span></button></div>);
 }
 
 export function No2Section({ d, open }: { d: any; open?: (id: string) => void }) {
   const [table, setTable] = useState(false);
   if (!d || (d.status === 'uncovered' && !d.watch)) return null;
-  const k = kind(d.status);
+  const k = kind(shown(d));
   const measured = !!d.peak;
   const share = d.compare && d.would_alert > 0 ? Math.round((100 * d.would_alert) / d.compare) : null;
   return (
@@ -232,7 +235,9 @@ export function No2Section({ d, open }: { d: any; open?: (id: string) => void })
         {d.onset && <span style={{ fontSize: 12 }}>from {month(d.onset)}{d.ongoing ? ', still up' : ', since eased'}</span>}
       </div>
       <p style={{ fontSize: 12, color: '#c3c9d4', margin: '6px 0 0' }}>{k.line}</p>
-      {d.review && <p style={{ fontSize: 12, margin: '6px 0 0' }}><b>Reviewed {d.review.date}, {VERDICT[d.review.verdict] || 'source unclear'}:</b> {d.review.note}</p>}
+      {d.review && <p style={{ fontSize: 12, margin: '6px 0 0' }}><b>Reviewed {d.review.date}, {VERDICT[d.review.verdict] || 'source unclear'}:</b> {d.review.note}
+        {(d.review.sources || []).map((x: any, i: number) => /^https?:\/\//.test(x.url) &&
+          <span key={i}> <a href={x.url} target="_blank" rel="noopener noreferrer nofollow" style={{ color: LINK }}>{x.title}</a></span>)}</p>}
       {['sustained', 'small'].includes(d.status) && !d.review && <p style={{ fontSize: 11, color: '#f5b83d', margin: '6px 0 0' }}>
         Automatic result, not reviewed yet. The satellite shows a change near here, not what caused it.</p>}
       {thinSeason(d) && <p style={{ fontSize: 12, color: '#f5b83d', margin: '6px 0 0' }}>
@@ -290,7 +295,7 @@ export function No2Panel({ data, err, win, setWin, open, onClose, sel }: {
   const groups = useMemo(() => {
     const s = q.trim().toLowerCase();
     const hit = (data?.sites || []).filter((x: any) => !s || `${x.name} ${x.operator || ''}`.toLowerCase().includes(s));
-    return ORDER.map((k) => [k, hit.filter((x: any) => x.status === k).sort((a: any, b: any) => (b.peak?.rise ?? -99) - (a.peak?.rise ?? -99))] as [string, any[]])
+    return ORDER.map((k) => [k, hit.filter((x: any) => shown(x) === k).sort((a: any, b: any) => (b.peak?.rise ?? -99) - (a.peak?.rise ?? -99))] as [string, any[]])
       .filter(([, v]) => v.length);
   }, [data, q]);
   const c = data?.controls;
@@ -343,7 +348,7 @@ export function No2Panel({ data, err, win, setWin, open, onClose, sel }: {
                     {s.tier && TIER[s.tier] && <> · <span style={{ color: TIER[s.tier].color }}>gas watch: {TIER[s.tier].label.toLowerCase()}</span></>}
                   </span>
                 </span>
-                {s.peak && <Spark v={s.rise} status={s.status} />}
+                {s.peak && <Spark v={s.rise} status={shown(s)} />}
               </button>))}
           </details>))}
         {c?.points > 0 && <p style={{ fontSize: 12, color: '#c3c9d4', marginTop: 12 }}>

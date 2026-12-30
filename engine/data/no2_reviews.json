@@ -1,4 +1,46 @@
 {
  "_about": "A person's verdict on each two-week NO2 alert (engine/no2.py). The public build holds an alert back until it is listed here. One entry per campus: site (atlas id), onset and status (copied from `python -m engine.no2 --report`; a new episode or a stronger status needs a new review), verdict (campus | other-source | unclear), note (one or two sentences shown to readers, worded as what the satellite saw, never as a violation), sources (list of {title, url}), date.",
- "reviews": []
+ "reviews": [
+  {
+   "site": "epoch:colossus-2",
+   "onset": "2026-01-15",
+   "status": "sustained",
+   "verdict": "campus",
+   "note": "NO₂ downwind of the gas plant that powers this campus has been well above its earlier level since January 2026, and a PNAS study using the same satellite with a different method found a plume there from December 2025. TVA's Southaven gas plant is about 1 km away, but it has run since 2003, so it is less likely to explain a new rise.",
+   "sources": [
+    {
+     "title": "Gauld, Varon, Balasus and Cusworth, \"Quantifying AI data center nitrogen oxide (NOx) emissions from space,\" PNAS (Dec. 2026)",
+     "url": "https://www.pnas.org/doi/10.1073/pnas.2629795123"
+    },
+    {
+     "title": "EIA-860M, monthly inventory of US power plants (capacity, location, start year)",
+     "url": "https://www.eia.gov/electricity/data/eia860m/"
+    }
+   ],
+   "date": "2026-12-30"
+  },
+  {
+   "site": "epoch:meta-qts-hillsboro-2",
+   "onset": "2025-01-15",
+   "status": "sustained",
+   "verdict": "unclear",
+   "note": "NO₂ was higher here in early 2025 and has since eased. The comparison period has no usable winter readings, and NO₂ is often higher in winter, so this is probably the season rather than the campus.",
+   "sources": [],
+   "date": "2026-12-30"
+  },
+  {
+   "site": "epoch:google-papillion",
+   "onset": "2026-11-15",
+   "status": "small",
+   "verdict": "unclear",
+   "note": "A small rise since mid-November 2026. A 528 MW gas plant that opened in 2025 is about 5 km away and another tracked campus is about 3 km away, so the satellite can't say which source, if any of these, is behind it.",
+   "sources": [
+    {
+     "title": "EIA-860M, monthly inventory of US power plants (capacity, location, start year)",
+     "url": "https://www.eia.gov/electricity/data/eia860m/"
+    }
+   ],
+   "date": "2026-12-30"
+  }
+ ]
 }
