@@ -22,7 +22,8 @@
     "2026-12-27": 133,
     "2026-12-28": 144,
     "2026-12-29": 673,
-    "2026-12-30": 464
+    "2026-12-30": 464,
+    "2026-12-31": 212
   },
   "feeds": {
     "canary-media": {
@@ -36,7 +37,7 @@
       "entries": 20,
       "kind": "rss",
       "matched": 20,
-      "new": 2,
+      "new": 0,
       "ok": true
     },
     "dck": {
@@ -48,26 +49,26 @@
     },
     "gdelt-headlines": {
       "coverage": "available",
-      "documents": 132085,
-      "downloaded_bytes": 19668020,
-      "entries": 129,
+      "documents": 66617,
+      "downloaded_bytes": 9272363,
+      "entries": 168,
       "expired_retry_minutes": 0,
       "kind": "gdelt-headlines",
-      "matched": 129,
-      "new": 124,
-      "next_minute": "2026-12-30T19:13:00+00:00",
+      "matched": 168,
+      "new": 164,
+      "next_minute": "2026-12-31T00:45:00+00:00",
       "ok": true,
       "outcomes": {
-        "published": 64,
-        "unpublished": 394
+        "published": 43,
+        "unpublished": 289
       },
-      "requested": 458,
+      "requested": 332,
       "retry_minutes": []
     },
     "google-brazil": {
-      "entries": 20,
+      "entries": 19,
       "kind": "rss",
-      "matched": 20,
+      "matched": 19,
       "new": 3,
       "ok": true
     },
@@ -75,49 +76,49 @@
       "entries": 100,
       "kind": "rss",
       "matched": 100,
-      "new": 20,
+      "new": 17,
       "ok": true
     },
     "google-china-filings": {
-      "entries": 51,
+      "entries": 50,
       "kind": "rss",
-      "matched": 51,
-      "new": 9,
+      "matched": 50,
+      "new": 4,
       "ok": true
     },
     "google-china-operators": {
-      "entries": 35,
+      "entries": 36,
       "kind": "rss",
-      "matched": 35,
-      "new": 13,
+      "matched": 36,
+      "new": 4,
       "ok": true
     },
     "google-china-overseas": {
       "entries": 100,
       "kind": "rss",
       "matched": 100,
-      "new": 3,
+      "new": 4,
       "ok": true
     },
     "google-financing": {
-      "entries": 73,
+      "entries": 77,
       "kind": "rss",
-      "matched": 73,
-      "new": 13,
+      "matched": 77,
+      "new": 7,
       "ok": true
     },
     "google-global": {
       "entries": 100,
       "kind": "rss",
       "matched": 100,
-      "new": 17,
+      "new": 7,
       "ok": true
     },
     "google-taiwan": {
-      "entries": 42,
+      "entries": 41,
       "kind": "rss",
-      "matched": 42,
-      "new": 6,
+      "matched": 41,
+      "new": 2,
       "ok": true
     },
     "utility-dive": {
@@ -128,6 +129,6 @@
       "ok": true
     }
   },
-  "last_run": "2026-12-30T19:28:40+00:00",
+  "last_run": "2026-12-31T01:00:56+00:00",
   "schema": 1
 }
