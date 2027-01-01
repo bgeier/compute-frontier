@@ -24,7 +24,7 @@
     "2026-12-29": 673,
     "2026-12-30": 464,
     "2026-12-31": 569,
-    "2027-01-01": 122
+    "2027-01-01": 161
   },
   "feeds": {
     "canary-media": {
@@ -50,69 +50,67 @@
     },
     "gdelt-headlines": {
       "coverage": "available",
-      "documents": 83098,
-      "downloaded_bytes": 11866224,
-      "entries": 55,
+      "documents": 92152,
+      "downloaded_bytes": 13044707,
+      "entries": 32,
       "expired_retry_minutes": 0,
       "kind": "gdelt-headlines",
-      "matched": 55,
-      "new": 42,
-      "next_minute": "2027-01-01T12:29:00+00:00",
+      "matched": 32,
+      "new": 28,
+      "next_minute": "2027-01-01T20:36:00+00:00",
       "ok": true,
       "outcomes": {
-        "published": 62,
-        "unpublished": 475
+        "published": 63,
+        "unpublished": 424
       },
-      "requested": 537,
+      "requested": 487,
       "retry_minutes": []
     },
     "google-brazil": {
-      "entries": 17,
+      "entries": 16,
       "kind": "rss",
-      "matched": 17,
-      "new": 2,
+      "matched": 16,
+      "new": 0,
       "ok": true
     },
     "google-campus": {
       "entries": 100,
       "kind": "rss",
       "matched": 100,
-      "new": 1,
+      "new": 2,
       "ok": true
     },
     "google-china-filings": {
-      "entries": 40,
+      "entries": 39,
       "kind": "rss",
-      "matched": 40,
-      "new": 5,
+      "matched": 39,
+      "new": 4,
       "ok": true
     },
     "google-china-operators": {
-      "entries": 42,
+      "entries": 41,
       "kind": "rss",
-      "matched": 42,
-      "new": 6,
+      "matched": 41,
+      "new": 1,
       "ok": true
     },
     "google-china-overseas": {
       "entries": 100,
       "kind": "rss",
       "matched": 100,
-      "new": 2,
+      "new": 0,
       "ok": true
     },
     "google-financing": {
-      "entries": 66,
+      "error": "HTTP Error 429: Too Many Requests",
       "kind": "rss",
-      "matched": 66,
-      "new": 4,
-      "ok": true
+      "ok": false
     },
     "google-global": {
       "entries": 100,
       "kind": "rss",
       "matched": 100,
-      "new": 9,
+      "new": 3,
       "ok": true
     },
     "google-taiwan": {
@@ -130,6 +128,6 @@
       "ok": true
     }
   },
-  "last_run": "2027-01-01T12:44:39+00:00",
+  "last_run": "2027-01-01T20:51:21+00:00",
   "schema": 1
 }

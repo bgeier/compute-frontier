@@ -1,0 +1,102 @@
+{
+  "canary-media": {
+    "entries": 100,
+    "kind": "rss",
+    "matched": 8,
+    "new": 0,
+    "ok": true
+  },
+  "dcd": {
+    "entries": 20,
+    "kind": "rss",
+    "matched": 20,
+    "new": 0,
+    "ok": true
+  },
+  "dck": {
+    "entries": 50,
+    "kind": "rss",
+    "matched": 50,
+    "new": 0,
+    "ok": true
+  },
+  "gdelt-headlines": {
+    "coverage": "available",
+    "documents": 92152,
+    "downloaded_bytes": 13044707,
+    "entries": 32,
+    "expired_retry_minutes": 0,
+    "kind": "gdelt-headlines",
+    "matched": 32,
+    "new": 28,
+    "next_minute": "2027-01-01T20:36:00+00:00",
+    "ok": true,
+    "outcomes": {
+      "published": 63,
+      "unpublished": 424
+    },
+    "requested": 487,
+    "retry_minutes": []
+  },
+  "google-brazil": {
+    "entries": 16,
+    "kind": "rss",
+    "matched": 16,
+    "new": 0,
+    "ok": true
+  },
+  "google-campus": {
+    "entries": 100,
+    "kind": "rss",
+    "matched": 100,
+    "new": 2,
+    "ok": true
+  },
+  "google-china-filings": {
+    "entries": 39,
+    "kind": "rss",
+    "matched": 39,
+    "new": 4,
+    "ok": true
+  },
+  "google-china-operators": {
+    "entries": 41,
+    "kind": "rss",
+    "matched": 41,
+    "new": 1,
+    "ok": true
+  },
+  "google-china-overseas": {
+    "entries": 100,
+    "kind": "rss",
+    "matched": 100,
+    "new": 0,
+    "ok": true
+  },
+  "google-financing": {
+    "error": "HTTP Error 429: Too Many Requests",
+    "kind": "rss",
+    "ok": false
+  },
+  "google-global": {
+    "entries": 100,
+    "kind": "rss",
+    "matched": 100,
+    "new": 3,
+    "ok": true
+  },
+  "google-taiwan": {
+    "entries": 40,
+    "kind": "rss",
+    "matched": 40,
+    "new": 1,
+    "ok": true
+  },
+  "utility-dive": {
+    "entries": 10,
+    "kind": "rss",
+    "matched": 1,
+    "new": 0,
+    "ok": true
+  }
+}
