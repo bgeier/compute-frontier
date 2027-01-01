@@ -1,0 +1,808 @@
+[
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "f372cedbf2b86840093479c1005e02134a06a1729d76770501d1be7ecd4bcbd0",
+    "published_raw": null,
+    "publisher": "www.foxbusiness.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-31T22:31:00.000Z"
+      }
+    ],
+    "title": "FCC approves Starcloud's 88,000-satellite orbital data center",
+    "url": "https://www.foxbusiness.com/fox-news-air-space/fcc-approves-starclouds-88000-satellite-constellation-orbital-data-centers"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "3f45d31f548e825811b92555224e2b1d029e26f0b05e5bf64e3d17124f34cd07",
+    "published_raw": null,
+    "publisher": "www.aljazeera.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-31T22:31:00.000Z"
+      }
+    ],
+    "title": "FCC approves second US data centre project in space",
+    "url": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "b208a567b945c2c924a4d1f858e86c9b2371de96c60e6f441e93342a5804585d",
+    "published_raw": null,
+    "publisher": "www.tribuneledgernews.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "da",
+        "seendate": "2026-12-31T22:31:00.000Z"
+      }
+    ],
+    "title": "Georgia in 2026: a landslide election, data centers, changes for education and the environment",
+    "url": "https://www.tribuneledgernews.com/news/state/georgia-in-2026-a-landslide-election-data-centers-changes-for-education-and-the-environment/article_cd0a8de3-d2e6-5dd0-90c8-e5f6b97f86d1.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "8ea56f9f77bad1e534961e34c3d3d1ae70d4b0dfa7853d94ce6f402a8942ac3a",
+    "published_raw": null,
+    "publisher": "www.newsweek.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-31T22:46:00.000Z"
+      }
+    ],
+    "title": "Data Center Space Race: Nvidia-Backed Starcloud Challenges Musk's SpaceX",
+    "url": "https://www.newsweek.com/data-center-space-race-nvidia-backed-starcloud-challenges-musk-spacex-12905748"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "3315b7493f2a9d4531d547d4339aaf80a29b708f5f97ccbf8d30a042d65972c8",
+    "published_raw": null,
+    "publisher": "www.capitalgazette.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-31T22:46:00.000Z"
+      }
+    ],
+    "title": "Maryland data centers face wave of proposed restrictions",
+    "url": "https://www.capitalgazette.com/2026/12/31/maryland-data-centers-moratorium-legislation-2027/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "f62acae6b1b8013594244da8e93ce513a974a124b1e84f43e195d6397734c90e",
+    "published_raw": null,
+    "publisher": "www.winchesterstar.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-31T22:46:00.000Z"
+      }
+    ],
+    "title": "Data centers dominated Frederick County in 2026",
+    "url": "https://www.winchesterstar.com/winchester_star/data-centers-dominated-frederick-county-in-2026/article_88d4cb9d-71bb-5843-8604-7055d16f8b55.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "7e304562387f41573bea64e401f32c631713528dba484a28be91c6d87f64ee7b",
+    "published_raw": null,
+    "publisher": "www.ideastream.org",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-31T22:47:00.000Z"
+      }
+    ],
+    "title": "DeWine issues more vetoes but signs huge data center bill, though 'it's a work in progress'",
+    "url": "https://www.ideastream.org/2026-12-31/dewine-signs-huge-data-center-bill-but-calls-it-a-work-in-progress-issues-three-other-vetoes"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "942d169ec48172cfaaab6f45eb3fdec454fc536f32bb6caba274b3c6a891e558",
+    "published_raw": null,
+    "publisher": "www.techradar.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-31T23:01:00.000Z"
+      }
+    ],
+    "title": "China's massive 34-gigawatt AI data center boom in Inner Mongolia is already hitting a wall — with only 2.3 gigawatts actually running while substations max out",
+    "url": "https://www.techradar.com/pro/chinas-largest-ever-ai-data-center-is-already-suffering-from-bottlenecks-despite-300-gigawatts-of-power-capacity"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "92741ee62794354a46455eec9ea0ce2981c74cc4c7c9f000e39af467b8dab474",
+    "published_raw": null,
+    "publisher": "thehayride.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-31T23:17:00.000Z"
+      }
+    ],
+    "title": "It's Time To Be Smarter And Less Emotional About Data Centers",
+    "url": "https://thehayride.com/its-time-to-be-smarter-and-less-emotional-about-data-centers/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "cb655841b3bdb5913f6a2004f0edc2aa3fd154c37c58da821ca0bb20819f9576",
+    "published_raw": null,
+    "publisher": "www.kmaland.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-31T23:31:00.000Z"
+      }
+    ],
+    "title": "About three dozen Iowa counties have or have had data center moratoriums",
+    "url": "https://www.kmaland.com/news/about-three-dozen-iowa-counties-have-or-have-had-data-center-moratoriums/article_cbfe842d-ff53-4a71-8027-6a267e4f01a4.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "6db05df74ec512507a33d784d221e90853f18f926aaaee6b4e3b5f4fea7a05ad",
+    "published_raw": null,
+    "publisher": "www.wvxu.org",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2026-12-31T23:31:00.000Z"
+      }
+    ],
+    "title": "DeWine issues more vetoes but signs huge data center bill, though 'it's a work in progress'",
+    "url": "https://www.wvxu.org/ohio-news/2026-12-31/dewine-signs-huge-data-center-bill-but-calls-it-a-work-in-progress-issues-three-other-vetoes"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "65dfdf0a13e3774ee5c6ab3a99adb5a99796dafc705165f4f661d3fa730c1206",
+    "published_raw": null,
+    "publisher": "lopezdoriga.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "es",
+        "seendate": "2026-12-31T23:32:00.000Z"
+      }
+    ],
+    "title": "EE.UU. da luz verde a su segunda constelación de centros de datos en el espacio, tras SpaceX",
+    "url": "https://lopezdoriga.com/internacional/ee-uu-da-luz-verde-a-su-segunda-constelacion-de-centros-de-datos-en-el-espacio-tras-spacex/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "7706a507d5a2e575917540aca5d781866e8fd68ab998c779740be000d1afd397",
+    "published_raw": null,
+    "publisher": "www.oslobodjenje.ba",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "bs",
+        "seendate": "2026-12-31T23:46:00.000Z"
+      }
+    ],
+    "title": "Amerikanci sele data centre u svemir, odobreno još 88.000 satelita",
+    "url": "https://www.oslobodjenje.ba/biznis/ai-crypto/amerikanci-sele-data-centre-u-svemir-odobreno-jos-88-000-satelita/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "05c45fb582d12e208e971f8297cf7280f0132f22fb9d2f4563f0391952e73189",
+    "published_raw": null,
+    "publisher": "www.whio.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2027-01-01T00:16:00.000Z"
+      }
+    ],
+    "title": "Governor DeWine Signs New Driving Laws and Data Center Tax Breaks",
+    "url": "https://www.whio.com/news/local/weve-been-busy-governor-dewine-signs-vetoes-final-bills-office/AYKHNKLMFVCYTGO6ALUN3YRBSQ/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "e8f82af8b0a13fdcec34d332227c2371ef28baa85001e821e2ade06e410d013a",
+    "published_raw": null,
+    "publisher": "www.wosu.org",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2027-01-01T00:16:00.000Z"
+      }
+    ],
+    "title": "DeWine issues more vetoes but signs huge data center bill, though 'it's a work in progress'",
+    "url": "https://www.wosu.org/2026-12-31/dewine-signs-huge-data-center-bill-but-calls-it-a-work-in-progress-issues-three-other-vetoes"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "64b48bf67ec7526b465a581e53f3d7e64b6fc7a7428d4e70d1170a200365a443",
+    "published_raw": null,
+    "publisher": "gazette.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2027-01-01T00:31:00.000Z"
+      }
+    ],
+    "title": "Data breach hits platform for Colorado Springs data center survey",
+    "url": "https://gazette.com/2026/12/31/data-breach-hits-platform-running-colorado-springs-data-center-survey/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "fd4e38e238626e197f69f2f4b8ad179a38e815602faba578e6bb0f6d14672756",
+    "published_raw": null,
+    "publisher": "www.wsls.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2027-01-01T00:31:00.000Z"
+      }
+    ],
+    "title": "Google's Botetourt County data center: A 2026 recap of the project and debate",
+    "url": "https://www.wsls.com/news/local/2026/12/31/2026-year-in-data-centers/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "5e97baceb4faa2817a615e51b0fa360e2219b975c153698ac86ccf8533ef4426",
+    "published_raw": null,
+    "publisher": "www.wndu.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2027-01-01T01:01:00.000Z"
+      }
+    ],
+    "title": "Dowagiac data center update: NVIDIA, sound barriers and resident response",
+    "url": "https://www.wndu.com/2026/12/31/dowagiac-data-center-update-nvidia-sound-barriers-resident-response/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "f95af978a2ad1a520adcc28aa1c219635aba467f8835168969969167d27af372",
+    "published_raw": null,
+    "publisher": "abc6onyourside.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2027-01-01T01:16:00.000Z"
+      }
+    ],
+    "title": "DeWine signs data center regulations, vetoes rental housing bill as deadline approaches",
+    "url": "https://abc6onyourside.com/news/local/dewine-signs-data-center-regulations-vetoes-rental-housing-bill-as-deadline-approaches"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "0053dbe6754729b46d0dd168578a86131ae2d7bd3543e6f048d6173e0efa3ef4",
+    "published_raw": null,
+    "publisher": "northplattebulletin.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2027-01-01T01:16:00.000Z"
+      }
+    ],
+    "title": "Data centers: No request yet for public power - North Platte Bulletin",
+    "url": "https://northplattebulletin.com/data-centers-no-request-yet-for-public-power/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "5d3c278f81616f8a68b74b7f4385fcd7409d1e9d092b9f2be3a6c5ce01aa4578",
+    "published_raw": null,
+    "publisher": "www.thebatavian.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2027-01-01T01:31:00.000Z"
+      }
+    ],
+    "title": "Town of Alabama awaits GCEDC review of data centers project",
+    "url": "https://www.thebatavian.com/brianquinn/town-of-alabama-awaits-gcedc-review-of-data-centers-project/650505"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "8ee9b5ee43e55cf464c24c5bd64c00829bb589f9f5a8d82f639b291dbe7a40b9",
+    "published_raw": null,
+    "publisher": "chinookobserver.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2027-01-01T02:16:00.000Z"
+      }
+    ],
+    "title": "Data centers and Measure 114 dominate Grant County town hall",
+    "url": "https://chinookobserver.com/2026/12/22/data-centers-and-measure-114-dominate-grant-county-town-hall/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "c7b7b27a2998074379a4bdf3c1ee2b2ee54ffd49350168301331ea9f3d2893e3",
+    "published_raw": null,
+    "publisher": "www.wyomingnews.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2027-01-01T02:16:00.000Z"
+      }
+    ],
+    "title": "Gordon releases data center recommendations",
+    "url": "http://www.wyomingnews.com/news/local_news/gordon-releases-data-center-recommendations/article_37464869-7e66-4578-845e-547095b1705a.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "289997afd0e491f4f20bb872e2562f1d29a90c2541b3d520d25e3052de3487c1",
+    "published_raw": null,
+    "publisher": "www.hometownstations.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2027-01-01T02:46:00.000Z"
+      }
+    ],
+    "title": "DeWine signs law regulating Ohio data centers",
+    "url": "https://www.hometownstations.com/2026/12/31/dewine-signs-law-regulating-ohio-data-centers/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "bb42023799535ebdc4f800971e5ee022bc3cc1a12a109cb23dbac8f083a796cf",
+    "published_raw": null,
+    "publisher": "abc3340.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2027-01-01T03:02:00.000Z"
+      }
+    ],
+    "title": "Helena approves six-month data center moratorium, questions remain over previous research",
+    "url": "https://abc3340.com/news/local/helena-approves-six-month-data-center-moratorium-questions-remain-over-previous-research"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "d773d0728671e2238fbdf76e7691b6b7b0cc51c1894817f0ca7d4c7465c279e9",
+    "published_raw": null,
+    "publisher": "www.wyomingnewsnow.tv",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2027-01-01T03:02:00.000Z"
+      }
+    ],
+    "title": "Gordon releases data center recommendations",
+    "url": "https://www.wyomingnewsnow.tv/news/state/gordon-releases-data-center-recommendations/article_4da77ad5-fb7f-580c-84c8-4e64ca05a8e8.html"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "5b7745d4ebbff9080c6489b550fca9906a415648a9587f641a490c1d91d2aec4",
+    "published_raw": "Fri, 01 Jan 2027 00:10:08 GMT",
+    "publisher": "WSLS",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Google’s Botetourt County data center: A 2026 recap of the project and debate - WSLS",
+    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE96VFA3UjJtUWhOdUp1RG5kRHNnMkV6VEF2UlQwcUg5ZmJrV3pCc2x2SUcxT2ctWmdMWFNyU3JCS3F6bEY2RFd0V25vaGYwWFJwNl9saElfX1RVVlZITWhhUHQwOXBRZUVBQ1I3U2F5clJOTno2M0ttWQ"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "45202a3425f983b81ad8b61cbeddf256c8a940e280c3cc7f45e32f0224a52653",
+    "published_raw": "Fri, 25 Dec 2026 03:59:00 GMT",
+    "publisher": "The Japan Times",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      },
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Masayoshi Son’s $500 billion data center bet tested by unit IPO pause - The Japan Times",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQVRuejB3bzVIZnVjX0kwdzJoTFlERDJ0czk3ZXFGanMyYWpPaG1mOGVCbl8wd1NNcm13NmJWazdrNVRFRXl6akxqa0F4Q0Y1bTlCTzF0bTVyUGg5NXlHcnlnb3daOWNDSGpYNlVXek9tNHJZcllWMEJvUXpKSjR4OU9jN1NwaTBYMUR3bWVmMDc"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "d9590d4e28f734736df65b60685a35523f6e306c590b4ea2fe04e2e09c272c4f",
+    "published_raw": "Sun, 27 Dec 2026 11:22:00 GMT",
+    "publisher": "Yahoo Finance",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Anthropic data center construction stalls for funding days after steel beams collapse - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMzVvZjZUc3cxenFGQ05xZHR0bU90ZnhNVDJBMnNCdGdLQkpXc1pIV1FUVFZ5NnE1d0VIQ1I4em9xc0UwR3hGX1V3N09QM29jMWY1bzVDZkdLeFduZy1YUWxqRTdYSWlhektVM3RLNWlFZEtRM1pwSFVjT0Y5ZFdHbTJuQjMxRFZ4YlNsUHRQa0ctSnpTYUdDOEZjRG0zUHJMeWVpT3dmbkw"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "bc728c38cd2e3efc72bbc904ce574b6dd1979e3541987f607b05955db3ce7e82",
+    "published_raw": "Thu, 31 Dec 2026 23:02:31 GMT",
+    "publisher": "Centralia Sentinel",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "MV to hold first reading of data center zoning ordinance - Centralia Sentinel",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOc0tWRmMtU2dvVHpNTXRyaFBVOEE5RWFpSktvSjFmamtxRVlKNklkNElDSU9UaXpmcVBfdktDSUVRLVZ4VXVyQkE4RkM2a2lXZ1pBZkt1bm03Tk9yQXVZd3lJUjBLLVZnZ2ZJanpDYVFBMFRKVmpRMUJrWlJhazlrTkdWeGR2eU11TmhnT0padmRBdnN2UDItLW1pN1ZsQnV3dnlUbg"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "f77a1c6bcccbf540989122693072f752b957ee30777d2689402cbea1602492e3",
+    "published_raw": "Wed, 30 Dec 2026 20:30:00 GMT",
+    "publisher": "Yahoo Finance",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Black Mountain Power targets San Antonio’s South Side with $384M data center - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUEVKUEpaYWRmelhIeDM3QVBNT184X0dpVzJKVjhYa3haWHVHSFVUd0ZlS2ppOEI4N2p5bWgxNjQ4VHF2emJnQjlzV0RwLWtsUnVTcE1kN2V0ZnJsbDJJQThKMDhNOG9PeGtadkVIUzFxT1JUaFlFdnd2T19VZVBSWjNrSzM4VWswWktSWnpHQVpSMUxjQzFjbG9B"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "31f235a2967e760418235b9b7a2baebc5bf8d8cce5fae4716cfa5f0e68f6f8c5",
+    "published_raw": "Thu, 31 Dec 2026 22:54:50 GMT",
+    "publisher": "CBC",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Windsor city council to consider seeking federal money for AI infrastructure - CBC",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ2Z0OE9YT1BOZE5SUl9udXJhU3VaR0o2MmROM2dJemRQUGlCUld3ZmFUckVITE8xUERCN2VVTHZERFk4dnBpMEQ0MzhJd0R5NDVxTW1ZbHhsQnR3dnphWmJJWGFCZnZGNmExeHFqMjRaYXcyX3g3cGFvemJ5a0ZNZVE3R19vZw"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "af9a83f96416cdd36cb40d4604903bbc7c7fce411def8dbafe86625584d1c5f1",
+    "published_raw": "Wed, 30 Dec 2026 14:53:25 GMT",
+    "publisher": "BBC",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Concerns over data centre's electricity and water use - BBC",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pUjFqNEpFSWhka0I4MEZWTDFnWXMwLTRhMkhiOW5hRHRVLVhxRmhKYk5pckttMkh0QmVnc0dmRU5YOG9SbGE1WVIzYUc1TkNKTndOaXpuVlZ4Rm8"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "cb014d1f7bc10ee33da5753f4ae1128c231c3f8dcba0ac85690c333f3940adf9",
+    "published_raw": "Thu, 31 Dec 2026 10:06:59 GMT",
+    "publisher": "Power Technology",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Tata Power builds India data centre pipeline ahead of 2027 - Power Technology",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOHl1MEZXY0JrbXlJY0lsWmx5UElVX0Y2R1c0c2poS2FlRHZlMEU1aFVYZXp1bFlzTk00LUF6aTJVU2NkWDh0b2prWjRfeGdGSWlWU3RYbmZKX3BmcVk5dUJjU1hac2lOOFVUOHF3NXZtQ0s1dkZkT1NNVGpxeTVaUFVn"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "1dd7d2bd65c77d136df46ed2f0acbd40e10b91d0b4526c0f4c0e8d783d0cf19a",
+    "published_raw": "Thu, 31 Dec 2026 17:32:23 GMT",
+    "publisher": "Data Centre Solutions",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Wilton International secures planning approval - Data Centre Solutions",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSDN1bFktR2dFQ29nSVZyaGJlYkdMckNjTS1xbjZQd2xvSDdDVVhWTl91QjQ2bzZDUzQ5Ui1CRFBnVFk3UkxOS2p3ZzZBTG5oMjAzamc1U3JmY05taHpHV2hLZzRCUWVRaWVNb1ZQNE13ZEJxRTVSQjE0QzBSOFVGRDJnLWJaQVdRVk9FMXQxWQ"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "37608e2c2fe4fbb1699f150709749f01384a55a65c5937de2a1efbadbf861e62",
+    "published_raw": "Thu, 31 Dec 2026 11:57:40 GMT",
+    "publisher": "Telecompaper",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Huawei launches data centre innovation lab - Telecompaper",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUXBUb3FDc1dVYWhjNUhpUFlsTll2Q3RicndmdGhkM05sZzFQR3h6akhVQUotVVNfQzdEZlIyWDE4Q0lQZThmUnh5Tl90UVNhQnExd2FKZWxmWFVCcGUyb3dRTEw4VjZZc3pJMy1kS1VYajlTRkZaN0xpZXBJQXBsUl9ZRkVhTjd6ZnlHbHV3"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "d18bcfaeadf9c963fc442f3c4b3a6d2fa7e2179f6726325df60a48fa2d188aad",
+    "published_raw": "Fri, 01 Jan 2027 00:59:33 GMT",
+    "publisher": "Machine Maker",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Tata Power Builds 3.8 GW Data Centre Opportunity Pipeline Ahead of 2027 - Machine Maker",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcUxNMld6T3FWbkJ6RWpIdVFwZWw3YVEycm9YVi1RNDdYR1Fhc2xVd05uZ09lY2FYRnNNRWpOSmlmOVF6RG9MWUthU3NiamdGYWFfVzJHeG9QWGFkX0E2a2N4WWwxeVd0M0lOREVUWXNaNnBEV3FhelltSDV2SHlQSFBnSUNGOG9iYnhscERpSkctcy1uRW1sUVQ5VHBRZEswdEJaOUJVblc"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "57775343f95e25dd0ca44fb1446a1257c8b1d3d03d72fcf7b13c8e33b53711d5",
+    "published_raw": "Fri, 01 Jan 2027 01:00:00 GMT",
+    "publisher": "AFR",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Data centre boom revives hope for Australia’s dormant geothermal sector - AFR",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNWZyNWdwblRKTFZNTGt5N0JELTJhNzdYMUpjNFlYTnI5ZEZVWU1IV2hrQllfMDdkdldQS3U2NmFQNmU2aTVMLVhNWmFWcHc5OG1mTXZDbjk2QmRZdnRQcGNxb2FlZmx4MEpOY2RxY0Jma2VqcEFjTEFNZGpRdkdmaHRjOHpBUTEwSVROdEdJTS1YN21ESjBIbnFYTWFsd0ZvODNBeGhzNEtNaXg5VzZtRWxBZlBrSlYxY2p5TkFSbktUdw"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "4baa99cf58817c15e8a7d6d2405172345378cbdfade6a49a049697198485b28b",
+    "published_raw": "Wed, 30 Dec 2026 12:45:10 GMT",
+    "publisher": "The Week",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Existing Data Centre Policy Well-Crafted to Spur Investment and Protect Residential Communities Empower India Report Calls for Evidence-Led Framework for Sustainable Growth - The Week",
+    "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQTzBYdzE5NTF2T0paRmpZSml5VkFtTk1QN2l1Q1R2QVpCOEpneUJDMHFUMXN5WlVWWEpIVFRWcEJ3LU5lUUxGRXNvWGFuN2toQVJPY2lrQ2NOT2xndzJxUnVDNURfTTNXSHJfYXVscWl0VmFhTlFSa0RQMURJb0JvWm1rMTI3eGtuM3pIdFZGci1BNWw0N0lmUVNwZkNpb1dkOGkxTHV1b2I5a3R6NC1qSS13NnU0Y05SNlVkWmlBclN6SjQtOUJOSVZKU1VIWm9rMXZTZWZad0lvRklwcmtxTWx3cV9BR0hUSUxtV3g5azlzWTJ6YndTWkotRmFERHl5SUdBRFRRUEFudlVYazlzV3BLbzFVdXlXUUlCS0dJeFpjTHJJa0lUek1qaFVpUDRpNDRXZmwtQ2FvUW4xdTVaVHBsVGdMNmVvd3gwYXo1cXVfaUnSAdgCQVVfeXFMTy16cEswbnBqaU15ZEhKQm9oUzlKU01MUkx0TXVpWnhna2J0bWVGcmREOXlHLWNQOEpPdUVLM2NNYzIyMnQwOWk1S2MtZE01NUViUFp2THVPUm5EaWphaGR2dWJxdzE2YndRQWVvRXU0RHR2aG5YSnBKUXh2d2RfSjlBRDV3UXdRUHEzUHJUS0ZLT3EyclhlbDJzdzV6NWdscFhkM01fU2Z3VHZhY1NueGphM1dJR0xuVG8xT1JKd093VmhlRmlENV94S1pFaXF4cVM4bGMyZFdPcDZOMmZfNlI2VGlIcm9XbnFyZUZ4bTZlUXpyaWVzVEZfdndwVVk3TzZjcGhyVFhDX0R6OEhiUHJwMnBpWkFndGZtWDRYamVjYjhBaW1LRkRjbHQwdDRqS0FqX013VDF1Y3J2S1RuX09LdnNjMTRReEh1bjVocDhmV2R3YzBpRGI"
+  },
+  {
+    "feed": "google-china-filings",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "453195245619c2e0f7e0439568cf8dd519fdb9af9b77dcfd96268e5edfd40f92",
+    "published_raw": "Thu, 31 Dec 2026 10:58:00 GMT",
+    "publisher": "证券时报",
+    "sources": [
+      {
+        "id": "google-china-filings",
+        "kind": "rss"
+      }
+    ],
+    "title": "终止10亿元算力中心项目！300911，突然公告 - 证券时报",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9vSF8tc05weGRFczFrYjVIWUlCenhvbjE2V2tXMFFIdjlJLUU4VWQtdzJmLUk2Y2xhbV9zUE8tNHVzaEdmWHh4ZjlzQnFVQXkxOU5EbTVYNA"
+  },
+  {
+    "feed": "google-china-filings",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "54b757c97ffcdc9f6b620c5f87755dd6a91927676e16dded47a69af07f3bb524",
+    "published_raw": "Thu, 31 Dec 2026 12:00:00 GMT",
+    "publisher": "东方财富",
+    "sources": [
+      {
+        "id": "google-china-filings",
+        "kind": "rss"
+      }
+    ],
+    "title": "杭钢股份：拟约19.26亿元投建浙江云计算数据中心（南区）项目 - 东方财富",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5NUjZ1MkVxeHEwcFFHdS1IbTV6cnpDd1FjUzlNS2Nudl9LRjB6U3pjeTZ3SXZoQmprRWVkeUloZ090UmRfYVpSbjd0eVRRaUVRYXhnTlUyekFRSUo0ZTdYcA"
+  },
+  {
+    "feed": "google-china-filings",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "0ca36e56d8a73ee386270a4b9e72458118d1f43e1f77f4b2d3f3c4b133ac573b",
+    "published_raw": "Thu, 31 Dec 2026 11:03:52 GMT",
+    "publisher": "凤凰网",
+    "sources": [
+      {
+        "id": "google-china-filings",
+        "kind": "rss"
+      }
+    ],
+    "title": "亿田智能(300911.SZ)子公司终止10亿元算力中心项目建设合同 - 凤凰网",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9JMVU4Qmw3Z1h2MVNRU0IyMm52dUp6YWFWMkJkSWlCOFJhYXBNRGZIVUtyQW1oWU4tbnF4SUxCbkYyNmgtdEUzR2lxTmI"
+  },
+  {
+    "feed": "google-china-operators",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "295b0d987dec9e82719c3dfc6c00f6054023926df961d1f5d08a2a476dfc3f69",
+    "published_raw": "Thu, 31 Dec 2026 01:45:02 GMT",
+    "publisher": "Jiemian.com",
+    "sources": [
+      {
+        "id": "google-china-operators",
+        "kind": "rss"
+      }
+    ],
+    "title": "AI早报 | 马斯克等五家美国科技企业CEO将出席国会听证会；美国联邦调查局调查谷歌Gemini模型代码失窃事件 - Jiemian.com",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DV1AzX3hGVkZQRDZTZ2xDb0lmcGNicGZLUW1RMkdVSl8tQjhmYnNaRjgxQUhTNUNGLVVFMC1uNlZOWkVNVHZ0Z1ROUjNYMXJQSE9sd1Jn"
+  },
+  {
+    "feed": "google-china-operators",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "dfee7ad7256d269005c24ada86f930b254009d9d2b7e7384133db2c12fd99ae6",
+    "published_raw": "Thu, 31 Dec 2026 07:19:19 GMT",
+    "publisher": "www.caiwennews.com",
+    "sources": [
+      {
+        "id": "google-china-operators",
+        "kind": "rss"
+      }
+    ],
+    "title": "上海计划打造十万卡级超大规模智算集群！创业板算力ETF天弘（158061）申购达2800万份 - www.caiwennews.com",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE40V0xuTWJHVjdRbGotUXVBUl8xN3VSUFNNWnh0ZjFNZ29JeGFiemkzYXQ4SVdNbV9RWHFPSXFxX1h4bElKcmhLeXBIbGtvREJoYWxvM0ZzRElqQkhR"
+  },
+  {
+    "feed": "google-china-operators",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "bc75e1aa18558de6138a3c3194e47a249587c81375a71adbe26bb25d1c54319c",
+    "published_raw": "Thu, 31 Dec 2026 10:45:00 GMT",
+    "publisher": "CryptoRank",
+    "sources": [
+      {
+        "id": "google-china-operators",
+        "kind": "rss"
+      }
+    ],
+    "title": "AI 算力服务商 Nscale 或需申请许可继续向字节跳动供算力 - CryptoRank",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBkc2h4UU91aDUxYWg3N1hKV19zWTd6WXV5X2s2S2lOaHl1Z25xN1gwT2ljVm5EUVZpNV9pWFJVR2g3MlJmc0Z6R3FkYk4xN0dma3lZbXNVRWw"
+  },
+  {
+    "feed": "google-taiwan",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "0e36d2380a0ab89d0f42c87c3798cbdf9804b55d305c24c2a33409ee80c6fb04",
+    "published_raw": "Fri, 01 Jan 2027 03:00:02 GMT",
+    "publisher": "鉅亨網",
+    "sources": [
+      {
+        "id": "google-taiwan",
+        "kind": "rss"
+      }
+    ],
+    "title": "美晶片出口管制法案生效在即 中國半導體產業界如何因應？ - 鉅亨網",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mNnNoQUk4TGRKSUdMSzhfMHRIMVdZX2xNZlpmejVSb2VfdENfaTRVdnppU0xnUkRNd1hQLVRlUlJsOVczNTh0azM5dmwwSlU"
+  },
+  {
+    "feed": "google-taiwan",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "3d44d5014c253b0fa315000572de4198db2411bccede91bd2ea0cb1470014a63",
+    "published_raw": "Fri, 25 Dec 2026 14:52:14 GMT",
+    "publisher": "三立新聞",
+    "sources": [
+      {
+        "id": "google-taiwan",
+        "kind": "rss"
+      }
+    ],
+    "title": "美祭出「史上最嚴」AI晶片禁令！《BBC》：封鎖中國面臨3大難題 - 三立新聞",
+    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5lWVpSOHZ4WlZQWjM2UDR1dlp6Ujk5ZFVHZ2xrbVhtbE85Vm9scEZjMTE0WmQtdWM0bmo1QzJSQ3VVa1IteEVyQ2Vrdw"
+  },
+  {
+    "feed": "google-taiwan",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "bf29e8f49bb0a454d19c5cd5c53d9e12f197be66f70be19b630617e442247eb0",
+    "published_raw": "Thu, 31 Dec 2026 00:45:35 GMT",
+    "publisher": "鉅亨網",
+    "sources": [
+      {
+        "id": "google-taiwan",
+        "kind": "rss"
+      }
+    ],
+    "title": "黑市賣輝達B200賺4億美元！中國時代之門轉做AI軟體與資料中心 背後牽出浪潮、阿里與字節跳動 - 鉅亨網",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBWWXFrMkdHYnlrY1Q0VlI2OWZPck9ESDNlbmV0OVNDR09xaDZEbHBvcEVHbDh3UGU1eTdKeHBDS3ozOF96cUp3R3pqTW5kUXdyOXpV"
+  },
+  {
+    "feed": "google-taiwan",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "1093c1d3a2d433702a13310478d86d1c2717704d575ab1ecfecd7071fea375a2",
+    "published_raw": "Tue, 29 Dec 2026 04:50:06 GMT",
+    "publisher": "鉅亨網",
+    "sources": [
+      {
+        "id": "google-taiwan",
+        "kind": "rss"
+      }
+    ],
+    "title": "劍指十兆參數大模型 ！摩爾線程發布旗艦GPU S6000 創辦人：中美AI算力7:1 差距須靠晶片補 - 鉅亨網",
+    "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5mMm1UT0dNdHY3VmUzMEdYN3dkbXNBY0k5MXl1TWVCLUwxeDFadlQ5bENHc05rMlZPNjlnanhUVkRMUWNiOTEtMVppQmZ5c0k"
+  },
+  {
+    "feed": "google-brazil",
+    "first_seen": "2027-01-01T03:47:28+00:00",
+    "id": "a9b1ccfc659b8c181e5ec342973cec53b8b21bd124f85e8adff588fac3cbf200",
+    "published_raw": "Fri, 01 Jan 2027 01:19:34 GMT",
+    "publisher": "O Otimista",
+    "sources": [
+      {
+        "id": "google-brazil",
+        "kind": "rss"
+      }
+    ],
+    "title": "Perspectiva Economia: Do data center ao clone - O Otimista",
+    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdk9DLWhuMzBNZ0ZlWVF2NF9weDNMVHVJUnZCRjZCbmZYLUF6Njd1bjAtU0tKX1Q5Tmxfd3BySHExa1VldGVxc1p4QWZ6MGxJeU53Nm95VkNaM1c0MHZLOGVWQU9WUFo5U3c0RWt5dVhIOHFieDBlNERYZkdTdUhoRERuVnNpU2ltaHN4NFNzemJENUphbDkyUmVicnJNdU1xa2xaTjJEVWU3aG4zWlZB"
+  }
+]
