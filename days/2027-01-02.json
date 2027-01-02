@@ -1,0 +1,538 @@
+[
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2027-01-02T01:58:07+00:00",
+    "id": "c4539e85f1e9dcde98efa199a7e5c14feb57dff561ba4305d77e541f9170d34c",
+    "published_raw": null,
+    "publisher": "www.hazard-herald.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2027-01-01T20:46:00.000Z"
+      }
+    ],
+    "title": "Kentucky lawmakers plan to tackle data center regulation next year",
+    "url": "https://www.hazard-herald.com/news/kentucky-lawmakers-plan-to-tackle-data-center-regulation-next-year/article_b3723e75-3d8a-4e04-ba35-1495926d5a4f.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2027-01-02T01:58:07+00:00",
+    "id": "eb88c2b1907bcc491f368e8f01de651bf4442e127d8f05bec26b62d042079e17",
+    "published_raw": null,
+    "publisher": "www.newindianexpress.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2027-01-01T21:01:00.000Z"
+      }
+    ],
+    "title": "Data centres' resource thirst: 22.12 billion litre of water, 12.18 billion units electricity",
+    "url": "https://www.newindianexpress.com/lifestyle/environment/2027/Jan/01/data-centres-resource-thirst-2212-billion-litre-of-water-1218-billion-units-electricity"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2027-01-02T01:58:07+00:00",
+    "id": "b7f9408dbfcb7808c6e898c28597518df0058d5b9cb81dd43bbf360a0c7e4bb6",
+    "published_raw": null,
+    "publisher": "www.gdnonline.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2027-01-01T21:01:00.000Z"
+      }
+    ],
+    "title": "UAE Business: Interview: Vertiv takes an integrated approach to data centre",
+    "url": "https://www.gdnonline.com:443/Details/1417409/Interview-Vertiv-takes-an-integrated-approach-to-data-centre"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2027-01-02T01:58:07+00:00",
+    "id": "e38ca36ff40f3f29d0631c6a6a974eb8d607ad13da799a1ef79cfa7686a88e3f",
+    "published_raw": null,
+    "publisher": "www.gdnonline.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2027-01-01T21:16:00.000Z"
+      }
+    ],
+    "title": "UAE Business: Interview: Vertiv takes an integrated approach to data centre",
+    "url": "https://www.gdnonline.com:443/Details/1417409"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2027-01-02T01:58:07+00:00",
+    "id": "b450cfa9df1462d9bacbac5091a53f89fa3946c1ed05716351659a30c19acc2e",
+    "published_raw": null,
+    "publisher": "dailygalaxy.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2027-01-01T21:46:00.000Z"
+      }
+    ],
+    "title": "FCC Greenlights 88,000 Satellites For Starcloud's Ambitious Orbital Data Center Network",
+    "url": "https://dailygalaxy.com/2027/01/fcc-greenlights-88000-satellites-starcloud/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2027-01-02T01:58:07+00:00",
+    "id": "3a5ab8c922bf1ae60e5de7f8923e21d70f52cb4da8312bdb75322356de4bd873",
+    "published_raw": null,
+    "publisher": "www.santafenewmexican.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2027-01-01T22:16:00.000Z"
+      }
+    ],
+    "title": "Live blog: Haaland signs data center moratorium in Roundhouse ceremony after inauguration",
+    "url": "https://www.santafenewmexican.com/news/local_news/live-blog-haaland-signs-data-center-moratorium-in-roundhouse-ceremony-after-inauguration/article_2f7e1f7b-6af3-4701-8773-692029883fb3.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2027-01-02T01:58:07+00:00",
+    "id": "b8266a38d301bc25e8de03f5a7ab0130ec92e2309d5212bec284d971672d986d",
+    "published_raw": null,
+    "publisher": "thebrunswicknews.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "da",
+        "seendate": "2027-01-01T23:02:00.000Z"
+      }
+    ],
+    "title": "Georgia in 2026: A landslide election, data centers, changes for education and the environment",
+    "url": "https://thebrunswicknews.com/news/state_news/georgia-in-2026-a-landslide-election-data-centers-changes-for-education-and-the-environment/article_ab1b81ef-81fd-4e8f-b21f-07074874f296.html"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2027-01-02T01:58:07+00:00",
+    "id": "a3db85cd9ef8c29193244d1e3d06b010e7f32fa2cbf6aefa16820241f9b598dd",
+    "published_raw": null,
+    "publisher": "newpol.org",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2027-01-01T23:46:00.000Z"
+      }
+    ],
+    "title": "AI Data Centers & the Environment - New Politics",
+    "url": "https://newpol.org/ai-data-centers-the-environment/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2027-01-02T01:58:07+00:00",
+    "id": "a2201733ed65fa1768c923c05b9fa0c34bb1dddf8c27f6b10b9f9f607f0c896c",
+    "published_raw": null,
+    "publisher": "northcountrynow.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2027-01-01T23:46:00.000Z"
+      }
+    ],
+    "title": "Data centers, controversies and major changes: the top stories of 2026",
+    "url": "http://northcountrynow.com/stories/data-centers-controversies-and-major-changes-the-top-stories-of-2026,407206"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2027-01-02T01:58:07+00:00",
+    "id": "1b2bf9dccbe1a3c607b1b25583b04f0dff701d58156747926f218d5a1e0d0712",
+    "published_raw": null,
+    "publisher": "newsinamerica.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "es",
+        "seendate": "2027-01-01T23:46:00.000Z"
+      }
+    ],
+    "title": "Vertiv presenta sistema de Energía de Media Tensión para ayudar a los Centros de Datos de IA a conectarse a la red más rápido y liberar espacio interior para computación • PDCC",
+    "url": "https://newsinamerica.com/pdcc/gente/tecnologia/2027/vertiv-presenta-sistema-de-energia-de-media-tension-para-ayudar-a-los-centros-de-datos-de-ia-a-conectarse-a-la-red-mas-rapido-y-liberar-espacio-interior-para-computacion/"
+  },
+  {
+    "feed": "gdelt-headlines",
+    "first_seen": "2027-01-02T01:58:07+00:00",
+    "id": "d32ca95920f1e34ba77fb06698d71e244f306c1e74a8082d40c405e1c1d2f8bf",
+    "published_raw": null,
+    "publisher": "www.zerohedge.com",
+    "sources": [
+      {
+        "id": "gdelt-headlines",
+        "kind": "gdelt-headlines",
+        "language": "en",
+        "seendate": "2027-01-02T00:31:00.000Z"
+      }
+    ],
+    "title": "US Army Wants To Break Ground On First Base Data Center In 2027",
+    "url": "https://www.zerohedge.com/technology/us-army-wants-break-ground-first-base-data-center-2027"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2027-01-02T01:58:07+00:00",
+    "id": "14ee93f2722c6539e5850ffc5fa68ae5e008dd8d7b35429df8b1863bbee9e945",
+    "published_raw": "Sat, 26 Dec 2026 02:02:00 GMT",
+    "publisher": "Yahoo Finance",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Sprawling $628 million data center project coming to Houston area - Yahoo Finance",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUWFjanU4YXhMRktXdko4V2ptT1RpTWo4M0JSOWtxVkQ4aGFvd3FCY1g3NXFzMFJOaklWdXAySjdEMzRVQWdFSkxkMkszRUJNNTgtcUVWbGxLV1hsR2xUUm8xS3Y1SnhOUW1zdjdvcU1naHd0LVF4S2FONW9NbVR1cHdDR0FYN1NoV0Z5VklBOEZGWENwcWxSUHBR"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2027-01-02T01:58:07+00:00",
+    "id": "49e70bb12217189c4c9850a7824c563e0a1b9f578311ecd82a07f3d722e26241",
+    "published_raw": "Thu, 31 Dec 2026 11:02:07 GMT",
+    "publisher": "Iowa Public Radio",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Iowa’s data center boom is prompting bipartisan calls for regulation. How far will lawmakers go? - Iowa Public Radio",
+    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPc3Y4b2tIX1czM05tMW85Z3ZJeVJMMkFvT0hwNWRRRm03OEFNYjFsUkdjZE03SXlVcnpIR3pJZkdTYkVHNW9oUExKRG9tb2JtTkRzM2dQX3o0UkoxaDlGQjR6M3gxSEVYRXZSelEwZ2VwUDlLVVJpd3lvei1mcVExeTZNc1dVdnJScU5JWW9xdnJZTktvRnpGY1A5YnBTRTF3UGxxdWpvWFppeHlWV2p4dXBkdDlWUDVabEtzR0dJVll3aFZNWDEzeXViTzQxTVAtWFFXazdMOGxGRGNvdXQxdDlrZU13OVh4OFFtRWV0OA"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2027-01-02T01:58:07+00:00",
+    "id": "ca7e45b9be030d09a442897054f49e9ae4f68bfcc3e2ea198f94811bd155ac24",
+    "published_raw": "Fri, 01 Jan 2027 21:55:29 GMT",
+    "publisher": "New Politics",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "AI Data Centers & the Environment - New Politics",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9OWGxDS3RwWkhINDFoRGdsQUpyNnhSRWlkMVJYY3FFS09mWFdDMWQtOG16anJpSnJXY1Jta2xJZ292LXdUZS1NUGNoWDZTMlk3aTlEaFVGOWp2SjE0Zm54Zg"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2027-01-02T01:58:07+00:00",
+    "id": "45a79aa9ff055fc0fb3d1e5b77f69bb1e62f09ca5aa7444d10dff561170c5448",
+    "published_raw": "Wed, 30 Dec 2026 20:46:26 GMT",
+    "publisher": "Military Times",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Army wants to break ground on first base data center in 2027, top installations official says - Military Times",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQaGhQakhxY2tXX3poOUdheFRiaVBUTW1SQk1RVmVoeHU4a29tMHBKMFRNRkItWTdwUzNyRDYtZ0Z3dThIRnJuUHBkODIyekZlSzFLV2RtZGNobFo1SFY5QTZWZ1lsT3FVbktMd2swbzdJMExvby1PbG9IcWtZSXU4bUd2TDQtTFJ2QXJZUEhjaGc2UHdyMjU2TEFNNE53TUZnTTI4MkN5UXlaNGJzZmV6cGt0S1pMSzdLRmtvVm9VZzE5dTdVRjVHNDJPY292MDFId09HUEM4dl9NNGVwSmd3MWlVLWUzS2kt"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2027-01-02T01:58:07+00:00",
+    "id": "9cbb8973bde8ff3bdf0cb8a9a759c98c814c6c2f9bf42f8bf0447fda74401f14",
+    "published_raw": "Fri, 01 Jan 2027 20:49:38 GMT",
+    "publisher": "DW.com",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Why America's AI data center boom is facing growing resistance - DW.com",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTUNtMGtsR3RPbVVHMHZiSWFVSEFVUnF5TVZJZGZ3RDlEaXZBMHRoUHdXRFdidVZSQ21VQWpnXzh0alJCT3BRaWhUNE5lSVU3bDB2ZFduSXNNZ3hpT0VKWnlLOFlPRUJzRTlJQ1owaUJXM1hlUmplUU5QYWhPQmx6S0tJZGN3LVUxTEZuT3hHV2NiQUdTc21qb3h6WF9oU0E"
+  },
+  {
+    "feed": "google-campus",
+    "first_seen": "2027-01-02T01:58:07+00:00",
+    "id": "6a3c3a223f31dbf108b09f3212615aced043264269e949da93aaabc8afa30418",
+    "published_raw": "Thu, 31 Dec 2026 19:44:00 GMT",
+    "publisher": "Newsweek",
+    "sources": [
+      {
+        "id": "google-campus",
+        "kind": "rss"
+      }
+    ],
+    "title": "Data Center Space Race: Nvidia-Backed Starcloud Challenges Musk’s SpaceX - Newsweek",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWDhfMS1TcV9kSWlJUlhqX1hOZHNpRnM0VGZHcHl2dm9wam5tYWdkWS05anlxaG1fNzR5Y2Y1b2ZCRUxHZUswbGxvQU1Dd1l3REcxTUFCYmlHRTJoMDlCdUhPVTFVaWdjSXVPTXpCa3F2aWlERW9rOGZ6cnprQVFaU1BqRVJKbDIxd2w3bU9OcThOMEVCQ1IteXZiQktFaFJrT0VZUUJ3"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2027-01-02T01:58:07+00:00",
+    "id": "92f731c69743548b2bfae3b04e67cbf6e24d8bdf593be9a6e19215e132092847",
+    "published_raw": "Fri, 01 Jan 2027 11:00:00 GMT",
+    "publisher": "MassLive",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "Westfield ZBA to hear Servistar appeal over data center permit Jan. 6 - MassLive",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOVJ1b1ZtV3Y1VG01M1Z0a1ZzQllJRXREZ0hONjl4MVUtbUJoVk0tUlBXOXdLSTk5NWNSZGFIajNfWno1T3RfV2xmMnlFOEFubWhJbTdTUzI5cVNpSGFJcTlWQ1o5bXBha0t3TGNQcWcxT29nMHJiajNnU0EtNmhiLUY3cW5rVi1RamZFdERLS2JIWGg4cFpZYklhN09XUExDaTZRRFV0N0U1Qzhuemhxb1Y5SDFqZ09ocUVkZg"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2027-01-02T01:58:07+00:00",
+    "id": "a81a302f497c128171d6a7f78aadbc2ec92c87867cff6231386cbc19c6ad244d",
+    "published_raw": "Fri, 01 Jan 2027 12:54:02 GMT",
+    "publisher": "Українські Національні Новини (УНН)",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "The US issued a second permit for an AI data center in space - Українські Національні Новини (УНН)",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNd19DUm1HTldBeW5ST0lVVVhsbWV4QW9WcExwV0h1dmplcDdqVWhVdl9NZXJacTlkN25BQVFudGc5V0twZk9EQlFrZUZWZ2xXeWZyaExULXNRTm1lZDRJRTRNTGNCY2NtRGNQNWRVU01rdjVIQTE3WUZYN1YtelE5QUVEUklnZGRfZjJ30gGKAUFVX3lxTFB4SGJNZkUwZnRKUnVxWTdsRGJOYllYV3dpUDB6b2VsMTZndTJJRnN6azNuczFpMjRPd3BTZmM1OUpncmNDTkpnSmlLRW5ad2VwbFg3SHF6UEFJa2ZyYnRCcFVqbjBiMGVpaDNZSzVQcHFaVFU0dzlUYjJ0N0VUc0NaUWpDWS1KRnY1UQ"
+  },
+  {
+    "feed": "google-financing",
+    "first_seen": "2027-01-02T01:58:07+00:00",
+    "id": "cc6c3d56544c15c7d7b6b445bf67ac0ee7038a28792811ab844aa43eede156c4",
+    "published_raw": "Tue, 29 Dec 2026 13:13:00 GMT",
+    "publisher": "JournalArta",
+    "sources": [
+      {
+        "id": "google-financing",
+        "kind": "rss"
+      }
+    ],
+    "title": "NBIS Stock Price Down 11.6% in 5 Days as Delay Doubts Linger - JournalArta",
+    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeXhZVHJ3T0pzUlhhRktLVjI5Wlh5OFFSRGJDUWVhNVFhcHVZVTcweFlaM3NGdEVVNW9CdEdoQmpZdHBiUi1YQVV5VThJN3dFbHlKX1V3U1NBdEVqeHM5UWNxeFU0QUNnTFlTbzJScWZxNUJKLWV3Nm13VWRKbWoyOGJEOTRVUS11Z3VNTzNLS2pOTE9ybS01bzVBWHdub3dIYkZGWDE0TGdObHJyc2V3QXNUT2FNQWtPU1FLU2hn"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2027-01-02T01:58:07+00:00",
+    "id": "95eaaa7e95226fe4a01a6b24b295092c7b7eebf7182acbfc927d5d08e7d2bde7",
+    "published_raw": "Thu, 31 Dec 2026 18:40:00 GMT",
+    "publisher": "Data Centre Solutions",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Building resilience into data centre growth in 2027 - Data Centre Solutions",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNLWhfZDdQQ1NCdEIxQkUtTkNvYzFEQ2FzcS1rUEZzY01qcWFfcmRGSG9UaUJZb2dYamVlRzljdVJ2RVliN0xCY09LMjRqeE5tajZPeGh2WnhTeHF2SlllSHl5YW8wbWhTMDVfaUlxSVJGMXFhSkdYY05XM0xpVGFmTVpWcG4tTml4ZWpVSHVJdVdWTmVncFMwYkZjd0xHMmNTWHpzRg"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2027-01-02T01:58:07+00:00",
+    "id": "de4900b5f46973089bf367503119946aa21ec74061f25a8a1a6228852a418626",
+    "published_raw": "Fri, 01 Jan 2027 12:38:37 GMT",
+    "publisher": "Data Centre Solutions",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Specialist engineering is the solution to closing the UK's gap between data centre ambition and delivery - Data Centre Solutions",
+    "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNYVhmWXlLbVpGMGJKT1pYbXpEdU9na08zYjFTRVpHTzRDemxWNVJwUzN0VG1Wc0NWWk9yZ0pRRmFXY3pTNExwZmhnMWpnMEhoVlJQRUxLekdKQktZblhqLWt3LW12c1g0OUFjRzZtcjI4akFIcmJVUDktb1RHbTk5c0NveHk1cHFJSDJPbzZuWjVqM09qUHFIaDRfbUt5N1ZiaHJrNXlPM0k0eGxLcE5lWVlIR05DRTNhclFTMGJrMHBzLUhqekU4M0Zic095UFh1RURUU1FZRENRdVBxUS04eFF1MFFFN3ZyZEE"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2027-01-02T01:58:07+00:00",
+    "id": "92c41323e9144d2395af1dd3b8eee304b9624598915e82c60859dcac6c050126",
+    "published_raw": "Fri, 01 Jan 2027 09:59:30 GMT",
+    "publisher": "Data Centre Solutions",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Accelerated development, less room for error: where data centre disputes may emerge next, and what to do about it - Data Centre Solutions",
+    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSldUOGxTbkZGa09MbGpfd1N1Q1FTLXlaMGxBUTBHSkNEQ0p2Nk5MN013RUk0VkRSQks1RDBTVncwNzBZRW9BSG1DZEpPOFJZREc4ZF9SaXZPcWJqdldZamFYZEM0VWxXQ3BxSExpYU4zYWhPejliVUN5V2VIM3k2SjBhb3pzOXhqYWd3M1dxQzZIVkN6cEcyeEFaaFVDM3N2dEdLYktFU2R4ZG1OeGZxXzc0N2VFRGo0eDFEV0VXZ3Ayb3JvUTVrTUg4WG8yQ1JEbzhvZlNXZ2VqOVM2cHVubmtjU2xMd2Nzd0JRODA3NWNKOEE"
+  },
+  {
+    "feed": "google-global",
+    "first_seen": "2027-01-02T01:58:07+00:00",
+    "id": "a3786abf15604f55509254e467af70080c5acdddce4046fb7f2b43715d021bc2",
+    "published_raw": "Thu, 31 Dec 2026 05:11:00 GMT",
+    "publisher": "The Star",
+    "sources": [
+      {
+        "id": "google-global",
+        "kind": "rss"
+      }
+    ],
+    "title": "Mitrajaya unit secures RM244.86mil construction job for PD hyperscale data centre - The Star",
+    "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZnEwbHRuYnZKSTItYUJNMzYxTmoxdGFzdjRBZkwzeGxrRlhUcVpJZHUwbzZ3QUtSMEJ2aFAxUVoyUC1lcV9UakJPUkdWZWhIYW1zMllDaldtR01ocVVQY0JSNUNMcjRReWRNSThpLTZLZG1oeUxCNkNEdFB3WHd5Sml3akVGY0RtS0ZlS0hhc2RDSzFXLXByNXYwZkFDZ2RaaW53S3g3SEFXWXZybkZ4azVxXzY1V2FYdVZ6NW95dGxWaDNBWGNYSGtB"
+  },
+  {
+    "feed": "google-china-filings",
+    "first_seen": "2027-01-02T01:58:07+00:00",
+    "id": "d5183136b98e19005817a5623b81389d0129def420ae2f76a3a49b643b857761",
+    "published_raw": "Sun, 27 Dec 2026 09:12:00 GMT",
+    "publisher": "东方财富",
+    "sources": [
+      {
+        "id": "google-china-filings",
+        "kind": "rss"
+      }
+    ],
+    "title": "德明利：与关联方共投宏祺芯完成增资，公司出资约4亿元持股7.054674% - 东方财富",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wY3pkU3FCR1VIU3hyc2hpYXdaNDVyalNVeDJSMlJ1U3FuTm11WUNFOUE4ckVQZVQ0TkFWR1UwcW5qbkR5azVwb0pyR1dVSGVDM2R4OTUxYkFwTDNkblZBUHVvSDFvQ0MySUtTai1SLUE4UQ"
+  },
+  {
+    "feed": "google-china-filings",
+    "first_seen": "2027-01-02T01:58:07+00:00",
+    "id": "3e75d6d741abdcec998cc372a5847f281f785d62bd35702c5d7ff5f01889b135",
+    "published_raw": "Wed, 30 Dec 2026 09:28:00 GMT",
+    "publisher": "搜狐网",
+    "sources": [
+      {
+        "id": "google-china-filings",
+        "kind": "rss"
+      }
+    ],
+    "title": "杭钢股份：拟由全资子公司投资19.26亿元建设浙江云计算数据中心项目（南区） - 搜狐网",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfRlNqSDNBVldrREZqSFR3NE9aOTJlRXFzcmt4emV1V2k4RHg2TmVLM1NTaFZ3VExHVG9yZ2FxNmsxYkUxOU9NS3E5RkJCR3dMWEZKWnVB"
+  },
+  {
+    "feed": "google-china-filings",
+    "first_seen": "2027-01-02T01:58:07+00:00",
+    "id": "40268e7d1bda318f79bb88240da71e97c8cd3d6d2fe393467620599141812c55",
+    "published_raw": "Wed, 30 Dec 2026 19:12:53 GMT",
+    "publisher": "文轩新闻",
+    "sources": [
+      {
+        "id": "google-china-filings",
+        "kind": "rss"
+      },
+      {
+        "id": "google-china-operators",
+        "kind": "rss"
+      }
+    ],
+    "title": "中联数据60.4亿机构间REIT获深交所受理，数据中心队列扩至十单 - 文轩新闻",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzQ3d5ZE1WZUxiME1uZnV4Rjlpak1GaVFJQzRXaFNkZG5jZGhwSzlXakxWdmhONTdyb2xkQVBOZ2tlSDl0VmpkdmZBblRnU1dmejl1SVNB"
+  },
+  {
+    "feed": "google-china-operators",
+    "first_seen": "2027-01-02T01:58:07+00:00",
+    "id": "543c14e6c7725713acf548d16777956f82d331644bb3ff3af11ce09f5d913387",
+    "published_raw": "Fri, 01 Jan 2027 23:14:16 GMT",
+    "publisher": "同花顺财经",
+    "sources": [
+      {
+        "id": "google-china-operators",
+        "kind": "rss"
+      }
+    ],
+    "title": "腾讯单季资本开支814亿 算力投入先压利润 - 同花顺财经",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlWk42RGxYVG9KWEoyTDBSeXhrTkNacFhPVHJ5T2hoMkFoc2h4WUxkaTNJMEtiVHVJSFc5dG5jNGpHMUhYbjlNTzdrZTVtVWJQbXlqN3FJZWFjekZlRldCVg"
+  },
+  {
+    "feed": "google-china-operators",
+    "first_seen": "2027-01-02T01:58:07+00:00",
+    "id": "b57f4621c56dd2b6e0d6bb97e460f3804d572be3dfbda429c27b887ca7136a7b",
+    "published_raw": "Sat, 02 Jan 2027 01:19:12 GMT",
+    "publisher": "凤凰网科技",
+    "sources": [
+      {
+        "id": "google-china-operators",
+        "kind": "rss"
+      }
+    ],
+    "title": "2026财富增长最多的5位中国亿万富豪 - 凤凰网科技",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4wcGhyYzJ1WjhCanFVa3J6YmNYSkRfWTZkZ1lPWVFvNjF0alFUV3plRDJCSmtFOEljLVdrY1ZHdTlMZmgwSm5QVEE5REc"
+  },
+  {
+    "feed": "google-china-operators",
+    "first_seen": "2027-01-02T01:58:07+00:00",
+    "id": "a723b67033bd7b401fa3bffd571044a717ce1239dc3980258d4532f25fd25282",
+    "published_raw": "Wed, 30 Dec 2026 17:08:00 GMT",
+    "publisher": "新浪网",
+    "sources": [
+      {
+        "id": "google-china-operators",
+        "kind": "rss"
+      }
+    ],
+    "title": "国产芯片从“能用”到“好用”，越靠前越硬核，越往后看业绩|海光信息|中芯国际|寒武纪|智谱|国产芯片_新浪新闻 - 新浪网",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAtemI5X2hPcWcwZWgtSkNxakVOMlI3NVBsZ0FXYVNsZjNCbzNmTjhGZGV2Y3VZWTNvLVpmVHM2aUxydHNTUXl5My1kdDZWVkkxeVE1QjYxeVJsYU0xcmlMY1h1dw"
+  },
+  {
+    "feed": "google-taiwan",
+    "first_seen": "2027-01-02T01:58:07+00:00",
+    "id": "644cf3734cc4652412c711db72b3ba84f772fabddd804c34a35f70c5de91dc67",
+    "published_raw": "Fri, 01 Jan 2027 09:30:46 GMT",
+    "publisher": "vocus",
+    "sources": [
+      {
+        "id": "google-taiwan",
+        "kind": "rss"
+      }
+    ],
+    "title": "2027美國出口管制法案對臺灣晶片供應鏈的影響解析 - vocus",
+    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQbGVDOEtUM1VqMFpCeVlzaWpNTXMxSXc5TzJaX3VKcGgtMU9BYU9ZazJzMU81WGV5b25BdnpPXzFlMHRSQmZrQzdkRWFqYVhOTkxLRHU4cHc0S3dXSUHSAWNBVV95cUxNaGEzWTlMcjB5bENYUzVoS1NULU1oaGhZZVRFNUtPdUR5U0lFQnRXSTJ4UUVCMlhZZzZYaXYxVjI3UUxWMlV3MmJfcmktR25rLU1OU00wbXFLcnlVLS1ocGJGY1k"
+  },
+  {
+    "feed": "google-taiwan",
+    "first_seen": "2027-01-02T01:58:07+00:00",
+    "id": "916275e663fb45e071f4438102f6fba2720e3f565e949a4a5d7a75764797ca9c",
+    "published_raw": "Sun, 27 Dec 2026 02:33:49 GMT",
+    "publisher": "民視財經網",
+    "sources": [
+      {
+        "id": "google-taiwan",
+        "kind": "rss"
+      }
+    ],
+    "title": "晶片管制可讓美AI領先中國8個月 專家：問題是中國應用勝於美國 - 民視財經網",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAwV3VzU3lzN0tXaVU5N0RXOG5RbElJc3pQUjI2X1dabmNEeVJTVGxuUV9xS3ZmQXYzaWtyUzhFRTRPUXJjMDk0WnliWWpjMFZaVEdobS1QMUFEbmpYMUM1ZGxPRkZjdw"
+  },
+  {
+    "feed": "google-china-overseas",
+    "first_seen": "2027-01-02T01:58:07+00:00",
+    "id": "f309b40b34f1206651677a532c8ad81d76c51ee52980997eb12cbf20f624f5df",
+    "published_raw": "Fri, 27 Nov 2026 08:00:00 GMT",
+    "publisher": "Tech Times",
+    "sources": [
+      {
+        "id": "google-china-overseas",
+        "kind": "rss"
+      }
+    ],
+    "title": "Asia Data Center Lenders Slow $7.8B in Loans After US Chip Rule Targets Chinese Tenants - Tech Times",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNS0syYW91X21lcTRJRzl0T3liV0UwSnJHTWlnU3ZHMV9JRDUtLVdkT2tFMWxfaXQxb1hpZWNHVDZYZFNZTWI4bnZFa3NUM2FLbmhCY3A2Wm1EamItazBSZmtueks5RUlHV2JRUjAxZnNyVEtOaWxpMjJkSl9hYTJaODFMczVJLTN4X25acWNZSnRybERIaFBOSHgxR1czU3pnVXZwQnc4WHhab2RRZHlQVFF3cWNhQ25ZbllVQ0hwNGNoLUp5WDNXZUt5eXZ2MXQ3di1N"
+  },
+  {
+    "feed": "google-china-overseas",
+    "first_seen": "2027-01-02T01:58:07+00:00",
+    "id": "5435e242cfa4a16baef07b993bcc0b51b05e6a71a22803863f99c0f469f6993d",
+    "published_raw": "Tue, 13 Oct 2026 07:00:00 GMT",
+    "publisher": "The Edge Malaysia",
+    "sources": [
+      {
+        "id": "google-china-overseas",
+        "kind": "rss"
+      }
+    ],
+    "title": "DayOne secures additional RM15b financing for Johor data centre expansion - The Edge Malaysia",
+    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HV0hxaVF2dXFVeVVadEI0MG5zQVNRYzYwUUJsM3JzSjFSdzg1U01TM01nb1lIMmd2Q3NMOWpyRk13VjlVZUN4V2FfbUNUUHUx"
+  }
+]
