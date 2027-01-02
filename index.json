@@ -25,7 +25,7 @@
     "2026-12-30": 464,
     "2026-12-31": 569,
     "2027-01-01": 161,
-    "2027-01-02": 34
+    "2027-01-02": 98
   },
   "feeds": {
     "canary-media": {
@@ -51,76 +51,76 @@
     },
     "gdelt-headlines": {
       "coverage": "available",
-      "documents": 39077,
-      "downloaded_bytes": 5261270,
-      "entries": 12,
+      "documents": 58956,
+      "downloaded_bytes": 8120764,
+      "entries": 44,
       "expired_retry_minutes": 0,
       "kind": "gdelt-headlines",
-      "matched": 12,
-      "new": 11,
-      "next_minute": "2027-01-02T01:43:00+00:00",
+      "matched": 44,
+      "new": 33,
+      "next_minute": "2027-01-02T08:49:00+00:00",
       "ok": true,
       "outcomes": {
-        "published": 33,
-        "unpublished": 274
+        "published": 52,
+        "unpublished": 374
       },
-      "requested": 307,
+      "requested": 426,
       "retry_minutes": []
     },
     "google-brazil": {
-      "entries": 16,
+      "entries": 15,
       "kind": "rss",
-      "matched": 16,
-      "new": 0,
+      "matched": 15,
+      "new": 2,
       "ok": true
     },
     "google-campus": {
       "entries": 100,
       "kind": "rss",
       "matched": 100,
-      "new": 6,
+      "new": 5,
       "ok": true
     },
     "google-china-filings": {
-      "entries": 41,
+      "entries": 43,
       "kind": "rss",
-      "matched": 41,
-      "new": 3,
+      "matched": 43,
+      "new": 8,
       "ok": true
     },
     "google-china-operators": {
-      "entries": 41,
+      "entries": 39,
       "kind": "rss",
-      "matched": 41,
-      "new": 3,
+      "matched": 39,
+      "new": 2,
       "ok": true
     },
     "google-china-overseas": {
       "entries": 100,
       "kind": "rss",
       "matched": 100,
-      "new": 2,
+      "new": 3,
       "ok": true
     },
     "google-financing": {
-      "entries": 64,
+      "entries": 63,
       "kind": "rss",
-      "matched": 64,
-      "new": 3,
+      "matched": 63,
+      "new": 1,
       "ok": true
     },
     "google-global": {
       "entries": 100,
       "kind": "rss",
       "matched": 100,
-      "new": 4,
+      "new": 5,
       "ok": true
     },
     "google-taiwan": {
-      "entries": 40,
+      "entries": 43,
       "kind": "rss",
-      "matched": 40,
-      "new": 2,
+      "matched": 43,
+      "new": 5,
       "ok": true
     },
     "utility-dive": {
@@ -131,6 +131,6 @@
       "ok": true
     }
   },
-  "last_run": "2027-01-02T01:58:07+00:00",
+  "last_run": "2027-01-02T09:04:21+00:00",
   "schema": 1
 }
